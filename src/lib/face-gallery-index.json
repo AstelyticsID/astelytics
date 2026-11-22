@@ -1,0 +1,4735 @@
+{
+  "version": 1,
+  "bucket": "astelytics_preindexed_ce69b15b_v1",
+  "indexedAt": "2026-11-22T11:13:40.955139+00:00",
+  "sources": [
+    {
+      "id": "gallery-city",
+      "name": "City Square"
+    },
+    {
+      "id": "gallery-grid-a",
+      "name": "Portrait Grid A"
+    },
+    {
+      "id": "gallery-grid-b",
+      "name": "Portrait Grid B"
+    },
+    {
+      "id": "gallery-airport",
+      "name": "Airport Terminal"
+    },
+    {
+      "id": "gallery-crowd",
+      "name": "Dense Crowd"
+    }
+  ],
+  "records": [
+    {
+      "id": "1795345946919517",
+      "identity": "astelytics_static_e69f3457-6665-40c6-ba8c-0aad60a82859",
+      "galleryId": "gallery-city-face-1",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 1",
+      "box": [
+        0.32109375,
+        0.7593123209169055,
+        0.0296875,
+        0.07020057306590258
+      ]
+    },
+    {
+      "id": "1795345946923159",
+      "identity": "astelytics_static_0bb221bb-f576-4c69-8b74-2845613999db",
+      "galleryId": "gallery-city-face-2",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 2",
+      "box": [
+        0.08515625,
+        0.669054441260745,
+        0.04765625,
+        0.1361031518624642
+      ]
+    },
+    {
+      "id": "1795345946918341",
+      "identity": "astelytics_static_5aad07f3-52f3-488e-9e06-96ce74402870",
+      "galleryId": "gallery-city-face-3",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 3",
+      "box": [
+        0.1578125,
+        0.7421203438395415,
+        0.04140625,
+        0.10315186246418338
+      ]
+    },
+    {
+      "id": "1795345946920153",
+      "identity": "astelytics_static_ffd69fb5-0eed-4e2a-ab33-d18d9a7ab2fc",
+      "galleryId": "gallery-city-face-4",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 4",
+      "box": [
+        0.36015625,
+        0.7005730659025788,
+        0.03203125,
+        0.07306590257879657
+      ]
+    },
+    {
+      "id": "1795345947731208",
+      "identity": "astelytics_static_71350c03-205e-4ab3-92f3-8ff6cc81f03c",
+      "galleryId": "gallery-city-face-5",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 5",
+      "box": [
+        0.5625,
+        0.666189111747851,
+        0.03359375,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345947729652",
+      "identity": "astelytics_static_d43968f9-4889-4c5a-8b9d-c3650603a6d6",
+      "galleryId": "gallery-city-face-6",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 6",
+      "box": [
+        0.78125,
+        0.6303724928366762,
+        0.02265625,
+        0.05873925501432665
+      ]
+    },
+    {
+      "id": "1795345947731845",
+      "identity": "astelytics_static_e252d129-2599-47f8-a27f-c53742a4885e",
+      "galleryId": "gallery-city-face-7",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 7",
+      "box": [
+        0.64453125,
+        0.663323782234957,
+        0.03046875,
+        0.06876790830945559
+      ]
+    },
+    {
+      "id": "1795345947731954",
+      "identity": "astelytics_static_7e2de78b-3961-4d65-969f-0afc0c83a11e",
+      "galleryId": "gallery-city-face-8",
+      "sourceId": "gallery-city",
+      "name": "City Square \u00b7 Face 8",
+      "box": [
+        0.4046875,
+        0.8080229226361032,
+        0.028125,
+        0.06017191977077364
+      ]
+    },
+    {
+      "id": "1795345949578841",
+      "identity": "astelytics_static_ad8f197d-540e-4d20-8f7a-eb90b963d75e",
+      "galleryId": "gallery-grid-a-face-1",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 1",
+      "box": [
+        0.8875,
+        0.6432664756446992,
+        0.034375,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345949574772",
+      "identity": "astelytics_static_195880ff-cd2c-4c2b-8d72-ccebcf05d265",
+      "galleryId": "gallery-grid-a-face-2",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 2",
+      "box": [
+        0.2625,
+        0.5214899713467048,
+        0.03359375,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345949578348",
+      "identity": "astelytics_static_fc423cbc-7e29-45b3-91e3-4c6e0d61b33f",
+      "galleryId": "gallery-grid-a-face-3",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 3",
+      "box": [
+        0.3859375,
+        0.6547277936962751,
+        0.03125,
+        0.07306590257879657
+      ]
+    },
+    {
+      "id": "1795345949578549",
+      "identity": "astelytics_static_eca28333-afd5-456c-bf5d-1069cf9b6b22",
+      "galleryId": "gallery-grid-a-face-4",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 4",
+      "box": [
+        0.20078125,
+        0.5229226361031518,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345950305715",
+      "identity": "astelytics_static_6517ff8e-5387-43d8-b355-6d3a80e28fda",
+      "galleryId": "gallery-grid-a-face-5",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 5",
+      "box": [
+        0.26328125,
+        0.6404011461318052,
+        0.03515625,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345951201538",
+      "identity": "astelytics_static_7275740c-4629-448c-91f4-dcde601dd331",
+      "galleryId": "gallery-grid-a-face-6",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 6",
+      "box": [
+        0.5125,
+        0.5200573065902578,
+        0.034375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345950305005",
+      "identity": "astelytics_static_c945a8c3-e0a8-413e-96ed-0375a392e18e",
+      "galleryId": "gallery-grid-a-face-7",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 7",
+      "box": [
+        0.26171875,
+        0.2693409742120344,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345950306105",
+      "identity": "astelytics_static_c097878f-a4e4-4f11-9b09-a8914231216e",
+      "galleryId": "gallery-grid-a-face-8",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 8",
+      "box": [
+        0.140625,
+        0.2693409742120344,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345951021468",
+      "identity": "astelytics_static_9b3b265f-cc88-4fb7-9eb1-814a6a8b536f",
+      "galleryId": "gallery-grid-a-face-9",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 9",
+      "box": [
+        0.70078125,
+        0.5229226361031518,
+        0.034375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345951021648",
+      "identity": "astelytics_static_ac50afad-4c73-46cc-9dd0-ea143f4e5b63",
+      "galleryId": "gallery-grid-a-face-10",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 10",
+      "box": [
+        0.390625,
+        0.02005730659025788,
+        0.03203125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345951021142",
+      "identity": "astelytics_static_53e84885-13a6-4029-8955-aa5c95212ede",
+      "galleryId": "gallery-grid-a-face-11",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 11",
+      "box": [
+        0.51484375,
+        0.02005730659025788,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345951755531",
+      "identity": "astelytics_static_bb3bffb7-222d-4f18-9b9f-5f087f3ffb81",
+      "galleryId": "gallery-grid-a-face-12",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 12",
+      "box": [
+        0.5765625,
+        0.017191977077363897,
+        0.03359375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345951755695",
+      "identity": "astelytics_static_cba10612-5d68-47a5-a35a-bd520ba3a5a0",
+      "galleryId": "gallery-grid-a-face-13",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 13",
+      "box": [
+        0.63828125,
+        0.2722063037249284,
+        0.0328125,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345951755244",
+      "identity": "astelytics_static_7c8bdb42-a8dc-4e51-93a3-e29210b9eb89",
+      "galleryId": "gallery-grid-a-face-14",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 14",
+      "box": [
+        0.70078125,
+        0.7750716332378224,
+        0.03359375,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345951845826",
+      "identity": "astelytics_static_5aca5736-f2a0-4020-8c78-dea1daa0e7e7",
+      "galleryId": "gallery-grid-a-face-15",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 15",
+      "box": [
+        0.7640625,
+        0.022922636103151862,
+        0.03046875,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345952527312",
+      "identity": "astelytics_static_3ea9e058-d9b1-46b9-ba76-8ecc4e820fef",
+      "galleryId": "gallery-grid-a-face-16",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 16",
+      "box": [
+        0.453125,
+        0.022922636103151862,
+        0.03125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345952530356",
+      "identity": "astelytics_static_a8104870-03ec-4293-bbc1-2b8069a798da",
+      "galleryId": "gallery-grid-a-face-17",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 17",
+      "box": [
+        0.8265625,
+        0.39111747851002865,
+        0.034375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345952527199",
+      "identity": "astelytics_static_86ef1dc4-767b-457f-9a49-cee9a6cc48ab",
+      "galleryId": "gallery-grid-a-face-18",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 18",
+      "box": [
+        0.8859375,
+        0.7765042979942693,
+        0.03359375,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345952530621",
+      "identity": "astelytics_static_056c6b07-ca01-4bb3-bbe4-4c38ceb03b89",
+      "galleryId": "gallery-grid-a-face-19",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 19",
+      "box": [
+        0.8890625,
+        0.02148997134670487,
+        0.03203125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345953324889",
+      "identity": "astelytics_static_3ac0935c-fb85-43d7-be6b-a82d027bde28",
+      "galleryId": "gallery-grid-a-face-20",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 20",
+      "box": [
+        0.2625,
+        0.3954154727793696,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345953321544",
+      "identity": "astelytics_static_b1ba11b5-d3a4-4cb2-ae6e-8a5a98ec6e44",
+      "galleryId": "gallery-grid-a-face-21",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 21",
+      "box": [
+        0.7,
+        0.3968481375358166,
+        0.03515625,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345953324620",
+      "identity": "astelytics_static_2eaf620c-9430-48ea-a581-9643258c6318",
+      "galleryId": "gallery-grid-a-face-22",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 22",
+      "box": [
+        0.7,
+        0.14613180515759314,
+        0.03359375,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345953324023",
+      "identity": "astelytics_static_d5d803fb-7bc1-4b09-89fa-1ebe89c61fa5",
+      "galleryId": "gallery-grid-a-face-23",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 23",
+      "box": [
+        0.38828125,
+        0.7736389684813754,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345954101097",
+      "identity": "astelytics_static_f1e8fab3-41ac-4be9-b25f-3fa2034231a6",
+      "galleryId": "gallery-grid-a-face-24",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 24",
+      "box": [
+        0.07578125,
+        0.5214899713467048,
+        0.0328125,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345954103687",
+      "identity": "astelytics_static_c08b3fb9-7ee6-411b-aa8c-824e79213a9d",
+      "galleryId": "gallery-grid-a-face-25",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 25",
+      "box": [
+        0.51328125,
+        0.6475644699140402,
+        0.034375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345954103147",
+      "identity": "astelytics_static_0616ddb4-88a8-486c-889b-e0739b04a08a",
+      "galleryId": "gallery-grid-a-face-26",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 26",
+      "box": [
+        0.825,
+        0.14326647564469913,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345954103380",
+      "identity": "astelytics_static_6d4cd88f-cdfc-4d7d-b8e2-0abbc588fd2e",
+      "galleryId": "gallery-grid-a-face-27",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 27",
+      "box": [
+        0.63984375,
+        0.14613180515759314,
+        0.03125,
+        0.07449856733524356
+      ]
+    },
+    {
+      "id": "1795345954889892",
+      "identity": "astelytics_static_15084e83-3054-4dbb-b5a5-75ba63e915e1",
+      "galleryId": "gallery-grid-a-face-28",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 28",
+      "box": [
+        0.1390625,
+        0.022922636103151862,
+        0.03125,
+        0.07449856733524356
+      ]
+    },
+    {
+      "id": "1795345954889207",
+      "identity": "astelytics_static_1090d085-fa11-4bc0-a2ac-f4e4572607d3",
+      "galleryId": "gallery-grid-a-face-29",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 29",
+      "box": [
+        0.45078125,
+        0.7707736389684814,
+        0.03359375,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345954891468",
+      "identity": "astelytics_static_bdadce3c-072e-4940-9811-bf6d9d8e812a",
+      "galleryId": "gallery-grid-a-face-30",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 30",
+      "box": [
+        0.32421875,
+        0.5214899713467048,
+        0.0328125,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345954891961",
+      "identity": "astelytics_static_5776957d-d49b-4a49-9d4e-3462282d5243",
+      "galleryId": "gallery-grid-a-face-31",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 31",
+      "box": [
+        0.828125,
+        0.02148997134670487,
+        0.03125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345955653463",
+      "identity": "astelytics_static_46e34042-0426-4776-ba79-9beb7a841684",
+      "galleryId": "gallery-grid-a-face-32",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 32",
+      "box": [
+        0.76328125,
+        0.3939828080229226,
+        0.03359375,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345955654877",
+      "identity": "astelytics_static_55417057-fd9c-43f0-bd80-91b53e57e9d0",
+      "galleryId": "gallery-grid-a-face-33",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 33",
+      "box": [
+        0.32578125,
+        0.2664756446991404,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345955655736",
+      "identity": "astelytics_static_ef99392a-1979-41d5-ba34-97ea1ee52713",
+      "galleryId": "gallery-grid-a-face-34",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 34",
+      "box": [
+        0.890625,
+        0.3968481375358166,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345955656290",
+      "identity": "astelytics_static_beb56383-115b-423c-bf00-1c37135fd7a1",
+      "galleryId": "gallery-grid-a-face-35",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 35",
+      "box": [
+        0.26328125,
+        0.02148997134670487,
+        0.03125,
+        0.07449856733524356
+      ]
+    },
+    {
+      "id": "1795345956495775",
+      "identity": "astelytics_static_ecd17cb7-fb6d-4b2b-8254-2f05e758b04d",
+      "galleryId": "gallery-grid-a-face-36",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 36",
+      "box": [
+        0.9515625,
+        0.017191977077363897,
+        0.0328125,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345956493008",
+      "identity": "astelytics_static_8f43850e-900e-480d-858a-e3e4174ccef8",
+      "galleryId": "gallery-grid-a-face-37",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 37",
+      "box": [
+        0.63984375,
+        0.5272206303724928,
+        0.03203125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345956493015",
+      "identity": "astelytics_static_41208d51-3088-495a-86ee-a7b7738da43b",
+      "galleryId": "gallery-grid-a-face-38",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 38",
+      "box": [
+        0.51328125,
+        0.14183381088825214,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345956494820",
+      "identity": "astelytics_static_0c78950b-330c-481e-a2dd-e3ed1c94fdbb",
+      "galleryId": "gallery-grid-a-face-39",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 39",
+      "box": [
+        0.3265625,
+        0.02148997134670487,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345957265499",
+      "identity": "astelytics_static_d50110f7-cba3-4934-bef6-c2093474febc",
+      "galleryId": "gallery-grid-a-face-40",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 40",
+      "box": [
+        0.0140625,
+        0.3968481375358166,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345957266486",
+      "identity": "astelytics_static_37b25852-f50a-44fe-84a7-15b46bbdf3a3",
+      "galleryId": "gallery-grid-a-face-41",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 41",
+      "box": [
+        0.95078125,
+        0.7722063037249284,
+        0.03359375,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345957267153",
+      "identity": "astelytics_static_f6a421b4-9368-49e9-9519-8b1a1b37257f",
+      "galleryId": "gallery-grid-a-face-42",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 42",
+      "box": [
+        0.07578125,
+        0.14613180515759314,
+        0.03203125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345957267413",
+      "identity": "astelytics_static_5554679c-9363-4f74-a86f-c9b4de399fcf",
+      "galleryId": "gallery-grid-a-face-43",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 43",
+      "box": [
+        0.515625,
+        0.3939828080229226,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345958046982",
+      "identity": "astelytics_static_47748bf3-922b-450a-ab56-b7e70d766e1e",
+      "galleryId": "gallery-grid-a-face-44",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 44",
+      "box": [
+        0.8890625,
+        0.14469914040114612,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345958048230",
+      "identity": "astelytics_static_8c86348b-c07d-45a4-9b97-303004f222f3",
+      "galleryId": "gallery-grid-a-face-45",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 45",
+      "box": [
+        0.20078125,
+        0.7765042979942693,
+        0.03203125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345958046966",
+      "identity": "astelytics_static_20b64d25-d65b-45f8-a40f-30dc0958c3e0",
+      "galleryId": "gallery-grid-a-face-46",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 46",
+      "box": [
+        0.2015625,
+        0.01862464183381089,
+        0.03203125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345958048216",
+      "identity": "astelytics_static_a5f8233d-0f35-401d-97a1-aadee80b5e4c",
+      "galleryId": "gallery-grid-a-face-47",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 47",
+      "box": [
+        0.325,
+        0.3954154727793696,
+        0.03359375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345958822740",
+      "identity": "astelytics_static_d8eb6421-1887-45db-9ac3-8316d6598e33",
+      "galleryId": "gallery-grid-a-face-48",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 48",
+      "box": [
+        0.01484375,
+        0.02148997134670487,
+        0.03125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345958820642",
+      "identity": "astelytics_static_226d0739-049b-4479-8e6e-06786fa074b7",
+      "galleryId": "gallery-grid-a-face-49",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 49",
+      "box": [
+        0.95,
+        0.5214899713467048,
+        0.03359375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345958822345",
+      "identity": "astelytics_static_c61c8e75-6e50-4a1d-95fb-7a550e9f0c56",
+      "galleryId": "gallery-grid-a-face-50",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 50",
+      "box": [
+        0.2625,
+        0.7750716332378224,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345958820205",
+      "identity": "astelytics_static_eaf3e8ce-8117-4e47-8e4d-8b64b4181193",
+      "galleryId": "gallery-grid-a-face-51",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 51",
+      "box": [
+        0.20078125,
+        0.6461318051575932,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345959573993",
+      "identity": "astelytics_static_49647c72-cdb2-423b-82c1-27a7754110fc",
+      "galleryId": "gallery-grid-a-face-52",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 52",
+      "box": [
+        0.88671875,
+        0.2693409742120344,
+        0.034375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345959575213",
+      "identity": "astelytics_static_e179c758-4056-418f-9edc-db5b87375c37",
+      "galleryId": "gallery-grid-a-face-53",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 53",
+      "box": [
+        0.1375,
+        0.6475644699140402,
+        0.03203125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345959575648",
+      "identity": "astelytics_static_849d891d-0394-43e6-b842-889418131848",
+      "galleryId": "gallery-grid-a-face-54",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 54",
+      "box": [
+        0.325,
+        0.7707736389684814,
+        0.03359375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345959575438",
+      "identity": "astelytics_static_1aeb2d29-76a0-4a64-b375-34e86f132f2f",
+      "galleryId": "gallery-grid-a-face-55",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 55",
+      "box": [
+        0.9484375,
+        0.14326647564469913,
+        0.034375,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345960348820",
+      "identity": "astelytics_static_4d1a328c-1a2c-4fa8-93a1-e2ee5d5de73c",
+      "galleryId": "gallery-grid-a-face-56",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 56",
+      "box": [
+        0.5125,
+        0.2679083094555874,
+        0.034375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345960347203",
+      "identity": "astelytics_static_547add17-bb61-48e8-a0e8-5fc1949fc416",
+      "galleryId": "gallery-grid-a-face-57",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 57",
+      "box": [
+        0.07578125,
+        0.6446991404011462,
+        0.034375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345960348629",
+      "identity": "astelytics_static_7793be40-dfd5-4a9a-af32-b4fafea8bb3c",
+      "galleryId": "gallery-grid-a-face-58",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 58",
+      "box": [
+        0.453125,
+        0.14326647564469913,
+        0.0328125,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345960348801",
+      "identity": "astelytics_static_b124c493-74c0-4f15-b69d-3eb8e0486e50",
+      "galleryId": "gallery-grid-a-face-59",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 59",
+      "box": [
+        0.8265625,
+        0.6446991404011462,
+        0.03359375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345961110311",
+      "identity": "astelytics_static_aeb87dc3-b88e-42bd-bec2-110d17084c3d",
+      "galleryId": "gallery-grid-a-face-60",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 60",
+      "box": [
+        0.6375,
+        0.017191977077363897,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345961112867",
+      "identity": "astelytics_static_67098329-cf74-4728-a243-bd99c45de343",
+      "galleryId": "gallery-grid-a-face-61",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 61",
+      "box": [
+        0.76328125,
+        0.6504297994269341,
+        0.03359375,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345961112086",
+      "identity": "astelytics_static_aeb92121-d9ef-4fd3-b239-c094e8686725",
+      "galleryId": "gallery-grid-a-face-62",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 62",
+      "box": [
+        0.6375,
+        0.6475644699140402,
+        0.034375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345961112029",
+      "identity": "astelytics_static_8e2e02e0-61a4-4c91-87fe-2631d241f37d",
+      "galleryId": "gallery-grid-a-face-63",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 63",
+      "box": [
+        0.38671875,
+        0.5229226361031518,
+        0.03359375,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345961882119",
+      "identity": "astelytics_static_7da9e898-ba0e-455d-a4f4-571e82e72f97",
+      "galleryId": "gallery-grid-a-face-64",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 64",
+      "box": [
+        0.82734375,
+        0.27507163323782235,
+        0.03046875,
+        0.07449856733524356
+      ]
+    },
+    {
+      "id": "1795345961882472",
+      "identity": "astelytics_static_9ccbff74-18fb-4329-875c-fdfeb40269ee",
+      "galleryId": "gallery-grid-a-face-65",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 65",
+      "box": [
+        0.95,
+        0.3968481375358166,
+        0.034375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345961882752",
+      "identity": "astelytics_static_ffe8f33a-fc44-4182-8798-eb9f1f8944c9",
+      "galleryId": "gallery-grid-a-face-66",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 66",
+      "box": [
+        0.01328125,
+        0.5200573065902578,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345961881084",
+      "identity": "astelytics_static_dbed3c12-0170-47c3-b9d7-fa5bb4ecd845",
+      "galleryId": "gallery-grid-a-face-67",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 67",
+      "box": [
+        0.13984375,
+        0.14469914040114612,
+        0.03203125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345962641478",
+      "identity": "astelytics_static_ebebb103-9a56-423f-9759-e4774adc7f0a",
+      "galleryId": "gallery-grid-a-face-68",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 68",
+      "box": [
+        0.7640625,
+        0.14469914040114612,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345962643525",
+      "identity": "astelytics_static_b1bc44b1-e490-4d0d-ae7a-bb54f7147c6d",
+      "galleryId": "gallery-grid-a-face-69",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 69",
+      "box": [
+        0.7,
+        0.6504297994269341,
+        0.03359375,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345962643164",
+      "identity": "astelytics_static_45456a78-bd49-4a50-964c-45a1fb2ed209",
+      "galleryId": "gallery-grid-a-face-70",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 70",
+      "box": [
+        0.13828125,
+        0.3954154727793696,
+        0.03203125,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345962643458",
+      "identity": "astelytics_static_33464e83-bdd4-4f0a-8ce8-ec899ce3f9ef",
+      "galleryId": "gallery-grid-a-face-71",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 71",
+      "box": [
+        0.2,
+        0.14613180515759314,
+        0.034375,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345963411802",
+      "identity": "astelytics_static_605102b7-3689-43e9-ac9d-065e247c59f2",
+      "galleryId": "gallery-grid-a-face-72",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 72",
+      "box": [
+        0.01484375,
+        0.6475644699140402,
+        0.03046875,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345963413262",
+      "identity": "astelytics_static_4206f902-23c0-4af4-beef-821e72a7d799",
+      "galleryId": "gallery-grid-a-face-73",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 73",
+      "box": [
+        0.38828125,
+        0.3968481375358166,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345963411812",
+      "identity": "astelytics_static_f4fc5983-9a2e-458e-b679-18b283532cb1",
+      "galleryId": "gallery-grid-a-face-74",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 74",
+      "box": [
+        0.57734375,
+        0.14469914040114612,
+        0.03203125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345963413924",
+      "identity": "astelytics_static_cefeca8b-c4e6-40b8-993c-9d5f8fc108de",
+      "galleryId": "gallery-grid-a-face-75",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 75",
+      "box": [
+        0.078125,
+        0.3939828080229226,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345964164962",
+      "identity": "astelytics_static_175337e1-e208-4d15-a081-ade6b5d6338f",
+      "galleryId": "gallery-grid-a-face-76",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 76",
+      "box": [
+        0.7625,
+        0.5229226361031518,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345964168126",
+      "identity": "astelytics_static_752e4cf2-652c-464b-b415-185b9a270dc0",
+      "galleryId": "gallery-grid-a-face-77",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 77",
+      "box": [
+        0.1375,
+        0.7750716332378224,
+        0.0328125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345964168610",
+      "identity": "astelytics_static_cacc62aa-b589-41f0-8e7c-2ba4bfde865b",
+      "galleryId": "gallery-grid-a-face-78",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 78",
+      "box": [
+        0.45,
+        0.5200573065902578,
+        0.03359375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345964168985",
+      "identity": "astelytics_static_fe68fb52-fbc0-4b44-a992-32809e8a87af",
+      "galleryId": "gallery-grid-a-face-79",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 79",
+      "box": [
+        0.078125,
+        0.02005730659025788,
+        0.03046875,
+        0.07449856733524356
+      ]
+    },
+    {
+      "id": "1795345964929473",
+      "identity": "astelytics_static_f23f909a-24f6-42ad-8e0e-52e4139e94da",
+      "galleryId": "gallery-grid-a-face-80",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 80",
+      "box": [
+        0.3890625,
+        0.2693409742120344,
+        0.03203125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345964929206",
+      "identity": "astelytics_static_0785b761-9f54-4476-86e4-e4652cb21dde",
+      "galleryId": "gallery-grid-a-face-81",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 81",
+      "box": [
+        0.45078125,
+        0.3968481375358166,
+        0.034375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345964931324",
+      "identity": "astelytics_static_db1b57e9-b64d-4fa6-9d20-d4e7c441c3e3",
+      "galleryId": "gallery-grid-a-face-82",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 82",
+      "box": [
+        0.45078125,
+        0.6475644699140402,
+        0.034375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345964930366",
+      "identity": "astelytics_static_ed797343-796a-4eea-80f3-2d24b70e4554",
+      "galleryId": "gallery-grid-a-face-83",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 83",
+      "box": [
+        0.6375,
+        0.7722063037249284,
+        0.0328125,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345965700540",
+      "identity": "astelytics_static_3464cdb4-c02b-4099-a9b1-0608fcd17b4b",
+      "galleryId": "gallery-grid-a-face-84",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 84",
+      "box": [
+        0.57578125,
+        0.3968481375358166,
+        0.03359375,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345965702582",
+      "identity": "astelytics_static_3197eac8-8082-4525-a4f8-cfe5c1c48ad8",
+      "galleryId": "gallery-grid-a-face-85",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 85",
+      "box": [
+        0.575,
+        0.7679083094555874,
+        0.03515625,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345965702401",
+      "identity": "astelytics_static_53e29691-c66f-4f7a-92dc-69be08e8f5e8",
+      "galleryId": "gallery-grid-a-face-86",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 86",
+      "box": [
+        0.015625,
+        0.14326647564469913,
+        0.0328125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345965702876",
+      "identity": "astelytics_static_e3d1913e-d873-4075-beab-e59bf906980f",
+      "galleryId": "gallery-grid-a-face-87",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 87",
+      "box": [
+        0.82421875,
+        0.7736389684813754,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345966497867",
+      "identity": "astelytics_static_84eec591-55c1-4cbf-99dd-52a5101f6fe3",
+      "galleryId": "gallery-grid-a-face-88",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 88",
+      "box": [
+        0.26328125,
+        0.14613180515759314,
+        0.03203125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345966495745",
+      "identity": "astelytics_static_ca0e7bcb-28c7-4087-91fe-0bbb58772a3d",
+      "galleryId": "gallery-grid-a-face-89",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 89",
+      "box": [
+        0.20078125,
+        0.2693409742120344,
+        0.03125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345966495658",
+      "identity": "astelytics_static_c5f5d7b2-b173-43a4-bc37-7c9075c6cec2",
+      "galleryId": "gallery-grid-a-face-90",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 90",
+      "box": [
+        0.63984375,
+        0.3968481375358166,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345966497743",
+      "identity": "astelytics_static_ee7bdfc9-ca37-4622-9fea-fa72a1bb6a5c",
+      "galleryId": "gallery-grid-a-face-91",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 91",
+      "box": [
+        0.075,
+        0.7693409742120344,
+        0.034375,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345967294105",
+      "identity": "astelytics_static_e83d67ec-128a-4699-ac4b-a8ad36f1b5f0",
+      "galleryId": "gallery-grid-a-face-92",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 92",
+      "box": [
+        0.0765625,
+        0.2664756446991404,
+        0.0328125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345967294718",
+      "identity": "astelytics_static_17624c7d-dbea-416a-822e-c8dc9f4f63da",
+      "galleryId": "gallery-grid-a-face-93",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 93",
+      "box": [
+        0.32578125,
+        0.6489971346704871,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345967297428",
+      "identity": "astelytics_static_fb6a448c-d61e-4490-864c-d03fa68afdd1",
+      "galleryId": "gallery-grid-a-face-94",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 94",
+      "box": [
+        0.20078125,
+        0.3968481375358166,
+        0.03359375,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345967296292",
+      "identity": "astelytics_static_2003dedd-0dfd-48de-bea9-c923a4bc1edf",
+      "galleryId": "gallery-grid-a-face-95",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 95",
+      "box": [
+        0.0140625,
+        0.7736389684813754,
+        0.03046875,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345968070529",
+      "identity": "astelytics_static_9c7a5614-1bc3-42bd-b242-2126e785da49",
+      "galleryId": "gallery-grid-a-face-96",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 96",
+      "box": [
+        0.32578125,
+        0.14469914040114612,
+        0.03359375,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345968070646",
+      "identity": "astelytics_static_d7338afa-d8d5-4b9a-9c5e-bf3c345543d5",
+      "galleryId": "gallery-grid-a-face-97",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 97",
+      "box": [
+        0.3875,
+        0.14469914040114612,
+        0.03203125,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345968072249",
+      "identity": "astelytics_static_669c2851-ba70-4781-b916-cb1b7b0ec433",
+      "galleryId": "gallery-grid-a-face-98",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 98",
+      "box": [
+        0.70078125,
+        0.02148997134670487,
+        0.03203125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345968072927",
+      "identity": "astelytics_static_412fe843-0724-4f4e-9685-c6c5333b361f",
+      "galleryId": "gallery-grid-a-face-99",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 99",
+      "box": [
+        0.7,
+        0.2679083094555874,
+        0.03359375,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345968835278",
+      "identity": "astelytics_static_3e89fdad-d898-45e8-be4a-fd549c923c83",
+      "galleryId": "gallery-grid-a-face-100",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 100",
+      "box": [
+        0.5765625,
+        0.6461318051575932,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345968835729",
+      "identity": "astelytics_static_f8aedab2-b575-49ed-af74-ab6bd3f24226",
+      "galleryId": "gallery-grid-a-face-101",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 101",
+      "box": [
+        0.7609375,
+        0.7722063037249284,
+        0.034375,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345968835576",
+      "identity": "astelytics_static_540e62c2-19a5-43e2-93c7-4b4681594643",
+      "galleryId": "gallery-grid-a-face-102",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 102",
+      "box": [
+        0.57578125,
+        0.26504297994269344,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345968835282",
+      "identity": "astelytics_static_a9737546-c369-448d-bdcb-09b03dda9481",
+      "galleryId": "gallery-grid-a-face-103",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 103",
+      "box": [
+        0.45546875,
+        0.27507163323782235,
+        0.0296875,
+        0.06876790830945559
+      ]
+    },
+    {
+      "id": "1795345969610822",
+      "identity": "astelytics_static_221c3f26-5484-4c3c-ae05-495cb52193bc",
+      "galleryId": "gallery-grid-a-face-104",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 104",
+      "box": [
+        0.7640625,
+        0.2707736389684814,
+        0.03125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345969610617",
+      "identity": "astelytics_static_9002e5f6-8b95-44d6-8b55-e70eefbac84b",
+      "galleryId": "gallery-grid-a-face-105",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 105",
+      "box": [
+        0.5765625,
+        0.5243553008595988,
+        0.0328125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345969610773",
+      "identity": "astelytics_static_0f2ae94d-d3ff-4ae5-9a0e-73ed20e34aa9",
+      "galleryId": "gallery-grid-a-face-106",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 106",
+      "box": [
+        0.01484375,
+        0.2679083094555874,
+        0.03125,
+        0.07736389684813753
+      ]
+    },
+    {
+      "id": "1795345969610032",
+      "identity": "astelytics_static_de4f0ebd-ddb8-4d86-b0ed-86fe56116b7e",
+      "galleryId": "gallery-grid-a-face-107",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 107",
+      "box": [
+        0.13828125,
+        0.5214899713467048,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345970372327",
+      "identity": "astelytics_static_7b75e132-f0f2-45e5-b613-e72a7f1cfc85",
+      "galleryId": "gallery-grid-a-face-108",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 108",
+      "box": [
+        0.953125,
+        0.6504297994269341,
+        0.0296875,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345970369265",
+      "identity": "astelytics_static_c19a6ef4-289c-405c-98de-0e0c256af9f3",
+      "galleryId": "gallery-grid-a-face-109",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 109",
+      "box": [
+        0.94921875,
+        0.2679083094555874,
+        0.034375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345970373683",
+      "identity": "astelytics_static_1f7a2b67-1244-446c-b2d6-5756d08053cc",
+      "galleryId": "gallery-grid-a-face-110",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 110",
+      "box": [
+        0.825,
+        0.5214899713467048,
+        0.0328125,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345970372526",
+      "identity": "astelytics_static_4c9c330e-75e4-4eab-8aef-5f62377f644b",
+      "galleryId": "gallery-grid-a-face-111",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 111",
+      "box": [
+        0.63828125,
+        0.8939828080229226,
+        0.034375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345971138326",
+      "identity": "astelytics_static_36018736-70d8-4037-b0a1-fc8ca663405d",
+      "galleryId": "gallery-grid-a-face-112",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 112",
+      "box": [
+        0.51328125,
+        0.8954154727793696,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345971137931",
+      "identity": "astelytics_static_8a66b225-fe68-4442-886e-3596590589e1",
+      "galleryId": "gallery-grid-a-face-113",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 113",
+      "box": [
+        0.7640625,
+        0.8997134670487106,
+        0.0328125,
+        0.07879656160458452
+      ]
+    },
+    {
+      "id": "1795345971138179",
+      "identity": "astelytics_static_6c949b27-4ddb-4894-bc38-3148f636f5fd",
+      "galleryId": "gallery-grid-a-face-114",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 114",
+      "box": [
+        0.7015625,
+        0.9011461318051576,
+        0.03203125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345971137497",
+      "identity": "astelytics_static_f6588f96-e773-4cbb-931c-a4ac8c30c6c6",
+      "galleryId": "gallery-grid-a-face-115",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 115",
+      "box": [
+        0.13984375,
+        0.8997134670487106,
+        0.03046875,
+        0.07306590257879657
+      ]
+    },
+    {
+      "id": "1795345971891692",
+      "identity": "astelytics_static_b44e6085-50b9-4962-839b-7c55fc4f657a",
+      "galleryId": "gallery-grid-a-face-116",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 116",
+      "box": [
+        0.8265625,
+        0.9040114613180515,
+        0.0296875,
+        0.07163323782234957
+      ]
+    },
+    {
+      "id": "1795345971893951",
+      "identity": "astelytics_static_a2b31767-77aa-468c-ad63-cd767dc66ad8",
+      "galleryId": "gallery-grid-a-face-117",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 117",
+      "box": [
+        0.0765625,
+        0.8982808022922636,
+        0.03203125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345971892770",
+      "identity": "astelytics_static_acb2ec12-7ea0-40eb-b2c4-5bb5a26824bb",
+      "galleryId": "gallery-grid-a-face-118",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 118",
+      "box": [
+        0.4515625,
+        0.8997134670487106,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345971893147",
+      "identity": "astelytics_static_10851331-48bf-4dfd-ab35-f9a25b75ae53",
+      "galleryId": "gallery-grid-a-face-119",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 119",
+      "box": [
+        0.5109375,
+        0.7707736389684814,
+        0.0328125,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345972649429",
+      "identity": "astelytics_static_1b4c0c72-3dca-4451-af1c-43de2e84039c",
+      "galleryId": "gallery-grid-a-face-120",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 120",
+      "box": [
+        0.95234375,
+        0.8954154727793696,
+        0.03046875,
+        0.07306590257879657
+      ]
+    },
+    {
+      "id": "1795345972649563",
+      "identity": "astelytics_static_00853cb0-34db-4e2e-854a-d5b7906d10d6",
+      "galleryId": "gallery-grid-a-face-121",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 121",
+      "box": [
+        0.3890625,
+        0.8982808022922636,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345972649770",
+      "identity": "astelytics_static_f8cced0d-8842-43ce-af90-15395d3fd008",
+      "galleryId": "gallery-grid-a-face-122",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 122",
+      "box": [
+        0.0140625,
+        0.8968481375358166,
+        0.03203125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345972649825",
+      "identity": "astelytics_static_f7fe87ae-96bf-4f96-acbf-e954ed3b36a5",
+      "galleryId": "gallery-grid-a-face-123",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 123",
+      "box": [
+        0.578125,
+        0.8968481375358166,
+        0.03203125,
+        0.07593123209169055
+      ]
+    },
+    {
+      "id": "1795345973268497",
+      "identity": "astelytics_static_d820332d-d2f9-4f51-b00a-3f142ddb5458",
+      "galleryId": "gallery-grid-a-face-124",
+      "sourceId": "gallery-grid-a",
+      "name": "Portrait Grid A \u00b7 Face 124",
+      "box": [
+        0.26015625,
+        0.8997134670487106,
+        0.0328125,
+        0.07449856733524356
+      ]
+    },
+    {
+      "id": "1795345974990431",
+      "identity": "astelytics_static_7200b0e1-7065-4651-944c-e5f60990bcbb",
+      "galleryId": "gallery-grid-b-face-1",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 1",
+      "box": [
+        0.38359375,
+        0.39255014326647564,
+        0.0359375,
+        0.09025787965616046
+      ]
+    },
+    {
+      "id": "1795345974990050",
+      "identity": "astelytics_static_abb3d844-7297-4030-9301-9a87497ffc7c",
+      "galleryId": "gallery-grid-b-face-2",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 2",
+      "box": [
+        0.19765625,
+        0.3982808022922636,
+        0.0359375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345974987880",
+      "identity": "astelytics_static_9622e805-15c4-4a1e-b235-fa0cf815268b",
+      "galleryId": "gallery-grid-b-face-3",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 3",
+      "box": [
+        0.709375,
+        0.014326647564469915,
+        0.0359375,
+        0.09025787965616046
+      ]
+    },
+    {
+      "id": "1795345974990478",
+      "identity": "astelytics_static_bf2d6509-e8bb-4b9a-a196-eb6ef27a8162",
+      "galleryId": "gallery-grid-b-face-4",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 4",
+      "box": [
+        0.81953125,
+        0.014326647564469915,
+        0.0359375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345975754701",
+      "identity": "astelytics_static_5accfebe-5838-4374-a221-506932868822",
+      "galleryId": "gallery-grid-b-face-5",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 5",
+      "box": [
+        0.64140625,
+        0.5143266475644699,
+        0.03984375,
+        0.1017191977077364
+      ]
+    },
+    {
+      "id": "1795345975754116",
+      "identity": "astelytics_static_e2e543b7-2ae5-4757-8941-d9bb46120a74",
+      "galleryId": "gallery-grid-b-face-6",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 6",
+      "box": [
+        0.01171875,
+        0.008595988538681949,
+        0.03671875,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345975754963",
+      "identity": "astelytics_static_2c571f92-5e4e-4646-b6d2-fa5f9fca4ebb",
+      "galleryId": "gallery-grid-b-face-7",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 7",
+      "box": [
+        0.7078125,
+        0.7679083094555874,
+        0.03828125,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345975754791",
+      "identity": "astelytics_static_7a10f718-48c9-410a-9896-56f2bce5b303",
+      "galleryId": "gallery-grid-b-face-8",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 8",
+      "box": [
+        0.31796875,
+        0.5186246418338109,
+        0.03828125,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345976510450",
+      "identity": "astelytics_static_90cfce0a-09dc-4cdb-a878-001bdb350746",
+      "galleryId": "gallery-grid-b-face-9",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 9",
+      "box": [
+        0.57890625,
+        0.39255014326647564,
+        0.03671875,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345976512852",
+      "identity": "astelytics_static_8302669a-8312-4ce8-a46f-467f9b16cb67",
+      "galleryId": "gallery-grid-b-face-10",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 10",
+      "box": [
+        0.13984375,
+        0.5128939828080229,
+        0.0390625,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345976512642",
+      "identity": "astelytics_static_f88b949e-c298-4ac9-a9af-d3e6b4deb1fe",
+      "galleryId": "gallery-grid-b-face-11",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 11",
+      "box": [
+        0.88359375,
+        0.14183381088825214,
+        0.0375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345976512343",
+      "identity": "astelytics_static_f9b208d2-9612-410c-bcf5-1cccd26532f2",
+      "galleryId": "gallery-grid-b-face-12",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 12",
+      "box": [
+        0.075,
+        0.2693409742120344,
+        0.03671875,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345977299831",
+      "identity": "astelytics_static_f0545509-1ad7-4b39-adfd-2a8685d0fea4",
+      "galleryId": "gallery-grid-b-face-13",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 13",
+      "box": [
+        0.88359375,
+        0.5143266475644699,
+        0.0375,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345977300323",
+      "identity": "astelytics_static_2f9abf59-1416-4278-a33a-b4daabf835d2",
+      "galleryId": "gallery-grid-b-face-14",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 14",
+      "box": [
+        0.8859375,
+        0.6418338108882522,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345977302124",
+      "identity": "astelytics_static_c500bb82-50ca-433e-bc43-cffc4606ce42",
+      "galleryId": "gallery-grid-b-face-15",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 15",
+      "box": [
+        0.25234375,
+        0.2636103151862464,
+        0.03828125,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345977302544",
+      "identity": "astelytics_static_3077810f-899b-4c69-b56b-0a775468a18f",
+      "galleryId": "gallery-grid-b-face-16",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 16",
+      "box": [
+        0.38359375,
+        0.008595988538681949,
+        0.03828125,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345978100040",
+      "identity": "astelytics_static_c6f6cd73-b635-4e3c-8eb9-fa8115ccf936",
+      "galleryId": "gallery-grid-b-face-17",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 17",
+      "box": [
+        0.0765625,
+        0.5143266475644699,
+        0.0375,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345978103533",
+      "identity": "astelytics_static_7c88c540-0cc4-4fd9-b2db-6232a8ee3006",
+      "galleryId": "gallery-grid-b-face-18",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 18",
+      "box": [
+        0.7078125,
+        0.14040114613180515,
+        0.0375,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345978102352",
+      "identity": "astelytics_static_2612793b-6aff-422c-ae97-574756d5fa47",
+      "galleryId": "gallery-grid-b-face-19",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 19",
+      "box": [
+        0.57578125,
+        0.01002865329512894,
+        0.0390625,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345978102151",
+      "identity": "astelytics_static_e4a9fa0d-a46a-421a-83cd-ee99193209aa",
+      "galleryId": "gallery-grid-b-face-20",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 20",
+      "box": [
+        0.44765625,
+        0.2636103151862464,
+        0.03828125,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345978871080",
+      "identity": "astelytics_static_39ee440a-9b28-4c17-813e-5c47e171c596",
+      "galleryId": "gallery-grid-b-face-21",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 21",
+      "box": [
+        0.64296875,
+        0.011461318051575931,
+        0.03828125,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345978874891",
+      "identity": "astelytics_static_0feb9b57-740d-4a8a-80a4-00108b21ea76",
+      "galleryId": "gallery-grid-b-face-22",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 22",
+      "box": [
+        0.81875,
+        0.38968481375358166,
+        0.03828125,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345978874716",
+      "identity": "astelytics_static_bace7eeb-e6ab-47da-a92f-dbb402a2f09b",
+      "galleryId": "gallery-grid-b-face-23",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 23",
+      "box": [
+        0.64296875,
+        0.7636103151862464,
+        0.03828125,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345978874509",
+      "identity": "astelytics_static_845c5bf8-eb4c-4102-a8d8-468677a7e54e",
+      "galleryId": "gallery-grid-b-face-24",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 24",
+      "box": [
+        0.70859375,
+        0.26504297994269344,
+        0.03671875,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345979666774",
+      "identity": "astelytics_static_f3c073e9-c5ca-4655-a8a0-06edc1e05a66",
+      "galleryId": "gallery-grid-b-face-25",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 25",
+      "box": [
+        0.31875,
+        0.6432664756446992,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345979669697",
+      "identity": "astelytics_static_dd4c2b43-d5e7-4dad-8da7-cf8043bc2c58",
+      "galleryId": "gallery-grid-b-face-26",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 26",
+      "box": [
+        0.14140625,
+        0.2679083094555874,
+        0.0359375,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345979669302",
+      "identity": "astelytics_static_1b889ace-e92c-4292-824b-df990d11bdae",
+      "galleryId": "gallery-grid-b-face-27",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 27",
+      "box": [
+        0.38203125,
+        0.6361031518624641,
+        0.03828125,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345979669346",
+      "identity": "astelytics_static_f220ac2b-a4f0-4898-bd7b-82baf0f5c92f",
+      "galleryId": "gallery-grid-b-face-28",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 28",
+      "box": [
+        0.14140625,
+        0.012893982808022923,
+        0.0390625,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345980432017",
+      "identity": "astelytics_static_0c913d05-a57f-46b5-80d3-1df57a5d62a9",
+      "galleryId": "gallery-grid-b-face-29",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 29",
+      "box": [
+        0.2515625,
+        0.6461318051575932,
+        0.0359375,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345980430624",
+      "identity": "astelytics_static_27f76b22-896a-4bb8-bd3a-1dbfc2652d0d",
+      "galleryId": "gallery-grid-b-face-30",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 30",
+      "box": [
+        0.5765625,
+        0.2607449856733524,
+        0.03828125,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345980432209",
+      "identity": "astelytics_static_4427389b-3022-49f2-bb41-225ec3effe02",
+      "galleryId": "gallery-grid-b-face-31",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 31",
+      "box": [
+        0.81953125,
+        0.5114613180515759,
+        0.03984375,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345980432197",
+      "identity": "astelytics_static_2a298aff-f5df-4c29-ab6b-ca2f186df676",
+      "galleryId": "gallery-grid-b-face-32",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 32",
+      "box": [
+        0.2515625,
+        0.7636103151862464,
+        0.03828125,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345981193753",
+      "identity": "astelytics_static_be3262c9-87a3-411a-bbc3-2c6cd3a3a3ea",
+      "galleryId": "gallery-grid-b-face-33",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 33",
+      "box": [
+        0.44765625,
+        0.7636103151862464,
+        0.0390625,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345981194658",
+      "identity": "astelytics_static_17dc3495-5ab6-455d-808d-a92df3c79a15",
+      "galleryId": "gallery-grid-b-face-34",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 34",
+      "box": [
+        0.7078125,
+        0.5143266475644699,
+        0.0375,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345981194691",
+      "identity": "astelytics_static_03c21181-52a6-459b-aacd-520f8869c6e0",
+      "galleryId": "gallery-grid-b-face-35",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 35",
+      "box": [
+        0.81875,
+        0.6432664756446992,
+        0.0375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345981195552",
+      "identity": "astelytics_static_465a4372-a5e5-4e8e-ae64-e5adb39fecaa",
+      "galleryId": "gallery-grid-b-face-36",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 36",
+      "box": [
+        0.51171875,
+        0.0071633237822349575,
+        0.0375,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345981955767",
+      "identity": "astelytics_static_ec4159fd-6323-4cb9-82d8-5fae220d3a1e",
+      "galleryId": "gallery-grid-b-face-37",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 37",
+      "box": [
+        0.1421875,
+        0.3939828080229226,
+        0.03515625,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345981956326",
+      "identity": "astelytics_static_18201cd0-f6ce-4d40-a9c8-efbea4b00dda",
+      "galleryId": "gallery-grid-b-face-38",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 38",
+      "box": [
+        0.19921875,
+        0.017191977077363897,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345981957089",
+      "identity": "astelytics_static_f6002131-a510-425f-b416-f3fc670f7a2f",
+      "galleryId": "gallery-grid-b-face-39",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 39",
+      "box": [
+        0.2546875,
+        0.14040114613180515,
+        0.03359375,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345981957561",
+      "identity": "astelytics_static_c3c276d1-1327-4243-ac96-1727aa28d25f",
+      "galleryId": "gallery-grid-b-face-40",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 40",
+      "box": [
+        0.075,
+        0.008595988538681949,
+        0.0390625,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345982716899",
+      "identity": "astelytics_static_b629237e-c2b8-45fc-ba8f-7a9facc52635",
+      "galleryId": "gallery-grid-b-face-41",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 41",
+      "box": [
+        0.64375,
+        0.6446991404011462,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345982718062",
+      "identity": "astelytics_static_aba8f196-8f3f-4bac-93d9-6af08bb0586f",
+      "galleryId": "gallery-grid-b-face-42",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 42",
+      "box": [
+        0.884375,
+        0.7650429799426934,
+        0.03828125,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345982718368",
+      "identity": "astelytics_static_7f45334e-c3d1-4e57-bbc2-d3b25be0393a",
+      "galleryId": "gallery-grid-b-face-43",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 43",
+      "box": [
+        0.58046875,
+        0.5200573065902578,
+        0.0359375,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345982717228",
+      "identity": "astelytics_static_358dd738-9373-4172-bddb-a61bf73be8de",
+      "galleryId": "gallery-grid-b-face-44",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 44",
+      "box": [
+        0.88515625,
+        0.2621776504297994,
+        0.03828125,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345983483548",
+      "identity": "astelytics_static_aa3d4d98-4529-4866-8d75-8a93d678c83f",
+      "galleryId": "gallery-grid-b-face-45",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 45",
+      "box": [
+        0.9515625,
+        0.014326647564469915,
+        0.03359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345983484789",
+      "identity": "astelytics_static_5002b815-5571-454d-a885-49ddea305403",
+      "galleryId": "gallery-grid-b-face-46",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 46",
+      "box": [
+        0.0765625,
+        0.7664756446991404,
+        0.0375,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345983483598",
+      "identity": "astelytics_static_848abbce-634b-467e-a1ce-e28fa5cfca02",
+      "galleryId": "gallery-grid-b-face-47",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 47",
+      "box": [
+        0.25390625,
+        0.39255014326647564,
+        0.03671875,
+        0.09025787965616046
+      ]
+    },
+    {
+      "id": "1795345983484769",
+      "identity": "astelytics_static_63b67eee-ca24-41ab-b69c-e733dc65fa17",
+      "galleryId": "gallery-grid-b-face-48",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 48",
+      "box": [
+        0.76484375,
+        0.2679083094555874,
+        0.0328125,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345984240608",
+      "identity": "astelytics_static_4762bb29-da05-4463-b4df-2c9511767bc7",
+      "galleryId": "gallery-grid-b-face-49",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 49",
+      "box": [
+        0.88671875,
+        0.012893982808022923,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345984242972",
+      "identity": "astelytics_static_8179020d-77dc-4d1d-80f5-1c9fa144758f",
+      "galleryId": "gallery-grid-b-face-50",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 50",
+      "box": [
+        0.31953125,
+        0.13896848137535817,
+        0.03828125,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345984242416",
+      "identity": "astelytics_static_f7e9b4f8-62f7-4e17-89c6-93eeb54d7d70",
+      "galleryId": "gallery-grid-b-face-51",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 51",
+      "box": [
+        0.384375,
+        0.2621776504297994,
+        0.03671875,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345984242450",
+      "identity": "astelytics_static_aba8ba64-42e9-45b4-a03e-d10a456e800e",
+      "galleryId": "gallery-grid-b-face-52",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 52",
+      "box": [
+        0.884375,
+        0.39111747851002865,
+        0.034375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345985013449",
+      "identity": "astelytics_static_63f9b76f-c219-4bc7-86b1-6e9412981b19",
+      "galleryId": "gallery-grid-b-face-53",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 53",
+      "box": [
+        0.31953125,
+        0.01002865329512894,
+        0.0375,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345985008770",
+      "identity": "astelytics_static_3d27c3b0-b0fe-4719-b4d1-c0739659ac7c",
+      "galleryId": "gallery-grid-b-face-54",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 54",
+      "box": [
+        0.3828125,
+        0.5114613180515759,
+        0.03984375,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345985013397",
+      "identity": "astelytics_static_133085f3-c32e-4abe-a879-f6fb320c966e",
+      "galleryId": "gallery-grid-b-face-55",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 55",
+      "box": [
+        0.57890625,
+        0.14040114613180515,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345985013378",
+      "identity": "astelytics_static_3c53e71f-6a37-46ea-91f2-db36ddde9b5f",
+      "galleryId": "gallery-grid-b-face-56",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 56",
+      "box": [
+        0.31796875,
+        0.2636103151862464,
+        0.0390625,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345985780709",
+      "identity": "astelytics_static_56f35324-b55c-4cc6-9ba6-1d5efd40d73c",
+      "galleryId": "gallery-grid-b-face-57",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 57",
+      "box": [
+        0.0125,
+        0.39255014326647564,
+        0.03515625,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345985782056",
+      "identity": "astelytics_static_f125435a-96a7-4585-bdf5-a9492ad68404",
+      "galleryId": "gallery-grid-b-face-58",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 58",
+      "box": [
+        0.5125,
+        0.5128939828080229,
+        0.03828125,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345985782814",
+      "identity": "astelytics_static_8dbe8bac-6a03-46a7-a755-837326e06a76",
+      "galleryId": "gallery-grid-b-face-59",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 59",
+      "box": [
+        0.70859375,
+        0.3939828080229226,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345985782123",
+      "identity": "astelytics_static_5f5b13d4-b9cc-4421-820e-02beb13cbc76",
+      "galleryId": "gallery-grid-b-face-60",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 60",
+      "box": [
+        0.578125,
+        0.7621776504297995,
+        0.03984375,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345986563254",
+      "identity": "astelytics_static_a380fcbd-9bb6-41bf-a98c-0cfa746e3a2e",
+      "galleryId": "gallery-grid-b-face-61",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 61",
+      "box": [
+        0.0109375,
+        0.7636103151862464,
+        0.0390625,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345986564591",
+      "identity": "astelytics_static_cf4fbf23-82a0-4297-a6c7-821673ee7fbc",
+      "galleryId": "gallery-grid-b-face-62",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 62",
+      "box": [
+        0.81953125,
+        0.7679083094555874,
+        0.03828125,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345986564995",
+      "identity": "astelytics_static_83165609-4159-4707-83c4-9e069903029e",
+      "galleryId": "gallery-grid-b-face-63",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 63",
+      "box": [
+        0.38515625,
+        0.14040114613180515,
+        0.03671875,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345986564245",
+      "identity": "astelytics_static_17c823a9-5397-423b-b35a-807255fba99f",
+      "galleryId": "gallery-grid-b-face-64",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 64",
+      "box": [
+        0.1984375,
+        0.7779369627507163,
+        0.0328125,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345987339813",
+      "identity": "astelytics_static_73dbe74a-e9f3-4151-bd5a-cad2505fe656",
+      "galleryId": "gallery-grid-b-face-65",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 65",
+      "box": [
+        0.70859375,
+        0.6461318051575932,
+        0.03515625,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345987340413",
+      "identity": "astelytics_static_b3f89283-f2e1-4929-9db2-d13fc6b8369f",
+      "galleryId": "gallery-grid-b-face-66",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 66",
+      "box": [
+        0.0109375,
+        0.2621776504297994,
+        0.03515625,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345987340060",
+      "identity": "astelytics_static_be6b55c8-f48d-417a-9755-28c6723b7d9f",
+      "galleryId": "gallery-grid-b-face-67",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 67",
+      "box": [
+        0.765625,
+        0.6475644699140402,
+        0.03125,
+        0.08022922636103152
+      ]
+    },
+    {
+      "id": "1795345987340447",
+      "identity": "astelytics_static_cea99299-ae6e-489d-aabe-4aed260af973",
+      "galleryId": "gallery-grid-b-face-68",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 68",
+      "box": [
+        0.1984375,
+        0.2679083094555874,
+        0.0359375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345988136767",
+      "identity": "astelytics_static_3fa1517a-00df-4c40-a63a-870896f7ad14",
+      "galleryId": "gallery-grid-b-face-69",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 69",
+      "box": [
+        0.95,
+        0.26504297994269344,
+        0.03828125,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345988135910",
+      "identity": "astelytics_static_063e7725-cb8b-45b1-ae3c-21a454ef1d09",
+      "galleryId": "gallery-grid-b-face-70",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 70",
+      "box": [
+        0.6453125,
+        0.3997134670487106,
+        0.0328125,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345988136035",
+      "identity": "astelytics_static_08d3ccb6-7a25-480b-9894-688b9477b2d1",
+      "galleryId": "gallery-grid-b-face-71",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 71",
+      "box": [
+        0.51328125,
+        0.26504297994269344,
+        0.03515625,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345988136028",
+      "identity": "astelytics_static_12e170ba-8483-4433-9057-a038bd865c1f",
+      "galleryId": "gallery-grid-b-face-72",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 72",
+      "box": [
+        0.384375,
+        0.7650429799426934,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345988908553",
+      "identity": "astelytics_static_61590aea-a475-4ebe-a555-958feb5fce03",
+      "galleryId": "gallery-grid-b-face-73",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 73",
+      "box": [
+        0.140625,
+        0.7679083094555874,
+        0.0375,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345988911687",
+      "identity": "astelytics_static_30f43ef8-2510-4cc0-bf18-c662a8d06be1",
+      "galleryId": "gallery-grid-b-face-74",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 74",
+      "box": [
+        0.6421875,
+        0.2693409742120344,
+        0.0359375,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345988911680",
+      "identity": "astelytics_static_169fcce1-2eca-4500-811c-946e2d54571c",
+      "galleryId": "gallery-grid-b-face-75",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 75",
+      "box": [
+        0.45,
+        0.38968481375358166,
+        0.0359375,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345988911367",
+      "identity": "astelytics_static_b081226a-4f9f-47e3-a3a5-da540c5570e7",
+      "galleryId": "gallery-grid-b-face-76",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 76",
+      "box": [
+        0.14140625,
+        0.14326647564469913,
+        0.03671875,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345989692481",
+      "identity": "astelytics_static_ea67c85c-f790-4697-9513-80eb9fbe0d53",
+      "galleryId": "gallery-grid-b-face-77",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 77",
+      "box": [
+        0.4484375,
+        0.5114613180515759,
+        0.03828125,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345989690396",
+      "identity": "astelytics_static_df5a17f0-e3e8-4938-a36b-9f706c627011",
+      "galleryId": "gallery-grid-b-face-78",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 78",
+      "box": [
+        0.95,
+        0.5171919770773639,
+        0.03359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345989693744",
+      "identity": "astelytics_static_362f7a12-6080-4c96-95ae-ae5442aba6f7",
+      "galleryId": "gallery-grid-b-face-79",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 79",
+      "box": [
+        0.765625,
+        0.7722063037249284,
+        0.0328125,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345989692934",
+      "identity": "astelytics_static_4f7091a4-1270-436b-b872-1ae4ee120cd0",
+      "galleryId": "gallery-grid-b-face-80",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 80",
+      "box": [
+        0.64375,
+        0.14040114613180515,
+        0.0359375,
+        0.09025787965616046
+      ]
+    },
+    {
+      "id": "1795345990465482",
+      "identity": "astelytics_static_fe52bda9-9493-4477-a980-18e03f655584",
+      "galleryId": "gallery-grid-b-face-81",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 81",
+      "box": [
+        0.1984375,
+        0.5200573065902578,
+        0.034375,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345990464535",
+      "identity": "astelytics_static_3e4c6182-6663-4b9c-8baa-3e3bb2a13c42",
+      "galleryId": "gallery-grid-b-face-82",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 82",
+      "box": [
+        0.81875,
+        0.14040114613180515,
+        0.03828125,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345990466686",
+      "identity": "astelytics_static_e7cc79aa-fee9-477f-ba29-944f8e2cf578",
+      "galleryId": "gallery-grid-b-face-83",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 83",
+      "box": [
+        0.25234375,
+        0.008595988538681949,
+        0.0390625,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345990466048",
+      "identity": "astelytics_static_cb6fc2a6-2ebc-4966-bc43-96cd5823a422",
+      "galleryId": "gallery-grid-b-face-84",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 84",
+      "box": [
+        0.07734375,
+        0.3954154727793696,
+        0.034375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345991233085",
+      "identity": "astelytics_static_92b0a186-e5eb-4cb8-8a3c-83e761b11d12",
+      "galleryId": "gallery-grid-b-face-85",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 85",
+      "box": [
+        0.57890625,
+        0.6389684813753582,
+        0.0359375,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345991235246",
+      "identity": "astelytics_static_d4697da1-3092-434e-ae13-48208029a158",
+      "galleryId": "gallery-grid-b-face-86",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 86",
+      "box": [
+        0.0125,
+        0.6418338108882522,
+        0.03515625,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345991235269",
+      "identity": "astelytics_static_ba6b4af4-1edd-468c-98f9-0970b306d177",
+      "galleryId": "gallery-grid-b-face-87",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 87",
+      "box": [
+        0.45,
+        0.01002865329512894,
+        0.03828125,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345991235050",
+      "identity": "astelytics_static_56b295a6-9039-4993-8fdf-35cc2a6cd74b",
+      "galleryId": "gallery-grid-b-face-88",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 88",
+      "box": [
+        0.76640625,
+        0.14326647564469913,
+        0.03359375,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345991999965",
+      "identity": "astelytics_static_6897f46f-5b8e-465d-b5f2-29c46ac24bf5",
+      "galleryId": "gallery-grid-b-face-89",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 89",
+      "box": [
+        0.0109375,
+        0.5128939828080229,
+        0.0359375,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345991997693",
+      "identity": "astelytics_static_800a0700-5f85-4b34-80aa-20bf62041abc",
+      "galleryId": "gallery-grid-b-face-90",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 90",
+      "box": [
+        0.765625,
+        0.014326647564469915,
+        0.03515625,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345992000614",
+      "identity": "astelytics_static_c3e32063-576e-41f7-bcb4-7524c817faeb",
+      "galleryId": "gallery-grid-b-face-91",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 91",
+      "box": [
+        0.51328125,
+        0.3939828080229226,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345992000858",
+      "identity": "astelytics_static_5868302f-24c2-4056-ab34-9cbfd00a3067",
+      "galleryId": "gallery-grid-b-face-92",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 92",
+      "box": [
+        0.24921875,
+        0.5128939828080229,
+        0.03984375,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345992762609",
+      "identity": "astelytics_static_94f05aed-43dd-46f4-9d54-f30984174366",
+      "galleryId": "gallery-grid-b-face-93",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 93",
+      "box": [
+        0.8171875,
+        0.2593123209169054,
+        0.03984375,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345992763981",
+      "identity": "astelytics_static_20e230da-fe98-4292-88b9-5e561a94287c",
+      "galleryId": "gallery-grid-b-face-94",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 94",
+      "box": [
+        0.2,
+        0.14469914040114612,
+        0.03203125,
+        0.08166189111747851
+      ]
+    },
+    {
+      "id": "1795345992763437",
+      "identity": "astelytics_static_84a6db6e-13eb-4649-b568-acac49fb5ae5",
+      "galleryId": "gallery-grid-b-face-95",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 95",
+      "box": [
+        0.0765625,
+        0.6461318051575932,
+        0.0359375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345992763627",
+      "identity": "astelytics_static_8ce319cf-633d-41d6-897a-c16f8a3087e1",
+      "galleryId": "gallery-grid-b-face-96",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 96",
+      "box": [
+        0.3171875,
+        0.7636103151862464,
+        0.040625,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345993536888",
+      "identity": "astelytics_static_13daa31d-ab0f-4c88-bbf9-d5107aec34c4",
+      "galleryId": "gallery-grid-b-face-97",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 97",
+      "box": [
+        0.2,
+        0.6446991404011462,
+        0.034375,
+        0.08595988538681948
+      ]
+    },
+    {
+      "id": "1795345993539718",
+      "identity": "astelytics_static_56a579b5-9d00-4ed5-852b-793129ce55d1",
+      "galleryId": "gallery-grid-b-face-98",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 98",
+      "box": [
+        0.44921875,
+        0.6418338108882522,
+        0.03515625,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345993539756",
+      "identity": "astelytics_static_3bc8d48e-aff6-460b-99ed-46eb4da9db6a",
+      "galleryId": "gallery-grid-b-face-99",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 99",
+      "box": [
+        0.078125,
+        0.14469914040114612,
+        0.034375,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345993539882",
+      "identity": "astelytics_static_6c56bcee-d2dc-475f-b5b7-13015d9e387d",
+      "galleryId": "gallery-grid-b-face-100",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 100",
+      "box": [
+        0.95078125,
+        0.14040114613180515,
+        0.034375,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345994287728",
+      "identity": "astelytics_static_de7d3f81-d5b6-4a7b-849b-0de66148617c",
+      "galleryId": "gallery-grid-b-face-101",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 101",
+      "box": [
+        0.94921875,
+        0.38968481375358166,
+        0.03515625,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345994287505",
+      "identity": "astelytics_static_f0c285f9-d0b9-4d84-8d9a-b97aea0ac613",
+      "galleryId": "gallery-grid-b-face-102",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 102",
+      "box": [
+        0.95,
+        0.6418338108882522,
+        0.03515625,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345994287513",
+      "identity": "astelytics_static_ed70cfb8-0301-46b7-b2dd-686678cccc63",
+      "galleryId": "gallery-grid-b-face-103",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 103",
+      "box": [
+        0.95,
+        0.7664756446991404,
+        0.034375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345994287407",
+      "identity": "astelytics_static_eabb66c9-e7f5-4591-bd90-9d589a893263",
+      "galleryId": "gallery-grid-b-face-104",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 104",
+      "box": [
+        0.13984375,
+        0.6404011461318052,
+        0.03828125,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345995039110",
+      "identity": "astelytics_static_bdf8dd64-aa55-411e-889f-a5c072d38de2",
+      "galleryId": "gallery-grid-b-face-105",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 105",
+      "box": [
+        0.01171875,
+        0.13896848137535817,
+        0.03515625,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345995042098",
+      "identity": "astelytics_static_afe3eaee-8ecb-4bf7-b4eb-7a1009cf9cb7",
+      "galleryId": "gallery-grid-b-face-106",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 106",
+      "box": [
+        0.45078125,
+        0.14183381088825214,
+        0.03515625,
+        0.09025787965616046
+      ]
+    },
+    {
+      "id": "1795345995042190",
+      "identity": "astelytics_static_435cb008-6953-41a2-8a5e-424df3b31eba",
+      "galleryId": "gallery-grid-b-face-107",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 107",
+      "box": [
+        0.765625,
+        0.3982808022922636,
+        0.0328125,
+        0.08452722063037249
+      ]
+    },
+    {
+      "id": "1795345995041135",
+      "identity": "astelytics_static_5c978ae8-0932-475d-9955-a259755af34c",
+      "galleryId": "gallery-grid-b-face-108",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 108",
+      "box": [
+        0.76484375,
+        0.5186246418338109,
+        0.0328125,
+        0.08739255014326648
+      ]
+    },
+    {
+      "id": "1795345995821894",
+      "identity": "astelytics_static_737100ee-9c50-4fed-a126-66c19b7ffadc",
+      "galleryId": "gallery-grid-b-face-109",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 109",
+      "box": [
+        0.14140625,
+        0.8925501432664756,
+        0.03828125,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345995818777",
+      "identity": "astelytics_static_af28ce22-b3dd-40a0-90fd-555eb1ce079e",
+      "galleryId": "gallery-grid-b-face-110",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 110",
+      "box": [
+        0.51484375,
+        0.6389684813753582,
+        0.03515625,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345995821813",
+      "identity": "astelytics_static_c0b960c7-b126-4b14-b042-c32e11175e82",
+      "galleryId": "gallery-grid-b-face-111",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 111",
+      "box": [
+        0.5125,
+        0.7650429799426934,
+        0.03671875,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345995820646",
+      "identity": "astelytics_static_ee458489-36e9-4e51-bde3-74a726f17c8e",
+      "galleryId": "gallery-grid-b-face-112",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 112",
+      "box": [
+        0.31640625,
+        0.39111747851002865,
+        0.0390625,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345996568048",
+      "identity": "astelytics_static_edbe3bf2-d12e-4c65-b145-6351ed7aeaef",
+      "galleryId": "gallery-grid-b-face-113",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 113",
+      "box": [
+        0.51171875,
+        0.8882521489971347,
+        0.0375,
+        0.09598853868194843
+      ]
+    },
+    {
+      "id": "1795345996568631",
+      "identity": "astelytics_static_03d78f98-52d7-4f30-ab92-6e8e837520d5",
+      "galleryId": "gallery-grid-b-face-114",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 114",
+      "box": [
+        0.51328125,
+        0.13896848137535817,
+        0.0359375,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345996568295",
+      "identity": "astelytics_static_218a0cac-e67d-44db-85a9-fc42caa41558",
+      "galleryId": "gallery-grid-b-face-115",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 115",
+      "box": [
+        0.5765625,
+        0.8868194842406877,
+        0.0375,
+        0.09169054441260745
+      ]
+    },
+    {
+      "id": "1795345996568572",
+      "identity": "astelytics_static_cf0ac241-49e5-44ce-a628-9e5f8b2457b0",
+      "galleryId": "gallery-grid-b-face-116",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 116",
+      "box": [
+        0.0125,
+        0.8882521489971347,
+        0.03515625,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345997336247",
+      "identity": "astelytics_static_c79a6eeb-cf61-42b5-a2c9-dd34cf6aaa5d",
+      "galleryId": "gallery-grid-b-face-117",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 117",
+      "box": [
+        0.19765625,
+        0.8911174785100286,
+        0.0359375,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345997338616",
+      "identity": "astelytics_static_13cfd2a8-bd76-4ba0-bd10-fb44e9a13e84",
+      "galleryId": "gallery-grid-b-face-118",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 118",
+      "box": [
+        0.44609375,
+        0.8868194842406877,
+        0.0390625,
+        0.10028653295128939
+      ]
+    },
+    {
+      "id": "1795345997338050",
+      "identity": "astelytics_static_334e2bde-87b8-49a8-8e98-16eeea77bd55",
+      "galleryId": "gallery-grid-b-face-119",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 119",
+      "box": [
+        0.6421875,
+        0.8868194842406877,
+        0.03828125,
+        0.09742120343839542
+      ]
+    },
+    {
+      "id": "1795345997338268",
+      "identity": "astelytics_static_c2b863b9-ebeb-4ba1-aec3-bffc0567cfd2",
+      "galleryId": "gallery-grid-b-face-120",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 120",
+      "box": [
+        0.7640625,
+        0.8939828080229226,
+        0.0328125,
+        0.0830945558739255
+      ]
+    },
+    {
+      "id": "1795345998091954",
+      "identity": "astelytics_static_fc4931ca-3db7-4a26-99bf-04c0fefa20b4",
+      "galleryId": "gallery-grid-b-face-121",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 121",
+      "box": [
+        0.88515625,
+        0.8925501432664756,
+        0.0359375,
+        0.09025787965616046
+      ]
+    },
+    {
+      "id": "1795345998093814",
+      "identity": "astelytics_static_85b636c9-a64e-4760-bc4d-c8443639a120",
+      "galleryId": "gallery-grid-b-face-122",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 122",
+      "box": [
+        0.95078125,
+        0.8896848137535817,
+        0.034375,
+        0.08882521489971347
+      ]
+    },
+    {
+      "id": "1795345998091712",
+      "identity": "astelytics_static_45bac108-d8a4-4bc7-9329-26b182cbc39a",
+      "galleryId": "gallery-grid-b-face-123",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 123",
+      "box": [
+        0.70625,
+        0.8925501432664756,
+        0.03828125,
+        0.09312320916905444
+      ]
+    },
+    {
+      "id": "1795345998093340",
+      "identity": "astelytics_static_a4e1b866-716e-4cb6-8fb2-3f3b80c30632",
+      "galleryId": "gallery-grid-b-face-124",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 124",
+      "box": [
+        0.8171875,
+        0.8810888252148997,
+        0.040625,
+        0.0988538681948424
+      ]
+    },
+    {
+      "id": "1795345998719865",
+      "identity": "astelytics_static_c29fd302-0519-4c27-aa12-b8582e79fb5b",
+      "galleryId": "gallery-grid-b-face-125",
+      "sourceId": "gallery-grid-b",
+      "name": "Portrait Grid B \u00b7 Face 125",
+      "box": [
+        0.24921875,
+        0.8868194842406877,
+        0.03828125,
+        0.09455587392550144
+      ]
+    },
+    {
+      "id": "1795345999954990",
+      "identity": "astelytics_static_d81cda2a-32b9-4fc7-84a3-e51b1ac163b2",
+      "galleryId": "gallery-airport-face-1",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 1",
+      "box": [
+        0.8578125,
+        0.406993006993007,
+        0.0375,
+        0.09090909090909091
+      ]
+    },
+    {
+      "id": "1795345999952299",
+      "identity": "astelytics_static_5ecc4e57-d122-471e-8f98-83d3f2104987",
+      "galleryId": "gallery-airport-face-2",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 2",
+      "box": [
+        0.2921875,
+        0.579020979020979,
+        0.05703125,
+        0.13286713286713286
+      ]
+    },
+    {
+      "id": "1795345999954699",
+      "identity": "astelytics_static_ce8ec028-ec11-41cc-82fe-495da078716a",
+      "galleryId": "gallery-airport-face-3",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 3",
+      "box": [
+        0.13984375,
+        0.3958041958041958,
+        0.03125,
+        0.07552447552447553
+      ]
+    },
+    {
+      "id": "1795345999954024",
+      "identity": "astelytics_static_ef864d12-e4ae-420c-92e9-800dada6fdbe",
+      "galleryId": "gallery-airport-face-4",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 4",
+      "box": [
+        0.6484375,
+        0.41818181818181815,
+        0.0296875,
+        0.06853146853146853
+      ]
+    },
+    {
+      "id": "1795346000724234",
+      "identity": "astelytics_static_3465782c-09fd-49ec-96bd-89adad68948a",
+      "galleryId": "gallery-airport-face-5",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 5",
+      "box": [
+        0.58515625,
+        0.35664335664335667,
+        0.0234375,
+        0.05874125874125874
+      ]
+    },
+    {
+      "id": "1795346000726866",
+      "identity": "astelytics_static_8e18f624-733a-47fa-b76f-0606116e5128",
+      "galleryId": "gallery-airport-face-6",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 6",
+      "box": [
+        0.4953125,
+        0.34825174825174826,
+        0.028125,
+        0.06713286713286713
+      ]
+    },
+    {
+      "id": "1795346000726758",
+      "identity": "astelytics_static_c7257b51-9496-47b5-b833-6ce99cfd7d1e",
+      "galleryId": "gallery-airport-face-7",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 7",
+      "box": [
+        0.340625,
+        0.413986013986014,
+        0.03125,
+        0.07972027972027972
+      ]
+    },
+    {
+      "id": "1795346000726729",
+      "identity": "astelytics_static_18dac8d8-4d5c-4777-bdea-a91e06c03253",
+      "galleryId": "gallery-airport-face-8",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 8",
+      "box": [
+        0.75625,
+        0.3972027972027972,
+        0.021875,
+        0.05454545454545454
+      ]
+    },
+    {
+      "id": "1795346001392355",
+      "identity": "astelytics_static_1936c96d-5f03-4a2c-9ec2-7fb0dac0597b",
+      "galleryId": "gallery-airport-face-9",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 9",
+      "box": [
+        0.6890625,
+        0.38461538461538464,
+        0.021875,
+        0.05314685314685315
+      ]
+    },
+    {
+      "id": "1795346001392956",
+      "identity": "astelytics_static_97994cdb-be09-4f8c-930e-89b14a14ebae",
+      "galleryId": "gallery-airport-face-10",
+      "sourceId": "gallery-airport",
+      "name": "Airport Terminal \u00b7 Face 10",
+      "box": [
+        0.29609375,
+        0.3706293706293706,
+        0.02265625,
+        0.05174825174825175
+      ]
+    },
+    {
+      "id": "1795346003035343",
+      "identity": "astelytics_static_ff786b77-ab35-40b6-bb9e-21eaf24d886f",
+      "galleryId": "gallery-crowd-face-1",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 1",
+      "box": [
+        0.93125,
+        0.14825174825174825,
+        0.03125,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346003033204",
+      "identity": "astelytics_static_67baab9e-867a-474d-bf7d-5b89744a00bf",
+      "galleryId": "gallery-crowd-face-2",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 2",
+      "box": [
+        0.31953125,
+        0.17902097902097902,
+        0.03515625,
+        0.07692307692307693
+      ]
+    },
+    {
+      "id": "1795346003035864",
+      "identity": "astelytics_static_c8c80aea-8ea3-4ebd-babb-5c09d43cdf39",
+      "galleryId": "gallery-crowd-face-3",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 3",
+      "box": [
+        0.409375,
+        0.05874125874125874,
+        0.028125,
+        0.06573426573426573
+      ]
+    },
+    {
+      "id": "1795346003035563",
+      "identity": "astelytics_static_6a005f49-4fb9-45d7-9761-a4a40397cfe5",
+      "galleryId": "gallery-crowd-face-4",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 4",
+      "box": [
+        0.13203125,
+        0.2041958041958042,
+        0.0328125,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346003798463",
+      "identity": "astelytics_static_fd56c094-47ef-4a60-9791-c25f9b0518e8",
+      "galleryId": "gallery-crowd-face-5",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 5",
+      "box": [
+        0.16875,
+        0.17902097902097902,
+        0.02890625,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346003800709",
+      "identity": "astelytics_static_861c5176-6b61-4fb9-b1e4-f5c3cc5b19b0",
+      "galleryId": "gallery-crowd-face-6",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 6",
+      "box": [
+        0.40859375,
+        0.20279720279720279,
+        0.0359375,
+        0.08251748251748252
+      ]
+    },
+    {
+      "id": "1795346003799597",
+      "identity": "astelytics_static_51c557ff-e399-463b-aefb-715532de006a",
+      "galleryId": "gallery-crowd-face-7",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 7",
+      "box": [
+        0.69453125,
+        0.023776223776223775,
+        0.03046875,
+        0.06993006993006994
+      ]
+    },
+    {
+      "id": "1795346003799516",
+      "identity": "astelytics_static_3ec485e5-e5a1-4522-9a03-9a3af9ba3b71",
+      "galleryId": "gallery-crowd-face-8",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 8",
+      "box": [
+        0.6640625,
+        0.3384615384615385,
+        0.03671875,
+        0.08251748251748252
+      ]
+    },
+    {
+      "id": "1795346004562487",
+      "identity": "astelytics_static_ed401f7e-96b7-4441-bcb3-e55af2d89bc4",
+      "galleryId": "gallery-crowd-face-9",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 9",
+      "box": [
+        0.55546875,
+        0.3034965034965035,
+        0.03671875,
+        0.08251748251748252
+      ]
+    },
+    {
+      "id": "1795346004564428",
+      "identity": "astelytics_static_51ca887f-e8b8-4c12-a9b6-745450c8b5d5",
+      "galleryId": "gallery-crowd-face-10",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 10",
+      "box": [
+        0.9265625,
+        0.8041958041958042,
+        0.0515625,
+        0.12307692307692308
+      ]
+    },
+    {
+      "id": "1795346004564365",
+      "identity": "astelytics_static_a53317f1-9f39-41d4-9612-f8ddbfc3da73",
+      "galleryId": "gallery-crowd-face-11",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 11",
+      "box": [
+        0.73046875,
+        0.5328671328671328,
+        0.0484375,
+        0.11188811188811189
+      ]
+    },
+    {
+      "id": "1795346004564814",
+      "identity": "astelytics_static_4540e1a7-afec-4552-9618-b96d9ca34796",
+      "galleryId": "gallery-crowd-face-12",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 12",
+      "box": [
+        0.93046875,
+        0.5244755244755245,
+        0.04453125,
+        0.1020979020979021
+      ]
+    },
+    {
+      "id": "1795346005307648",
+      "identity": "astelytics_static_df14b2f5-1769-423a-9d74-cb735ff1d32d",
+      "galleryId": "gallery-crowd-face-13",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 13",
+      "box": [
+        0.58125,
+        0.4013986013986014,
+        0.04140625,
+        0.0993006993006993
+      ]
+    },
+    {
+      "id": "1795346005310226",
+      "identity": "astelytics_static_6e700935-9cba-4cdd-a9fd-697e6685791b",
+      "galleryId": "gallery-crowd-face-14",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 14",
+      "box": [
+        0.0078125,
+        0.4083916083916084,
+        0.03984375,
+        0.0965034965034965
+      ]
+    },
+    {
+      "id": "1795346005310399",
+      "identity": "astelytics_static_82fd9859-6be6-45c6-babe-43e5bdc3de8e",
+      "galleryId": "gallery-crowd-face-15",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 15",
+      "box": [
+        0.57578125,
+        0.5734265734265734,
+        0.0421875,
+        0.1006993006993007
+      ]
+    },
+    {
+      "id": "1795346005310554",
+      "identity": "astelytics_static_6f05b3af-ef95-4e77-8171-3796c1040bbf",
+      "galleryId": "gallery-crowd-face-16",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 16",
+      "box": [
+        0.7703125,
+        0.813986013986014,
+        0.05,
+        0.12307692307692308
+      ]
+    },
+    {
+      "id": "1795346006059140",
+      "identity": "astelytics_static_e854d136-c1ca-4227-b28d-127f87ab9c2e",
+      "galleryId": "gallery-crowd-face-17",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 17",
+      "box": [
+        0.47734375,
+        0.41818181818181815,
+        0.0453125,
+        0.1076923076923077
+      ]
+    },
+    {
+      "id": "1795346006059088",
+      "identity": "astelytics_static_cff801a7-bb9c-4801-bf6c-624ec2d6e672",
+      "galleryId": "gallery-crowd-face-18",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 18",
+      "box": [
+        0.6171875,
+        0.6755244755244755,
+        0.04765625,
+        0.1062937062937063
+      ]
+    },
+    {
+      "id": "1795346006063307",
+      "identity": "astelytics_static_55b304fd-c78a-4703-ab8d-e6308149cab2",
+      "galleryId": "gallery-crowd-face-19",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 19",
+      "box": [
+        0.7515625,
+        0.6811188811188811,
+        0.0484375,
+        0.11608391608391608
+      ]
+    },
+    {
+      "id": "1795346006063863",
+      "identity": "astelytics_static_3ea433ca-56e5-41e0-9eb9-fcbaade5b5cd",
+      "galleryId": "gallery-crowd-face-20",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 20",
+      "box": [
+        0.00078125,
+        0.5412587412587413,
+        0.046875,
+        0.11048951048951049
+      ]
+    },
+    {
+      "id": "1795346006818413",
+      "identity": "astelytics_static_123072d3-410a-4773-811e-9ebeb595f3db",
+      "galleryId": "gallery-crowd-face-21",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 21",
+      "box": [
+        0.08984375,
+        0.7706293706293706,
+        0.05,
+        0.11468531468531469
+      ]
+    },
+    {
+      "id": "1795346006818536",
+      "identity": "astelytics_static_6fe98123-0529-4c13-9d50-00189bc01f3a",
+      "galleryId": "gallery-crowd-face-22",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 22",
+      "box": [
+        0.21953125,
+        0.765034965034965,
+        0.05078125,
+        0.12307692307692308
+      ]
+    },
+    {
+      "id": "1795346006819837",
+      "identity": "astelytics_static_f1cad319-1482-4b51-bb9d-091081334100",
+      "galleryId": "gallery-crowd-face-23",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 23",
+      "box": [
+        0.55703125,
+        0.7510489510489511,
+        0.05625,
+        0.13006993006993006
+      ]
+    },
+    {
+      "id": "1795346006820476",
+      "identity": "astelytics_static_e29cf998-1341-4ded-bce3-bcc09910bd51",
+      "galleryId": "gallery-crowd-face-24",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 24",
+      "box": [
+        0.240625,
+        0.47132867132867134,
+        0.03984375,
+        0.0937062937062937
+      ]
+    },
+    {
+      "id": "1795346007573406",
+      "identity": "astelytics_static_9f32dbd2-987a-4981-869f-e8ac5275e0f4",
+      "galleryId": "gallery-crowd-face-25",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 25",
+      "box": [
+        0.8109375,
+        0.5916083916083916,
+        0.04921875,
+        0.11328671328671329
+      ]
+    },
+    {
+      "id": "1795346007574099",
+      "identity": "astelytics_static_7f765407-e0dc-41b5-8784-e7e5cb18ac69",
+      "galleryId": "gallery-crowd-face-26",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 26",
+      "box": [
+        0.26640625,
+        0.6503496503496503,
+        0.0484375,
+        0.11748251748251748
+      ]
+    },
+    {
+      "id": "1795346007573051",
+      "identity": "astelytics_static_30505f86-837d-4353-b8d3-ba59748eab32",
+      "galleryId": "gallery-crowd-face-27",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 27",
+      "box": [
+        0.46796875,
+        0.6111888111888112,
+        0.04609375,
+        0.1076923076923077
+      ]
+    },
+    {
+      "id": "1795346007574652",
+      "identity": "astelytics_static_517e102c-a91a-4d3b-a52e-fa9f27f0f05b",
+      "galleryId": "gallery-crowd-face-28",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 28",
+      "box": [
+        0.35078125,
+        0.46153846153846156,
+        0.040625,
+        0.0937062937062937
+      ]
+    },
+    {
+      "id": "1795346008366532",
+      "identity": "astelytics_static_76762d13-d92b-4951-9ca5-f745ce7f51a6",
+      "galleryId": "gallery-crowd-face-29",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 29",
+      "box": [
+        0.8421875,
+        0.11608391608391608,
+        0.03125,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346008366060",
+      "identity": "astelytics_static_cdec7b3e-bf54-47de-9c4a-319a1ea274bc",
+      "galleryId": "gallery-crowd-face-30",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 30",
+      "box": [
+        0.22890625,
+        0.2965034965034965,
+        0.034375,
+        0.07692307692307693
+      ]
+    },
+    {
+      "id": "1795346008366757",
+      "identity": "astelytics_static_8dec9a80-6d0a-498d-b3b1-7c865835cde7",
+      "galleryId": "gallery-crowd-face-31",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 31",
+      "box": [
+        0.7,
+        0.13846153846153847,
+        0.03046875,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346008366953",
+      "identity": "astelytics_static_ec9c3056-264d-46da-991f-0e7c825ddcf9",
+      "galleryId": "gallery-crowd-face-32",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 32",
+      "box": [
+        0.16875,
+        0.5342657342657343,
+        0.04765625,
+        0.10909090909090909
+      ]
+    },
+    {
+      "id": "1795346009109237",
+      "identity": "astelytics_static_77ae4e0c-706b-4f0a-b079-921308102544",
+      "galleryId": "gallery-crowd-face-33",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 33",
+      "box": [
+        0.2921875,
+        0.3174825174825175,
+        0.040625,
+        0.08951048951048951
+      ]
+    },
+    {
+      "id": "1795346009109981",
+      "identity": "astelytics_static_8be90e7d-c99c-4933-a780-c4f6a92799dc",
+      "galleryId": "gallery-crowd-face-34",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 34",
+      "box": [
+        0.70703125,
+        0.2867132867132867,
+        0.03203125,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346009112033",
+      "identity": "astelytics_static_d9710dd2-ff9b-4fdc-976e-7cb453c15d26",
+      "galleryId": "gallery-crowd-face-35",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 35",
+      "box": [
+        0.8796875,
+        0.15384615384615385,
+        0.034375,
+        0.07692307692307693
+      ]
+    },
+    {
+      "id": "1795346009111538",
+      "identity": "astelytics_static_f71599b7-4e77-4d4a-8c8a-8add85e75709",
+      "galleryId": "gallery-crowd-face-36",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 36",
+      "box": [
+        0.38046875,
+        0.7230769230769231,
+        0.04609375,
+        0.1076923076923077
+      ]
+    },
+    {
+      "id": "1795346009875121",
+      "identity": "astelytics_static_e412cd96-572b-406d-a2f9-510871ee3e25",
+      "galleryId": "gallery-crowd-face-37",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 37",
+      "box": [
+        0.25703125,
+        0.2125874125874126,
+        0.034375,
+        0.07972027972027972
+      ]
+    },
+    {
+      "id": "1795346009875715",
+      "identity": "astelytics_static_95112c35-717f-451d-a0cd-b561bd70f927",
+      "galleryId": "gallery-crowd-face-38",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 38",
+      "box": [
+        0.03125,
+        0.12727272727272726,
+        0.03046875,
+        0.07272727272727272
+      ]
+    },
+    {
+      "id": "1795346009877678",
+      "identity": "astelytics_static_0b0a1617-04de-44c8-984f-acb38a2b64b3",
+      "galleryId": "gallery-crowd-face-39",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 39",
+      "box": [
+        0.04609375,
+        0.4853146853146853,
+        0.0453125,
+        0.1048951048951049
+      ]
+    },
+    {
+      "id": "1795346009878429",
+      "identity": "astelytics_static_ac9537d7-a991-471d-a873-b95e878a5fcc",
+      "galleryId": "gallery-crowd-face-40",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 40",
+      "box": [
+        0.51796875,
+        0.11748251748251748,
+        0.0296875,
+        0.06853146853146853
+      ]
+    },
+    {
+      "id": "1795346010643498",
+      "identity": "astelytics_static_aed6b1b0-8548-47ec-ad06-f0b4e371f79c",
+      "galleryId": "gallery-crowd-face-41",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 41",
+      "box": [
+        0.11640625,
+        0.620979020979021,
+        0.05234375,
+        0.11468531468531469
+      ]
+    },
+    {
+      "id": "1795346010643170",
+      "identity": "astelytics_static_04b27bfb-63ac-46d4-9412-45e2cb498ecf",
+      "galleryId": "gallery-crowd-face-42",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 42",
+      "box": [
+        0.3265625,
+        0.5636363636363636,
+        0.04453125,
+        0.0965034965034965
+      ]
+    },
+    {
+      "id": "1795346010640040",
+      "identity": "astelytics_static_439917bf-1dc2-4de4-ba74-83d47e187ad9",
+      "galleryId": "gallery-crowd-face-43",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 43",
+      "box": [
+        0.59296875,
+        0.026573426573426574,
+        0.034375,
+        0.07692307692307693
+      ]
+    },
+    {
+      "id": "1795346010641481",
+      "identity": "astelytics_static_71c290ca-8cfc-4946-9eab-26877b593c6e",
+      "galleryId": "gallery-crowd-face-44",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 44",
+      "box": [
+        0.4734375,
+        0.15804195804195803,
+        0.0328125,
+        0.07412587412587412
+      ]
+    },
+    {
+      "id": "1795346011408339",
+      "identity": "astelytics_static_9f83fd33-86ec-4689-8e5a-5773c9ebb6a6",
+      "galleryId": "gallery-crowd-face-45",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 45",
+      "box": [
+        0.93125,
+        0.4013986013986014,
+        0.04375,
+        0.1006993006993007
+      ]
+    },
+    {
+      "id": "1795346011409807",
+      "identity": "astelytics_static_e1dc2443-fb5a-4045-9c98-74e1ed27d01c",
+      "galleryId": "gallery-crowd-face-46",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 46",
+      "box": [
+        0.93046875,
+        0.6601398601398601,
+        0.046875,
+        0.1048951048951049
+      ]
+    },
+    {
+      "id": "1795346011408189",
+      "identity": "astelytics_static_06515c3d-69b2-48fe-9d7a-1c7f59fc5b7a",
+      "galleryId": "gallery-crowd-face-47",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 47",
+      "box": [
+        0.01171875,
+        0.26433566433566436,
+        0.03359375,
+        0.08531468531468532
+      ]
+    },
+    {
+      "id": "1795346011409118",
+      "identity": "astelytics_static_895aea10-9e85-48e5-af89-5723807e15b8",
+      "galleryId": "gallery-crowd-face-48",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 48",
+      "box": [
+        0.2328125,
+        0.08671328671328671,
+        0.0265625,
+        0.06153846153846154
+      ]
+    },
+    {
+      "id": "1795346012163390",
+      "identity": "astelytics_static_b4b0a4b7-0353-4ade-93b4-4a7238f2fa6b",
+      "galleryId": "gallery-crowd-face-49",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 49",
+      "box": [
+        0.76484375,
+        0.2041958041958042,
+        0.03203125,
+        0.07412587412587412
+      ]
+    },
+    {
+      "id": "1795346012163763",
+      "identity": "astelytics_static_5037490c-b3db-41f9-84a1-582108cead9f",
+      "galleryId": "gallery-crowd-face-50",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 50",
+      "box": [
+        0.64453125,
+        0.21818181818181817,
+        0.03125,
+        0.07552447552447553
+      ]
+    },
+    {
+      "id": "1795346012165985",
+      "identity": "astelytics_static_69c65829-bc6b-44c3-b11c-ad9441b7312d",
+      "galleryId": "gallery-crowd-face-51",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 51",
+      "box": [
+        0.4421875,
+        0.32447552447552447,
+        0.040625,
+        0.08811188811188811
+      ]
+    },
+    {
+      "id": "1795346012165747",
+      "identity": "astelytics_static_5b26e5d0-33cd-44b2-b735-424b81f8b05e",
+      "galleryId": "gallery-crowd-face-52",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 52",
+      "box": [
+        0.5640625,
+        0.16923076923076924,
+        0.03359375,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346012916985",
+      "identity": "astelytics_static_e17a10ff-2001-410c-92c7-0bf5da2fe76e",
+      "galleryId": "gallery-crowd-face-53",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 53",
+      "box": [
+        0.80078125,
+        0.4965034965034965,
+        0.03984375,
+        0.09230769230769231
+      ]
+    },
+    {
+      "id": "1795346012917822",
+      "identity": "astelytics_static_d9c2625c-cbb0-48bd-9e3b-a32e936ece11",
+      "galleryId": "gallery-crowd-face-54",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 54",
+      "box": [
+        0.1125,
+        0.3118881118881119,
+        0.03359375,
+        0.07832167832167833
+      ]
+    },
+    {
+      "id": "1795346012917341",
+      "identity": "astelytics_static_e5e89843-b99a-48e8-89a0-70ca08b75893",
+      "galleryId": "gallery-crowd-face-55",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 55",
+      "box": [
+        0.76171875,
+        0.3832167832167832,
+        0.03671875,
+        0.08251748251748252
+      ]
+    },
+    {
+      "id": "1795346012917864",
+      "identity": "astelytics_static_f854296b-5e80-4dc0-95e8-5028be15a176",
+      "galleryId": "gallery-crowd-face-56",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 56",
+      "box": [
+        0.13203125,
+        0.015384615384615385,
+        0.028125,
+        0.06573426573426573
+      ]
+    },
+    {
+      "id": "1795346013659674",
+      "identity": "astelytics_static_c25957bc-f55b-4695-9d39-9ab21fca1eb9",
+      "galleryId": "gallery-crowd-face-57",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 57",
+      "box": [
+        0.12421875,
+        0.09230769230769231,
+        0.0296875,
+        0.06433566433566433
+      ]
+    },
+    {
+      "id": "1795346013660384",
+      "identity": "astelytics_static_35b0998a-2523-41ef-b11b-240ecea32b8b",
+      "galleryId": "gallery-crowd-face-58",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 58",
+      "box": [
+        0.81015625,
+        0.24475524475524477,
+        0.034375,
+        0.07412587412587412
+      ]
+    },
+    {
+      "id": "1795346013661961",
+      "identity": "astelytics_static_7099edf3-c179-4daf-9294-fc3009702581",
+      "galleryId": "gallery-crowd-face-59",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 59",
+      "box": [
+        0.19921875,
+        0.0,
+        0.02734375,
+        0.057342657342657345
+      ]
+    },
+    {
+      "id": "1795346013661557",
+      "identity": "astelytics_static_0311dcc5-9ef6-45df-9933-f671a6074f19",
+      "galleryId": "gallery-crowd-face-60",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 60",
+      "box": [
+        0.33984375,
+        0.32447552447552447,
+        0.0359375,
+        0.08251748251748252
+      ]
+    },
+    {
+      "id": "1795346014425502",
+      "identity": "astelytics_static_194998bb-8361-4e51-9c2e-ccc373ade9c2",
+      "galleryId": "gallery-crowd-face-61",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 61",
+      "box": [
+        0.0515625,
+        0.37202797202797205,
+        0.03515625,
+        0.07972027972027972
+      ]
+    },
+    {
+      "id": "1795346014425763",
+      "identity": "astelytics_static_d6ce318a-2600-46ab-b959-9edbffd48731",
+      "galleryId": "gallery-crowd-face-62",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 62",
+      "box": [
+        0.61015625,
+        0.15944055944055943,
+        0.028125,
+        0.06433566433566433
+      ]
+    },
+    {
+      "id": "1795346014423054",
+      "identity": "astelytics_static_97294441-8cfb-46a8-826b-bc7b64fd7ac5",
+      "galleryId": "gallery-crowd-face-63",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 63",
+      "box": [
+        0.05625,
+        0.02097902097902098,
+        0.0265625,
+        0.06433566433566433
+      ]
+    },
+    {
+      "id": "1795346014425311",
+      "identity": "astelytics_static_6e5ed4af-b380-42f1-9d56-aca638d2096c",
+      "galleryId": "gallery-crowd-face-64",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 64",
+      "box": [
+        0.69921875,
+        0.855944055944056,
+        0.05859375,
+        0.13846153846153847
+      ]
+    },
+    {
+      "id": "1795346015198010",
+      "identity": "astelytics_static_385b065d-d7ea-4e09-a82f-e3757892722b",
+      "galleryId": "gallery-crowd-face-65",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 65",
+      "box": [
+        0.1609375,
+        0.3104895104895105,
+        0.0375,
+        0.08811188811188811
+      ]
+    },
+    {
+      "id": "1795346015196295",
+      "identity": "astelytics_static_3188e0d2-a07e-48e0-974d-89a56691a296",
+      "galleryId": "gallery-crowd-face-66",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 66",
+      "box": [
+        0.603125,
+        0.2629370629370629,
+        0.03359375,
+        0.06853146853146853
+      ]
+    },
+    {
+      "id": "1795346015198090",
+      "identity": "astelytics_static_38acac96-0c15-4486-b017-cb11dbd96df7",
+      "galleryId": "gallery-crowd-face-67",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 67",
+      "box": [
+        0.2546875,
+        0.8769230769230769,
+        0.05234375,
+        0.12447552447552447
+      ]
+    },
+    {
+      "id": "1795346015198950",
+      "identity": "astelytics_static_69abcc32-58a4-4369-9f15-c199f4ba336b",
+      "galleryId": "gallery-crowd-face-68",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 68",
+      "box": [
+        0.6328125,
+        0.45314685314685316,
+        0.04453125,
+        0.1020979020979021
+      ]
+    },
+    {
+      "id": "1795346015937841",
+      "identity": "astelytics_static_762d318c-1db5-4221-bab3-9864963da625",
+      "galleryId": "gallery-crowd-face-69",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 69",
+      "box": [
+        0.5125,
+        0.21818181818181817,
+        0.03203125,
+        0.06993006993006994
+      ]
+    },
+    {
+      "id": "1795346015937993",
+      "identity": "astelytics_static_1bcf5ea3-7b7b-4c8f-869d-4f0135a50c26",
+      "galleryId": "gallery-crowd-face-70",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 70",
+      "box": [
+        0.8828125,
+        0.35664335664335667,
+        0.04296875,
+        0.0951048951048951
+      ]
+    },
+    {
+      "id": "1795346015940391",
+      "identity": "astelytics_static_a00df4ad-6515-45c8-a1fe-ec9d3c9e18eb",
+      "galleryId": "gallery-crowd-face-71",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 71",
+      "box": [
+        0.51015625,
+        0.3090909090909091,
+        0.03515625,
+        0.07832167832167833
+      ]
+    },
+    {
+      "id": "1795346015939135",
+      "identity": "astelytics_static_5687db20-13e1-42d4-8dec-8a0e52984c14",
+      "galleryId": "gallery-crowd-face-72",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 72",
+      "box": [
+        0.96171875,
+        0.08811188811188811,
+        0.028125,
+        0.06573426573426573
+      ]
+    },
+    {
+      "id": "1795346016704224",
+      "identity": "astelytics_static_b9de3c00-c21b-4fb5-bb52-4be0c61e4741",
+      "galleryId": "gallery-crowd-face-73",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 73",
+      "box": [
+        0.2734375,
+        0.0,
+        0.025,
+        0.05034965034965035
+      ]
+    },
+    {
+      "id": "1795346016705049",
+      "identity": "astelytics_static_52853e86-e76c-4c43-8031-d69eda42b881",
+      "galleryId": "gallery-crowd-face-74",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 74",
+      "box": [
+        0.7953125,
+        0.07132867132867132,
+        0.02734375,
+        0.06153846153846154
+      ]
+    },
+    {
+      "id": "1795346016706453",
+      "identity": "astelytics_static_a7076db6-0e32-40cc-a4f9-eff9af89cd09",
+      "galleryId": "gallery-crowd-face-75",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 75",
+      "box": [
+        0.4921875,
+        0.06713286713286713,
+        0.02734375,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346016705655",
+      "identity": "astelytics_static_99382bc1-37b0-4704-b4bd-bd426ff7c3a2",
+      "galleryId": "gallery-crowd-face-76",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 76",
+      "box": [
+        0.20390625,
+        0.15524475524475526,
+        0.028125,
+        0.06573426573426573
+      ]
+    },
+    {
+      "id": "1795346017462252",
+      "identity": "astelytics_static_4da286a3-aee7-4f31-b9d5-0239a5df4309",
+      "galleryId": "gallery-crowd-face-77",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 77",
+      "box": [
+        0.46875,
+        0.0,
+        0.02578125,
+        0.06293706293706294
+      ]
+    },
+    {
+      "id": "1795346017462072",
+      "identity": "astelytics_static_597dbe60-bd2f-4408-b5bd-6bc335b44839",
+      "galleryId": "gallery-crowd-face-78",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 78",
+      "box": [
+        0.334375,
+        0.08531468531468532,
+        0.0265625,
+        0.06153846153846154
+      ]
+    },
+    {
+      "id": "1795346017464223",
+      "identity": "astelytics_static_cb3a41ba-2276-494d-8f86-24708ac86198",
+      "galleryId": "gallery-crowd-face-79",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 79",
+      "box": [
+        0.74453125,
+        0.0,
+        0.02734375,
+        0.06433566433566433
+      ]
+    },
+    {
+      "id": "1795346017464268",
+      "identity": "astelytics_static_f3fe9a0b-b919-42fd-a9b7-7e6c390e676d",
+      "galleryId": "gallery-crowd-face-80",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 80",
+      "box": [
+        0.90703125,
+        0.27692307692307694,
+        0.03828125,
+        0.08671328671328671
+      ]
+    },
+    {
+      "id": "1795346018220473",
+      "identity": "astelytics_static_e3aee441-b8d8-4df4-8592-55a3b8c11a1a",
+      "galleryId": "gallery-crowd-face-81",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 81",
+      "box": [
+        0.52109375,
+        0.022377622377622378,
+        0.025,
+        0.05454545454545454
+      ]
+    },
+    {
+      "id": "1795346018219813",
+      "identity": "astelytics_static_e231b80b-cfd3-4a4c-b83b-b591b06d7cae",
+      "galleryId": "gallery-crowd-face-82",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 82",
+      "box": [
+        0.30078125,
+        0.05314685314685315,
+        0.02421875,
+        0.06153846153846154
+      ]
+    },
+    {
+      "id": "1795346018220073",
+      "identity": "astelytics_static_598fb018-e67a-49eb-8bae-c3f4a57e6be0",
+      "galleryId": "gallery-crowd-face-83",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 83",
+      "box": [
+        0.0765625,
+        0.12027972027972028,
+        0.0328125,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346018221718",
+      "identity": "astelytics_static_d51b2003-39f9-448f-b712-144ca216014b",
+      "galleryId": "gallery-crowd-face-84",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 84",
+      "box": [
+        0.09296875,
+        0.0,
+        0.02734375,
+        0.06153846153846154
+      ]
+    },
+    {
+      "id": "1795346018964890",
+      "identity": "astelytics_static_50ec6ba1-ea9f-4cc0-9e03-291dd9ecde93",
+      "galleryId": "gallery-crowd-face-85",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 85",
+      "box": [
+        0.65390625,
+        0.022377622377622378,
+        0.0234375,
+        0.05314685314685315
+      ]
+    },
+    {
+      "id": "1795346018964271",
+      "identity": "astelytics_static_1eb3c9d3-4af9-4b56-a10b-c3a51d9aa852",
+      "galleryId": "gallery-crowd-face-86",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 86",
+      "box": [
+        0.3671875,
+        0.15244755244755245,
+        0.03125,
+        0.07832167832167833
+      ]
+    },
+    {
+      "id": "1795346018965235",
+      "identity": "astelytics_static_5a3df6f0-d11e-4c29-9005-155c154e5211",
+      "galleryId": "gallery-crowd-face-87",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 87",
+      "box": [
+        0.821875,
+        0.0,
+        0.02421875,
+        0.06153846153846154
+      ]
+    },
+    {
+      "id": "1795346018965567",
+      "identity": "astelytics_static_abb68bb4-a87b-4ed6-be44-e46dce0d78cc",
+      "galleryId": "gallery-crowd-face-88",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 88",
+      "box": [
+        0.2765625,
+        0.11328671328671329,
+        0.03359375,
+        0.06993006993006994
+      ]
+    },
+    {
+      "id": "1795346019715240",
+      "identity": "astelytics_static_9d3761c0-1248-4665-92d5-e29108000f1f",
+      "galleryId": "gallery-crowd-face-89",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 89",
+      "box": [
+        0.196875,
+        0.4167832167832168,
+        0.0375,
+        0.08251748251748252
+      ]
+    },
+    {
+      "id": "1795346019717107",
+      "identity": "astelytics_static_5196256e-84a6-46dc-8108-05ffea62da34",
+      "galleryId": "gallery-crowd-face-90",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 90",
+      "box": [
+        0.0,
+        0.1020979020979021,
+        0.02421875,
+        0.05874125874125874
+      ]
+    },
+    {
+      "id": "1795346019717945",
+      "identity": "astelytics_static_e63a0b32-2377-4b36-8a7d-f2dcbb6bb70e",
+      "galleryId": "gallery-crowd-face-91",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 91",
+      "box": [
+        0.4171875,
+        0.8769230769230769,
+        0.0671875,
+        0.14965034965034965
+      ]
+    },
+    {
+      "id": "1795346019717524",
+      "identity": "astelytics_static_29a1273b-38de-45c2-b2c4-bdf6a3125029",
+      "galleryId": "gallery-crowd-face-92",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 92",
+      "box": [
+        0.8921875,
+        0.044755244755244755,
+        0.028125,
+        0.06713286713286713
+      ]
+    },
+    {
+      "id": "1795346020454889",
+      "identity": "astelytics_static_f4cf6b25-949f-4f24-bcc7-63bd20129d1c",
+      "galleryId": "gallery-crowd-face-93",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 93",
+      "box": [
+        0.75078125,
+        0.13986013986013987,
+        0.03046875,
+        0.07132867132867132
+      ]
+    },
+    {
+      "id": "1795346020455514",
+      "identity": "astelytics_static_5acb5aea-9651-4389-b30c-8c4e9d2418c1",
+      "galleryId": "gallery-crowd-face-94",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 94",
+      "box": [
+        0.8171875,
+        0.35524475524475524,
+        0.03828125,
+        0.08251748251748252
+      ]
+    },
+    {
+      "id": "1795346020455480",
+      "identity": "astelytics_static_daf29c5f-474c-4254-a043-e954e04d9511",
+      "galleryId": "gallery-crowd-face-95",
+      "sourceId": "gallery-crowd",
+      "name": "Dense Crowd \u00b7 Face 95",
+      "box": [
+        0.0234375,
+        0.04195804195804196,
+        0.028125,
+        0.06293706293706294
+      ]
+    }
+  ]
+}

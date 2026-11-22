@@ -1,0 +1,1 @@
+- Use useFaceCamera for face-demo streams, mounted video binding and readiness/cleanup gates; shared ownership avoids portalled preview races and locked cameras.
