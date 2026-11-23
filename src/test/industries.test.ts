@@ -4,13 +4,16 @@ import { en } from "@/lib/i18n/locales/en";
 import { demoReference } from "@/lib/demo-reference";
 
 describe("Industries merge", () => {
-  it("routes banking eKYC to the live face demo and telecom to mobile SDK", () => {
-    expect(INDUSTRIES.find(i => i.key === "banking")?.target).toEqual({ route: "/face-live-demo" });
-    expect(INDUSTRIES.find(i => i.key === "telecom")?.target).toEqual({ route: "/mobile-sdk-demo" });
+  it("keeps all ten industries informational without navigation targets", () => {
+    expect(INDUSTRIES).toHaveLength(10);
+    for (const industry of INDUSTRIES) expect(industry).not.toHaveProperty("target");
   });
-  it("folds every former use case into a card", () => {
-    const all = INDUSTRIES.flatMap(i => i.useCases.map(k => en[k])).join(" ");
-    for (const term of ["eKYC", "queue", "Perimeter", "PPE", "LPR", "watchlist"]) expect(all).toContain(term);
+  it("assigns six distinct solutions to each of the ten industries", () => {
+    for (const industry of INDUSTRIES) {
+      expect(industry.useCases).toHaveLength(6);
+      expect(new Set(industry.useCases.map(key => en[key])).size).toBe(6);
+    }
+    expect(new Set(INDUSTRIES.flatMap(industry => industry.useCases)).size).toBe(60);
   });
 });
 describe("Demo reference", () => {

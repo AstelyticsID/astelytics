@@ -1,4 +1,4 @@
-import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { TECHNOLOGY_PILLARS, ARCHITECTURE_FLOW } from "@/lib/technology-content";
 import { useEffect, useState } from "react";
 import {
@@ -22,7 +22,7 @@ import { TrafficShowcase } from "@/components/traffic-showcase";
 import { TrafficDashboard } from "@/components/traffic-dashboard";
 import { SafeCityPlaylist } from "@/components/safe-city-playlist";
 import { useI18n } from "@/lib/i18n";
-import { INDUSTRIES, type IndustryTarget } from "@/lib/industries";
+import { INDUSTRIES } from "@/lib/industries";
 import type { MessageKey } from "@/lib/i18n/locales/en";
 
 export const Route = createFileRoute("/")({
@@ -58,13 +58,6 @@ const HERO_TITLE_KEYS: Record<string, MessageKey> = {
 function Index() {
   const [tab, setTab] = useState(0);
   const { t } = useI18n();
-  const navigate = useNavigate();
-  function openIndustry(target: IndustryTarget) {
-    if ("route" in target) { void navigate({ to: target.route }); return; }
-    const index = solutions.findIndex(s => s.key === target.tab);
-    if (index >= 0) setTab(index);
-    document.getElementById("solutions")?.scrollIntoView({ behavior: "smooth", block: "start" });
-  }
   return (
     <div className="relative min-h-screen overflow-x-hidden">
       <section className="relative">
@@ -144,18 +137,17 @@ function Index() {
 
       <Section id="industries" kicker={t("section.industries.kicker")} title={t("section.industries.title")}>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {INDUSTRIES.map(({ key, name, useCases, target }) => {
+          {INDUSTRIES.map(({ key, name, useCases }) => {
             const I = industryIcons[key];
             return (
-              <button type="button" key={key} onClick={() => openIndustry(target)}
-                className="group flex min-w-0 cursor-pointer flex-col rounded-lg glass p-5 text-start transition duration-200 hover:-translate-y-1 hover:border-primary/50 hover:shadow-glow focus-visible:outline-2 focus-visible:outline-ring motion-reduce:hover:translate-y-0">
+              <article key={key}
+                className="flex min-w-0 flex-col rounded-lg glass p-5 text-start transition duration-200 hover:border-primary/50 hover:shadow-glow">
                 <I className="h-7 w-7 text-primary" />
                 <h3 className="mt-5 text-sm font-semibold leading-relaxed">{t(name)}</h3>
                 <ul className="mt-3 grid flex-1 content-start gap-1.5">
                   {useCases.map(u => <li key={u} className="flex items-start gap-1.5 text-xs text-muted-foreground"><CheckCircle2 className="mt-0.5 h-3 w-3 shrink-0 text-primary" />{t(u)}</li>)}
                 </ul>
-                <ArrowRight className="mt-4 h-4 w-4 text-primary opacity-60 transition group-hover:translate-x-1 group-hover:opacity-100 rtl:rotate-180" />
-              </button>
+              </article>
             );
           })}
         </div>
