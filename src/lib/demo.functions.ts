@@ -110,6 +110,8 @@ Knowledge Base:
 ${ASTELYTICS_KNOWLEDGE}
 `;
 
+const GEMINI_MODELS = ["gemini-3-flash-preview", "gemini-3.6-flash"];
+
 export const sendChatMessage = createServerFn({ method: "POST" })
   .inputValidator((input: unknown) => {
     const data = input as { messages?: ChatMessage[]; turnstileToken?: string };
@@ -163,35 +165,4 @@ export const sendChatMessage = createServerFn({ method: "POST" })
           throw new Error("Verification failed");
         }
       } catch {
-        throw new Error("Anti-spam verification failed. Please retry.");
-      }
-    }
-
-    const apiKey = process.env["GEMINI_API_KEY"]?.trim();
-    if (!apiKey) throw new Error("AI assistant is temporarily unavailable. Please email info@astelytics.com.");
-
-    const firstUserIdx = data.messages.findIndex((m) => m.role === "user");
-    const validMessages = firstUserIdx >= 0 ? data.messages.slice(firstUserIdx) : data.messages;
-
-    const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.0-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          system_instruction: { parts: [{ text: CHAT_SYSTEM_PROMPT }] },
-          contents: validMessages.map((m) => ({ role: m.role, parts: [{ text: m.text }] })),
-          generationConfig: { temperature: 0.3, maxOutputTokens: 450 },
-        }),
-        signal: AbortSignal.timeout(15000),
-      },
-    );
-
-    if (!response.ok) {
-      throw new Error("Failed to get a response. Please try again or email info@astelytics.com.");
-    }
-
-    const json = (await response.json()) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
-    const reply = json.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || "Please reach out to info@astelytics.com.";
-    return { reply };
-  });
+        throw new Error("Anti-spam verification
