@@ -72,6 +72,7 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
 
     return { ok: true };
   });
+
 type ChatMessage = { role: "user" | "model"; text: string };
 
 const chatRateMap = new Map<string, { count: number; resetAt: number }>();
@@ -111,7 +112,7 @@ ${ASTELYTICS_KNOWLEDGE}
 
 export const sendChatMessage = createServerFn({ method: "POST" })
   .inputValidator((input: unknown) => {
-    const data = input as { messages?: ChatMessage[] };
+    const data = input as { messages?: ChatMessage[]; turnstileToken?: string };
     if (!data || !Array.isArray(data.messages) || data.messages.length === 0) {
       throw new Error("Invalid messages payload");
     }
@@ -122,7 +123,10 @@ export const sendChatMessage = createServerFn({ method: "POST" })
       )
       .map((m) => ({ role: m.role, text: m.text.trim().slice(0, 1000) }));
     if (clean.length === 0) throw new Error("Empty message");
-    return { messages: clean };
+    return {
+      messages: clean,
+      turnstileToken: typeof data.turnstileToken === "string" ? data.turnstileToken : "",
+    };
   })
   .handler(async ({ data }) => {
     setResponseHeader("Cache-Control", "no-store");
@@ -131,8 +135,43 @@ export const sendChatMessage = createServerFn({ method: "POST" })
     if (!checkChatLimit(ip))
       throw new Error("Too many messages. Please wait a few minutes or email info@astelytics.com.");
 
+    const secret = process.env["TURNSTILE_SECRET_KEY"];
+    if (secret) {
+      if (!data.turnstileToken) {
+        throw new Error("Security check is still loading. Please try again in a second.");
+      }
+      const body = new URLSearchParams({ secret, response: data.turnstileToken });
+      if (ip !== "anonymous") body.set("remoteip", ip);
+      try {
+        const verifyRes = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+          method: "POST",
+          body,
+          signal: AbortSignal.timeout(10000),
+        });
+        const verifyJson = (await verifyRes.json()) as {
+          success?: boolean;
+          action?: string;
+          hostname?: string;
+        };
+        const host = getRequestHeader("host")?.split(":")[0];
+        if (
+          !verifyRes.ok ||
+          verifyJson.success !== true ||
+          verifyJson.action !== "chat_message" ||
+          (host && verifyJson.hostname !== host)
+        ) {
+          throw new Error("Verification failed");
+        }
+      } catch {
+        throw new Error("Anti-spam verification failed. Please retry.");
+      }
+    }
+
     const apiKey = process.env["GEMINI_API_KEY"];
     if (!apiKey) throw new Error("AI assistant is temporarily unavailable. Please email info@astelytics.com.");
+
+    const firstUserIdx = data.messages.findIndex((m) => m.role === "user");
+    const validMessages = firstUserIdx >= 0 ? data.messages.slice(firstUserIdx) : data.messages;
 
     const response = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
@@ -141,7 +180,7 @@ export const sendChatMessage = createServerFn({ method: "POST" })
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           system_instruction: { parts: [{ text: CHAT_SYSTEM_PROMPT }] },
-          contents: data.messages.map((m) => ({ role: m.role, parts: [{ text: m.text }] })),
+          contents: validMessages.map((m) => ({ role: m.role, parts: [{ text: m.text }] })),
           generationConfig: { temperature: 0.3, maxOutputTokens: 450 },
         }),
         signal: AbortSignal.timeout(15000),

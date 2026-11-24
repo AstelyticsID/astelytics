@@ -26,22 +26,76 @@ const STARTER_QUESTIONS = [
   "How can I request a demo or PoC?",
 ];
 
+const TURNSTILE_SITE_KEY = import.meta.env.VITE_TURNSTILE_SITE_KEY as string | undefined;
+
 function ChatWidget() {
   const askAI = useServerFn(sendChatMessage);
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState("");
   const [messages, setMessages] = useState<Array<{ role: "user" | "model"; text: string }>>([
     {
       role: "model",
       text: "Hello! I'm the Astelytics AI Assistant. Ask me about our VMS, AI video analytics, facial biometrics, or deployment options.",
     },
   ]);
+
   const scrollRef = useRef<HTMLDivElement>(null);
+  const turnstileRef = useRef<HTMLDivElement>(null);
+  const widgetIdRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (scrollRef.current) scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
   }, [messages, open, loading]);
+
+  useEffect(() => {
+    if (!open || !TURNSTILE_SITE_KEY) return;
+    let cancelled = false;
+
+    const renderWidget = () => {
+      const ts = (window as unknown as { turnstile?: { render: Function; remove: Function; reset: Function } })
+        .turnstile;
+      if (cancelled || !ts || !turnstileRef.current || widgetIdRef.current) return;
+      widgetIdRef.current = ts.render(turnstileRef.current, {
+        sitekey: TURNSTILE_SITE_KEY,
+        action: "chat_message",
+        appearance: "interaction-only",
+        theme: "dark",
+        callback: (token: string) => setTurnstileToken(token),
+        "expired-callback": () => setTurnstileToken(""),
+        "error-callback": () => setTurnstileToken(""),
+      });
+    };
+
+    if ((window as unknown as { turnstile?: unknown }).turnstile) {
+      renderWidget();
+    } else {
+      let script = document.querySelector<HTMLScriptElement>('script[src*="challenges.cloudflare.com/turnstile"]');
+      if (!script) {
+        script = document.createElement("script");
+        script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+        script.async = true;
+        script.defer = true;
+        document.head.appendChild(script);
+      }
+      script.addEventListener("load", renderWidget);
+      return () => {
+        cancelled = true;
+        script?.removeEventListener("load", renderWidget);
+      };
+    }
+
+    return () => {
+      cancelled = true;
+      const ts = (window as unknown as { turnstile?: { remove: Function } }).turnstile;
+      if (ts && widgetIdRef.current) {
+        ts.remove(widgetIdRef.current);
+        widgetIdRef.current = null;
+      }
+      setTurnstileToken("");
+    };
+  }, [open]);
 
   async function handleSend(textToSend?: string) {
     const trimmed = (textToSend ?? input).trim();
@@ -51,7 +105,7 @@ function ChatWidget() {
     setInput("");
     setLoading(true);
     try {
-      const result = await askAI({ data: { messages: nextMessages } });
+      const result = await askAI({ data: { messages: nextMessages, turnstileToken } });
       setMessages((prev) => [...prev, { role: "model", text: result.reply }]);
     } catch (err) {
       const msg =
@@ -59,6 +113,11 @@ function ChatWidget() {
       setMessages((prev) => [...prev, { role: "model", text: msg }]);
     } finally {
       setLoading(false);
+      const ts = (window as unknown as { turnstile?: { reset: Function } }).turnstile;
+      if (ts && widgetIdRef.current) {
+        setTurnstileToken("");
+        ts.reset(widgetIdRef.current);
+      }
     }
   }
 
@@ -118,6 +177,7 @@ function ChatWidget() {
               </div>
             )}
           </div>
+          <div ref={turnstileRef} className="px-3" />
           <form
             onSubmit={(e) => {
               e.preventDefault();
