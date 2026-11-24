@@ -119,6 +119,14 @@ function ChatWidget() {
     } catch (err) {
       const msg =
         err instanceof Error && err.message ? err.message : "Connection error. Please email info@astelytics.com.";
+      if (msg.includes("Anti-spam") || msg.includes("Security check")) {
+        setTurnstileToken("");
+        setVerifiedSession(false);
+        const ts = (window as unknown as { turnstile?: { reset: Function } }).turnstile;
+        if (ts && widgetIdRef.current) ts.reset(widgetIdRef.current);
+      } else if (turnstileToken) {
+        setVerifiedSession(true);
+      }
       setMessages((prev) => [...prev, { role: "model", text: msg }]);
     } finally {
       setLoading(false);
