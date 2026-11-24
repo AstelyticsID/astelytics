@@ -174,7 +174,7 @@ export const sendChatMessage = createServerFn({ method: "POST" })
     const validMessages = firstUserIdx >= 0 ? data.messages.slice(firstUserIdx) : data.messages;
 
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.0-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -188,9 +188,7 @@ export const sendChatMessage = createServerFn({ method: "POST" })
     );
 
     if (!response.ok) {
-      const errBody = (await response.json().catch(() => null)) as { error?: { message?: string } } | null;
-      const reason = errBody?.error?.message || `HTTP ${response.status}`;
-      throw new Error(`Gemini error (${response.status}): ${reason}`);
+      throw new Error("Failed to get a response. Please try again or email info@astelytics.com.");
     }
 
     const json = (await response.json()) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
