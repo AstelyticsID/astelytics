@@ -21,20 +21,54 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
     }
     const secret = process.env["TURNSTILE_SECRET_KEY"];
     const siteKey = process.env["VITE_TURNSTILE_SITE_KEY"] || import.meta.env["VITE_TURNSTILE_SITE_KEY"];
-    if (siteKey && !secret) throw new Error("Anti-spam verification is not fully configured. Please contact info@astelytics.com.");
+    if (siteKey && !secret)
+      throw new Error("Anti-spam verification is not fully configured. Please contact info@astelytics.com.");
     if (secret) {
       if (!data.turnstile_token) throw new Error("Please complete anti-spam verification.");
       const body = new URLSearchParams({ secret, response: data.turnstile_token });
       if (ip !== "contact") body.set("remoteip", ip);
       try {
-        const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body, signal: AbortSignal.timeout(10000) });
-        const result = await response.json() as { success?: boolean; action?: string; hostname?: string };
+        const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+          method: "POST",
+          body,
+          signal: AbortSignal.timeout(10000),
+        });
+        const result = (await response.json()) as { success?: boolean; action?: string; hostname?: string };
         const host = getRequestHeader("host")?.split(":")[0];
-        if (!response.ok || result.success !== true || result.action !== "demo_request" || (host && result.hostname !== host)) throw new Error("Verification failed");
-      } catch { throw new Error("Anti-spam verification failed. Please retry."); }
+        if (
+          !response.ok ||
+          result.success !== true ||
+          result.action !== "demo_request" ||
+          (host && result.hostname !== host)
+        )
+          throw new Error("Verification failed");
+      } catch {
+        throw new Error("Anti-spam verification failed. Please retry.");
+      }
     }
+    const record = demoRecord(data, now);
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const { error } = await supabaseAdmin.from("demo_requests").insert(demoRecord(data, now));
+    const { error } = await supabaseAdmin.from("demo_requests").insert(record);
     if (error) throw new Error("Could not submit request");
+
+    try {
+      await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "41a254a7-7a53-4f50-b249-09b2ac72726e",
+          subject: "New Demo Request — Astelytics",
+          from_name: "Astelytics Website",
+          ...record,
+        }),
+        signal: AbortSignal.timeout(8000),
+      });
+    } catch {
+      // Заявка уже сохранена в Supabase
+    }
+
     return { ok: true };
   });
