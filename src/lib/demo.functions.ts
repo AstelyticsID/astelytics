@@ -72,3 +72,84 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
 
     return { ok: true };
   });
+type ChatMessage = { role: "user" | "model"; text: string };
+
+const chatRateMap = new Map<string, { count: number; resetAt: number }>();
+function checkChatLimit(ip: string): boolean {
+  const now = Date.now();
+  const entry = chatRateMap.get(ip);
+  if (!entry || now > entry.resetAt) {
+    chatRateMap.set(ip, { count: 1, resetAt: now + 10 * 60 * 1000 });
+    return true;
+  }
+  if (entry.count >= 20) return false;
+  entry.count += 1;
+  return true;
+}
+
+const ASTELYTICS_KNOWLEDGE = `
+Company: Astelytics LLC (registered in Tbilisi, Georgia).
+Website: https://astelytics.com
+Contacts: General & Sales: info@astelytics.com | Support: support@astelytics.com | Phone: +995 599 01 60 45.
+Coverage: North & South America, Europe, MENA, Asia & Africa.
+
+Solutions:
+1. Enterprise VMS & AI Video Analytics: real-time surveillance, video walls, failover architectures, Safe/Smart City analytics, ANPR/LPR (plate, make, model, color), Retail analytics (heatmaps, queues, footfall). Supports RTSP/ONVIF.
+2. Facial Biometrics & Identity Verification: NIST-ranked facial recognition (1:1 and 1:N search), Mobile & Web SDK for eKYC/Banking with active/passive liveness and deepfake detection, Document OCR.
+
+Deployment & Pricing: On-premise, private cloud, or hybrid. Hardware sizing and pricing are tailored per project. Paid PoCs and live demos available via Request Demo form or info@astelytics.com.
+`;
+
+const CHAT_SYSTEM_PROMPT = `
+You are the official AI Assistant for Astelytics LLC on astelytics.com.
+Answer concisely (2–4 sentences or brief bullets) in the same language the user writes in.
+Base answers ONLY on the Knowledge Base below. NEVER invent features or quote specific prices, discounts, or exact server BOMs — invite the user to use the "Request Demo" form or email info@astelytics.com for tailored sizing and quotes.
+
+Knowledge Base:
+${ASTELYTICS_KNOWLEDGE}
+`;
+
+export const sendChatMessage = createServerFn({ method: "POST" })
+  .inputValidator((input: unknown) => {
+    const data = input as { messages?: ChatMessage[] };
+    if (!data || !Array.isArray(data.messages) || data.messages.length === 0) {
+      throw new Error("Invalid messages payload");
+    }
+    const clean = data.messages
+      .slice(-10)
+      .filter(
+        (m) => (m.role === "user" || m.role === "model") && typeof m.text === "string" && m.text.trim().length > 0,
+      )
+      .map((m) => ({ role: m.role, text: m.text.trim().slice(0, 1000) }));
+    if (clean.length === 0) throw new Error("Empty message");
+    return { messages: clean };
+  })
+  .handler(async ({ data }) => {
+    setResponseHeader("Cache-Control", "no-store");
+    const ip =
+      getRequestHeader("x-forwarded-for")?.split(",")[0]?.trim() || getRequestHeader("cf-connecting-ip") || "anonymous";
+    if (!checkChatLimit(ip))
+      throw new Error("Too many messages. Please wait a few minutes or email info@astelytics.com.");
+
+    const apiKey = process.env["GEMINI_API_KEY"];
+    if (!apiKey) throw new Error("AI assistant is temporarily unavailable. Please email info@astelytics.com.");
+
+    const response = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          system_instruction: { parts: [{ text: CHAT_SYSTEM_PROMPT }] },
+          contents: data.messages.map((m) => ({ role: m.role, parts: [{ text: m.text }] })),
+          generationConfig: { temperature: 0.3, maxOutputTokens: 450 },
+        }),
+        signal: AbortSignal.timeout(15000),
+      },
+    );
+
+    if (!response.ok) throw new Error("Failed to get a response. Please try again or email info@astelytics.com.");
+    const json = (await response.json()) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+    const reply = json.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || "Please reach out to info@astelytics.com.";
+    return { reply };
+  });
