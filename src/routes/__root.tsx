@@ -34,6 +34,7 @@ function ChatWidget() {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [turnstileToken, setTurnstileToken] = useState("");
+  const [verifiedSession, setVerifiedSession] = useState(false);
   const [messages, setMessages] = useState<Array<{ role: "user" | "model"; text: string }>>([
     {
       role: "model",
@@ -45,14 +46,14 @@ function ChatWidget() {
   const turnstileRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
 
-  const awaitingCheck = Boolean(TURNSTILE_SITE_KEY) && !turnstileToken;
+  const awaitingCheck = Boolean(TURNSTILE_SITE_KEY) && !verifiedSession && !turnstileToken;
 
   useEffect(() => {
     if (scrollRef.current) scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
   }, [messages, open, loading]);
 
   useEffect(() => {
-    if (!open || !TURNSTILE_SITE_KEY) return;
+    if (!open || !TURNSTILE_SITE_KEY || verifiedSession) return;
     let cancelled = false;
 
     const renderWidget = () => {
@@ -65,7 +66,10 @@ function ChatWidget() {
         appearance: "interaction-only",
         theme: "dark",
         callback: (token: string) => setTurnstileToken(token),
-        "expired-callback": () => setTurnstileToken(""),
+        "expired-callback": () => {
+          setTurnstileToken("");
+          setVerifiedSession(false);
+        },
         "error-callback": () => setTurnstileToken(""),
       });
     };
@@ -95,9 +99,9 @@ function ChatWidget() {
         ts.remove(widgetIdRef.current);
         widgetIdRef.current = null;
       }
-      setTurnstileToken("");
+      if (!verifiedSession) setTurnstileToken("");
     };
-  }, [open]);
+  }, [open, verifiedSession]);
 
   async function handleSend(textToSend?: string) {
     const trimmed = (textToSend ?? input).trim();
@@ -109,17 +113,15 @@ function ChatWidget() {
     try {
       const result = await askAI({ data: { messages: nextMessages, turnstileToken } });
       setMessages((prev) => [...prev, { role: "model", text: result.reply }]);
+      if (turnstileToken) {
+        setVerifiedSession(true);
+      }
     } catch (err) {
       const msg =
         err instanceof Error && err.message ? err.message : "Connection error. Please email info@astelytics.com.";
       setMessages((prev) => [...prev, { role: "model", text: msg }]);
     } finally {
       setLoading(false);
-      const ts = (window as unknown as { turnstile?: { reset: Function } }).turnstile;
-      if (ts && widgetIdRef.current) {
-        setTurnstileToken("");
-        ts.reset(widgetIdRef.current);
-      }
     }
   }
 
