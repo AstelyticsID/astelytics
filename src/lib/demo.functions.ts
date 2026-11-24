@@ -167,14 +167,14 @@ export const sendChatMessage = createServerFn({ method: "POST" })
       }
     }
 
-    const apiKey = process.env["GEMINI_API_KEY"];
+    const apiKey = process.env["GEMINI_API_KEY"]?.trim();
     if (!apiKey) throw new Error("AI assistant is temporarily unavailable. Please email info@astelytics.com.");
 
     const firstUserIdx = data.messages.findIndex((m) => m.role === "user");
     const validMessages = firstUserIdx >= 0 ? data.messages.slice(firstUserIdx) : data.messages;
 
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -187,7 +187,12 @@ export const sendChatMessage = createServerFn({ method: "POST" })
       },
     );
 
-    if (!response.ok) throw new Error("Failed to get a response. Please try again or email info@astelytics.com.");
+    if (!response.ok) {
+      const errBody = (await response.json().catch(() => null)) as { error?: { message?: string } } | null;
+      const reason = errBody?.error?.message || `HTTP ${response.status}`;
+      throw new Error(`Gemini error (${response.status}): ${reason}`);
+    }
+
     const json = (await response.json()) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
     const reply = json.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || "Please reach out to info@astelytics.com.";
     return { reply };
