@@ -76,7 +76,6 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
 type ChatMessage = { role: "user" | "model"; text: string };
 
 const chatRateMap = new Map<string, { count: number; resetAt: number }>();
-const verifiedChatIps = new Map<string, number>();
 
 function checkChatLimit(ip: string): boolean {
   const now = Date.now();
@@ -88,6 +87,30 @@ function checkChatLimit(ip: string): boolean {
   if (entry.count >= 20) return false;
   entry.count += 1;
   return true;
+}
+
+async function signChatSession(secret: string, expiresAt: number): Promise<string> {
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, [
+    "sign",
+  ]);
+  const payload = String(expiresAt);
+  const sigBuf = await crypto.subtle.sign("HMAC", key, enc.encode(payload));
+  const sigHex = Array.from(new Uint8Array(sigBuf))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("");
+  return `${payload}.${sigHex}`;
+}
+
+async function hasValidChatSession(secret: string, cookieHeader: string | undefined): Promise<boolean> {
+  if (!cookieHeader) return false;
+  const match = cookieHeader.match(/(?:^|;\s*)astelytics_chat=([^;]+)/);
+  if (!match) return false;
+  const [payload, sigHex] = decodeURIComponent(match[1]).split(".");
+  const expiresAt = Number(payload);
+  if (!payload || !sigHex || !Number.isFinite(expiresAt) || Date.now() > expiresAt) return false;
+  const expected = await signChatSession(secret, expiresAt);
+  return expected === `${payload}.${sigHex}`;
 }
 
 const ASTELYTICS_KNOWLEDGE = `
@@ -135,7 +158,11 @@ Knowledge Base:
 ${ASTELYTICS_KNOWLEDGE}
 `;
 
-const GEMINI_MODELS = ["gemini-3-flash-preview", "gemini-3.6-flash"];
+const GEMINI_ATTEMPTS = [
+  { model: "gemini-3-flash-preview", delayMs: 0 },
+  { model: "gemini-3-flash-preview", delayMs: 1000 },
+  { model: "gemini-3.6-flash", delayMs: 0 },
+];
 
 export const sendChatMessage = createServerFn({ method: "POST" })
   .inputValidator((input: unknown) => {
@@ -164,10 +191,10 @@ export const sendChatMessage = createServerFn({ method: "POST" })
       throw new Error("Too many messages. Please wait a few minutes or email info@astelytics.com.");
 
     const secret = process.env["TURNSTILE_SECRET_KEY"];
-    const verifiedUntil = verifiedChatIps.get(ip) || 0;
-    const isAlreadyVerified = ip !== "anonymous" && now < verifiedUntil;
+    const cookieHeader = getRequestHeader("cookie");
+    const sessionValid = secret ? await hasValidChatSession(secret, cookieHeader) : true;
 
-    if (secret && !isAlreadyVerified) {
+    if (secret && !sessionValid) {
       if (!data.turnstileToken) {
         throw new Error("Security check is still loading. Please try again in a second.");
       }
@@ -193,9 +220,11 @@ export const sendChatMessage = createServerFn({ method: "POST" })
         ) {
           throw new Error("Verification failed");
         }
-        if (ip !== "anonymous") {
-          verifiedChatIps.set(ip, now + 30 * 60 * 1000);
-        }
+        const sessionVal = await signChatSession(secret, now + 30 * 60 * 1000);
+        setResponseHeader(
+          "Set-Cookie",
+          `astelytics_chat=${encodeURIComponent(sessionVal)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=1800`,
+        );
       } catch {
         throw new Error("Anti-spam verification failed. Please retry.");
       }
@@ -207,11 +236,13 @@ export const sendChatMessage = createServerFn({ method: "POST" })
     const firstUserIdx = data.messages.findIndex((m) => m.role === "user");
     const validMessages = firstUserIdx >= 0 ? data.messages.slice(firstUserIdx) : data.messages;
 
-    let lastError = "Failed to get a response. Please try again or email info@astelytics.com.";
+    for (const attempt of GEMINI_ATTEMPTS) {
+      if (attempt.delayMs > 0) {
+        await new Promise((r) => setTimeout(r, attempt.delayMs));
+      }
 
-    for (const model of GEMINI_MODELS) {
       const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+        `https://generativelanguage.googleapis.com/v1beta/models/${attempt.model}:generateContent?key=${encodeURIComponent(apiKey)}`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -232,10 +263,9 @@ export const sendChatMessage = createServerFn({ method: "POST" })
           json.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || "Please reach out to info@astelytics.com.";
         return { reply };
       }
-
-      const errBody = (await response.json().catch(() => null)) as { error?: { message?: string } } | null;
-      lastError = `Gemini error (${response.status}): ${errBody?.error?.message || "Unknown error"}`;
     }
 
-    throw new Error(lastError);
+    throw new Error(
+      "Our AI assistant is experiencing high traffic right now. Please try again in a few seconds or email info@astelytics.com.",
+    );
   });
