@@ -9,7 +9,7 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
-import { Loader2, MessageSquare, Send, Sparkles, X } from "lucide-react";
+import { Loader2, MessageSquare, Send, ShieldCheck, Sparkles, X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
@@ -44,6 +44,8 @@ function ChatWidget() {
   const scrollRef = useRef<HTMLDivElement>(null);
   const turnstileRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
+
+  const awaitingCheck = Boolean(TURNSTILE_SITE_KEY) && !turnstileToken;
 
   useEffect(() => {
     if (scrollRef.current) scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
@@ -99,7 +101,7 @@ function ChatWidget() {
 
   async function handleSend(textToSend?: string) {
     const trimmed = (textToSend ?? input).trim();
-    if (!trimmed || loading) return;
+    if (!trimmed || loading || awaitingCheck) return;
     const nextMessages = [...messages, { role: "user" as const, text: trimmed }];
     setMessages(nextMessages);
     setInput("");
@@ -160,8 +162,9 @@ function ChatWidget() {
                   <button
                     key={q}
                     type="button"
+                    disabled={awaitingCheck}
                     onClick={() => void handleSend(q)}
-                    className="rounded-full border border-border bg-card/60 px-3 py-1.5 text-left text-xs text-muted-foreground transition hover:border-primary hover:text-foreground"
+                    className="rounded-full border border-border bg-card/60 px-3 py-1.5 text-left text-xs text-muted-foreground transition hover:border-primary hover:text-foreground disabled:cursor-not-allowed disabled:opacity-45"
                   >
                     {q}
                   </button>
@@ -177,7 +180,13 @@ function ChatWidget() {
               </div>
             )}
           </div>
-          <div ref={turnstileRef} className="px-3" />
+          <div className={awaitingCheck ? "border-t border-border/60 bg-card/40 px-3 py-2" : "hidden"}>
+            <p className="mb-1.5 flex items-center gap-1.5 text-[11px] text-muted-foreground">
+              <ShieldCheck className="h-3.5 w-3.5 text-primary" />
+              Complete quick security check to chat:
+            </p>
+            <div ref={turnstileRef} />
+          </div>
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -189,14 +198,14 @@ function ChatWidget() {
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask about VMS, biometrics, SDK..."
+              placeholder={awaitingCheck ? "Complete security check above..." : "Ask about VMS, biometrics, SDK..."}
               maxLength={500}
-              disabled={loading}
-              className="flex-1 rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground outline-none transition focus:border-primary"
+              disabled={loading || awaitingCheck}
+              className="flex-1 rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground outline-none transition focus:border-primary disabled:cursor-not-allowed disabled:opacity-60"
             />
             <button
               type="submit"
-              disabled={loading || !input.trim()}
+              disabled={loading || awaitingCheck || !input.trim()}
               aria-label="Send message"
               className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-primary text-primary-foreground transition hover:bg-primary/90 disabled:opacity-50"
             >
