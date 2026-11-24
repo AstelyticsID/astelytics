@@ -1,7 +1,7 @@
 # Roadmap
 
-- [ ] Face Search: threshold-only default results, resettable below-threshold disclosure, and localized empty state
-- [ ] Industries: ten non-clickable cards with six unique solutions each, translated across all 16 languages
+- [x] Face Search: threshold-only default results, resettable below-threshold disclosure, and localized empty state; real 99.8% search, repeat-run reset and 100% empty state verified
+- [x] Industries: ten non-clickable cards with six unique solutions each; all 16 locales, Arabic RTL and mobile Light layout verified
 
 - [x] Face demo: consent-disabled Start/Run buttons with a subtle hint beneath each action until checked; all six tabs tested and verified in the browser
 
