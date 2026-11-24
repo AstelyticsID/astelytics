@@ -67,7 +67,7 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
         signal: AbortSignal.timeout(8000),
       });
     } catch {
-      // Заявка уже сохранена в Supabase
+      // Saved in Supabase
     }
 
     return { ok: true };
@@ -165,4 +165,45 @@ export const sendChatMessage = createServerFn({ method: "POST" })
           throw new Error("Verification failed");
         }
       } catch {
-        throw new Error("Anti-spam verification
+        throw new Error("Anti-spam verification failed. Please retry.");
+      }
+    }
+
+    const apiKey = process.env["GEMINI_API_KEY"]?.trim();
+    if (!apiKey) throw new Error("AI assistant is temporarily unavailable. Please email info@astelytics.com.");
+
+    const firstUserIdx = data.messages.findIndex((m) => m.role === "user");
+    const validMessages = firstUserIdx >= 0 ? data.messages.slice(firstUserIdx) : data.messages;
+
+    let lastError = "Failed to get a response. Please try again or email info@astelytics.com.";
+
+    for (const model of GEMINI_MODELS) {
+      const response = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            system_instruction: { parts: [{ text: CHAT_SYSTEM_PROMPT }] },
+            contents: validMessages.map((m) => ({ role: m.role, parts: [{ text: m.text }] })),
+            generationConfig: { temperature: 0.3, maxOutputTokens: 450 },
+          }),
+          signal: AbortSignal.timeout(15000),
+        },
+      );
+
+      if (response.ok) {
+        const json = (await response.json()) as {
+          candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+        };
+        const reply =
+          json.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || "Please reach out to info@astelytics.com.";
+        return { reply };
+      }
+
+      const errBody = (await response.json().catch(() => null)) as { error?: { message?: string } } | null;
+      lastError = `Gemini error (${response.status}): ${errBody?.error?.message || "Unknown error"}`;
+    }
+
+    throw new Error(lastError);
+  });
