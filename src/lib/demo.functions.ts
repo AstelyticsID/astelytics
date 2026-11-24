@@ -76,6 +76,8 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
 type ChatMessage = { role: "user" | "model"; text: string };
 
 const chatRateMap = new Map<string, { count: number; resetAt: number }>();
+const verifiedChatIps = new Map<string, number>();
+
 function checkChatLimit(ip: string): boolean {
   const now = Date.now();
   const entry = chatRateMap.get(ip);
@@ -94,15 +96,15 @@ Company & Contacts:
 - Contacts: info@astelytics.com (general & sales), support@astelytics.com (technical support), phone: +995 599 01 60 45.
 - Coverage: North & South America, Europe, MENA, Asia & Africa.
 
-Cluebase VMS & Video Operations Platform (vCloud.ai, basis of design v1.152.0 / v1.128.0+, CSI Div 28 23 00):
+Astelytics VMS & Unified Visual Operations Platform (CSI Div 28 23 00):
 - Deployment modes from a single product: On-premise, Cloud (VSaaS), and Hybrid (local recording with remote management, analytics, or long-term retention), plus a built-in demonstration mode without requiring live cameras.
-- Architecture, Requirements & Networking: Modular Docker Compose architecture (Backend, Database, Frontend, AI Processing, RTSP Server, Live Stream Server). Multi-server federation (single client session, unified layouts/alarms). Minimal server specs: Quad-core ARM or Intel/AMD (32/64-bit), 4 GB RAM, 2 GB disk. Supported OS: Ubuntu 18.04+ (Ubuntu 22.04 recommended for GPU), Windows 11+ / Windows Server 2016+ with WSL. Supported browsers: Chrome 92+, Firefox 90+, Safari 14+. Requires static IP. Used ports: 80, 443, 554, 2001, 3000–3999, 8550–8599, 20000–40000. Supports Cloud Mode, server-side live transcoding (without affecting archive), secure CloudLink Tunnel for remote access without public IP, ONVIF Server mode (publishes VMS cameras to 3rd-party systems with Basic/Digest auth), OEM/white-label branding (title, logo, favicon, login image), and scheduled config backups to Telegram.
-- Bridge v.2 (Finder): Software for microcomputers (Orange Pi Zero+, Raspberry Pi 3+, Intel Atom, or other ARM/x86 Linux/Armbian devices; wired LAN + static IP required, no WiFi). Auto-discovers local ONVIF IP cameras, generates direct RTSP links, and connects remote cameras to VSaaS without public IP or dynamic DNS.
+- Architecture, Requirements & Networking: Modular Docker Compose architecture (Backend, Database, Frontend, AI Processing, RTSP Server, Live Stream Server). Multi-server federation (single client session, unified layouts/alarms). Minimal server specs: Quad-core ARM or Intel/AMD (32/64-bit), 4 GB RAM, 2 GB disk. Supported OS: Ubuntu 18.04+ (Ubuntu 22.04 recommended for GPU), Windows 11+ / Windows Server 2016+ with WSL. Supported browsers: Chrome 92+, Firefox 90+, Safari 14+. Requires static IP. Used ports: 80, 443, 554, 2001, 3000–3999, 8550–8599, 20000–40000. Supports Cloud Mode, server-side live transcoding (without affecting archive), secure Astelytics CloudLink Tunnel for remote access without public IP, ONVIF Server mode (publishes VMS cameras to 3rd-party systems with Basic/Digest auth), OEM/white-label branding (title, logo, favicon, login image), and scheduled config backups to Telegram.
+- Astelytics Bridge v.2: Software for microcomputers (Orange Pi Zero+, Raspberry Pi 3+, Intel Atom, or other ARM/x86 Linux/Armbian devices; wired LAN + static IP required, no WiFi). Auto-discovers local ONVIF IP cameras, generates direct RTSP links, and connects remote cameras to Astelytics VSaaS without public IP or dynamic DNS.
 - Redundancy & Failover: Hot-swap failover topologies: 1-to-1, Many-to-1, and Many-to-Many (requires shared network storage like NAS/Object storage; configuration syncs from primary to failover every 5 minutes). Supports automatic edge-to-central archive synchronization and direct SD-card archive playback on the unified timeline for Dahua, Intelbras, Matrix ComSec, and any ONVIF Profile G camera.
 - Camera & Protocol Support: ONVIF (Profiles S, G, T, M), RTSP, RTP, HTTP, RTMP (direct or via MediaMTX), auto-discovery, CSV bulk import/export, custom FFmpeg parameters, dual-lens & quad-lens cameras, on-camera analytics, and native support for Axis, Hikvision (ISAPI & I/O), Uniview (LightAPI), Intelbras, Grundig Security, TVT, InVid, and Dahua.
 - Streaming, Recording & Storage: H.264, H.265, AV1; multi-GPU encoding/decoding; HLS, WebSocket, WebRTC; continuous, event-driven, weekly 24/7 schedule, and Timelapse (1–1440 min interval) recording; pre/post-event (0–10s); synchronized multi-camera playback, instant replay, archive protection. Storage types: DAS, NAS, SAN, iSCSI, Object storage, camera edge storage (EXT4 file system; NAS/iSCSI auto-checked every 4 minutes without VMS restart). Exports support multi-camera/time-range, password protection, and SHA-2 digital watermarking with verification.
 - Clients, 3D Plans, Maps & Collaboration: Web client, desktop apps (Windows, macOS, Linux), mobile apps (Android, iOS with QR sign-in and 3D plans). Features video walls, automatic scheduled/event layout switching, physical keyboard shortcuts, built-in operator Chat (group & private), GIS & downloadable offline maps, multi-layer 2D floor plans, and 3D floor plans (GLB models / ZIP bundles) with camera optics/FOV cones, live video projection onto 3D surfaces (with Fisheye 360° dewarping), cabling/equipment placement, and auto-review on alarms.
-- AI Video Analytics, Visual Assistant & AI Search: Multi-GPU detectors (human, vehicle, animal, smoke & fire, waste, abandoned object, sabotage, gate, LPR/ANPR with lists, QR codes, intrusion, crowd, loitering, traffic/illegal parking/no-plate, PPE helmets/vests, pallets/forklifts, counting, heatmaps, spaghetti diagrams, occupancy). Dedicated Face Recognition service (same or separate server, port 2001, watchlists, Balanced/Custom capture modes, best-shot 0–10s, attendance & evacuation reports). Custom YOLO models in .pt (PyTorch) format (e.g., Roboflow). Local LLM Visual Assistant (requires CUDA NVIDIA GPU; plain-language detection prompts with yes/no/Count logic and test-on-image). Plain-language AI Search across events, cameras, and settings.
+- AI Video Analytics, Visual Assistant & AI Search: Multi-GPU detectors (human, vehicle, animal, smoke & fire, waste, abandoned object, sabotage, gate, LPR/ANPR with lists, QR codes, intrusion, crowd, loitering, traffic/illegal parking/no-plate, PPE helmets/vests, pallets/forklifts, counting, heatmaps, spaghetti diagrams, occupancy). Dedicated Astelytics Face Recognition service (same or separate server, port 2001, watchlists, Balanced/Custom capture modes, best-shot 0–10s, attendance & evacuation reports). Custom YOLO models in .pt (PyTorch) format (e.g., Roboflow). Local LLM Visual Assistant (requires CUDA NVIDIA GPU; plain-language detection prompts with yes/no/Count logic and test-on-image). Plain-language AI Search across events, cameras, and settings.
 - Automation, SCADA & Integrations: Visual node-based workflow builder (AND/OR branching, timers, outbound HTTP APIs, audio playback, PTZ presets, recurring reports, VLM verification) plus custom Camera Buttons in video window footers for manual operator triggers. Native SCADA/BMS/IoT protocol ingestion: HTTP, MQTT (with TLS), SNMP, OPC UA, BACnet/Modbus, KNX, IEC 60870-5-104, and Siemens S7. Integrations with ACS (Suprema BioStar, Lumiring), fire alarms, intercoms (Zenitel), Axis speakers, POS/ATM, and Videoguard. Notifications via Email, Telegram, WhatsApp, mobile push, WebSocket, HTTP/HTTPS.
 - Security, Licensing & Support: Multi-tenancy, granular RBAC, LDAP, email 2FA, audit logs, IDS monitoring, GDPR & EU CRA compliance, 22+ UI languages. Perpetual camera licenses by default (or subscription), independent analytics licensing, online & offline activation, 12-month minimum warranty, and 24/7 technical support.
 
@@ -126,6 +128,7 @@ Commercial & Engagement Rules:
 const CHAT_SYSTEM_PROMPT = `
 You are the official AI Assistant for Astelytics LLC on astelytics.com.
 Answer concisely (2–4 sentences or brief bullets) in the same language the user writes in.
+Present all products, VMS, Bridge, AI Video Analytics, Face Recognition platforms, and Face SDKs strictly under the Astelytics brand. NEVER mention any third-party OEM or upstream vendor names.
 Base answers ONLY on the Knowledge Base below. NEVER invent features or quote specific prices, discounts, or exact server BOMs — invite the user to use the "Request Demo" form or email info@astelytics.com for tailored sizing and quotes.
 
 Knowledge Base:
@@ -154,13 +157,17 @@ export const sendChatMessage = createServerFn({ method: "POST" })
   })
   .handler(async ({ data }) => {
     setResponseHeader("Cache-Control", "no-store");
+    const now = Date.now();
     const ip =
       getRequestHeader("x-forwarded-for")?.split(",")[0]?.trim() || getRequestHeader("cf-connecting-ip") || "anonymous";
     if (!checkChatLimit(ip))
       throw new Error("Too many messages. Please wait a few minutes or email info@astelytics.com.");
 
     const secret = process.env["TURNSTILE_SECRET_KEY"];
-    if (secret) {
+    const verifiedUntil = verifiedChatIps.get(ip) || 0;
+    const isAlreadyVerified = ip !== "anonymous" && now < verifiedUntil;
+
+    if (secret && !isAlreadyVerified) {
       if (!data.turnstileToken) {
         throw new Error("Security check is still loading. Please try again in a second.");
       }
@@ -185,6 +192,9 @@ export const sendChatMessage = createServerFn({ method: "POST" })
           (host && verifyJson.hostname !== host)
         ) {
           throw new Error("Verification failed");
+        }
+        if (ip !== "anonymous") {
+          verifiedChatIps.set(ip, now + 30 * 60 * 1000);
         }
       } catch {
         throw new Error("Anti-spam verification failed. Please retry.");
