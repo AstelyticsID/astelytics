@@ -376,3 +376,31 @@
   50% { top: 100%; }
 }
 .face-scan-line { animation: face-scan-sweep 1.8s ease-in-out infinite; }
+
+/* Industry modal HUD animations: only rendered while the modal is open. */
+.ind-stage * { transform-box: view-box; }
+.ind-txt { font: 9px var(--font-mono); letter-spacing: .12em; }
+@media (prefers-reduced-motion: no-preference) {
+  .ind-stage .ind-sweep { animation: ind-sweep 4s ease-in-out infinite alternate; }
+  .ind-stage .ind-spin { animation: ind-spin 12s linear infinite; }
+  .ind-stage .ind-rev { animation-direction: alternate-reverse; }
+  .ind-stage .ind-pulse { animation: ind-pulse 1.8s ease-in-out infinite; }
+  .ind-stage .ind-ping { animation: ind-ping 2.2s ease-out infinite; }
+  .ind-stage .ind-breathe { animation: ind-breathe 3s ease-in-out infinite; }
+  .ind-stage .ind-dash { animation: ind-dash 1.4s linear infinite; }
+  .ind-stage .ind-scan { animation: ind-scan 2.8s ease-in-out infinite alternate; }
+  .ind-stage .ind-move { animation: ind-move 7s linear infinite; }
+  .ind-stage .ind-slow { animation-duration: 11s; }
+  .ind-stage .ind-queue { animation: ind-queue 3s linear infinite; }
+  .ind-stage .ind-bar { animation: ind-bar 2.6s ease-in-out infinite alternate; }
+}
+@keyframes ind-sweep { from { transform: rotate(-28deg); } to { transform: rotate(28deg); } }
+@keyframes ind-spin { to { transform: rotate(360deg); } }
+@keyframes ind-pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+@keyframes ind-ping { from { transform: scale(.6); opacity: 1; } to { transform: scale(1.8); opacity: 0; } }
+@keyframes ind-breathe { 0%,100% { transform: scale(.8); opacity: .6; } 50% { transform: scale(1.15); opacity: 1; } }
+@keyframes ind-dash { to { stroke-dashoffset: -24; } }
+@keyframes ind-scan { from { transform: translateY(0); } to { transform: translateY(110px); } }
+@keyframes ind-move { from { transform: translateX(-40px); } to { transform: translateX(340px); } }
+@keyframes ind-queue { from { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } to { transform: translateX(30px); opacity: 0; } }
+@keyframes ind-bar { from { transform: scaleX(.25); } to { transform: scaleX(1); } }

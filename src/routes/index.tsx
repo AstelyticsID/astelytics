@@ -22,7 +22,8 @@ import { TrafficShowcase } from "@/components/traffic-showcase";
 import { TrafficDashboard } from "@/components/traffic-dashboard";
 import { SafeCityPlaylist } from "@/components/safe-city-playlist";
 import { useI18n } from "@/lib/i18n";
-import { INDUSTRIES } from "@/lib/industries";
+import { CARD_HIGHLIGHTS, INDUSTRIES } from "@/lib/industries";
+import { IndustryModal } from "@/components/industry-modal";
 import type { MessageKey } from "@/lib/i18n/locales/en";
 
 export const Route = createFileRoute("/")({
@@ -138,7 +139,7 @@ function Index() {
 
       <Section id="industries" kicker={t("section.industries.kicker")} title={t("section.industries.title")}>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {INDUSTRIES.map(({ key, name, useCases }) => {
+          {INDUSTRIES.map(({ key, name, useCases }, idx) => {
             const I = industryIcons[key];
             return (
               <article key={key}
@@ -146,12 +147,14 @@ function Index() {
                 <I className="h-7 w-7 text-primary" />
                 <h3 className="mt-5 text-sm font-semibold leading-relaxed">{t(name)}</h3>
                 <ul className="mt-3 grid flex-1 content-start gap-1.5">
-                  {useCases.map(u => <li key={u} className="flex items-start gap-1.5 text-xs text-muted-foreground"><CheckCircle2 className="mt-0.5 h-3 w-3 shrink-0 text-primary" />{t(u)}</li>)}
+                  {useCases.slice(0, CARD_HIGHLIGHTS).map(u => <li key={u} className="flex items-start gap-1.5 text-xs text-muted-foreground"><CheckCircle2 className="mt-0.5 h-3 w-3 shrink-0 text-primary" />{t(u)}</li>)}
                 </ul>
+                <button type="button" onClick={() => setIndustryIndex(idx)} className="mt-4 inline-flex items-center gap-1.5 self-start text-xs font-medium text-primary underline-offset-4 hover:underline">{t("industry.more")}<ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" /></button>
               </article>
             );
           })}
         </div>
+        <IndustryModal index={industryIndex} onIndexChange={setIndustryIndex} />
       </Section>
 
       <Section id="contact" kicker={t("section.contact.kicker")} title={t("section.contact.title")}>
