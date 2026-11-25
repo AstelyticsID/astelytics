@@ -18,6 +18,7 @@ const subtitleKeys = {
 } satisfies Record<FaceModule, MessageKey>;
 
 export const Route = createFileRoute("/face-live-demo")({
+  staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Astelytics Face Recognition — Interactive Web Demo" },
     { name: "description", content: "Explore eight face recognition sandbox modules: detection, verification, identification, search, liveness, attributes, session telemetry, and the Android SDK demo." },

@@ -26,6 +26,7 @@ import { INDUSTRIES } from "@/lib/industries";
 import type { MessageKey } from "@/lib/i18n/locales/en";
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "Astelytics — Unified Visual Intelligence Platform" },

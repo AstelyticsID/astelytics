@@ -3,6 +3,7 @@ import { recognitionSessionSchema } from "@/lib/face-recognition-session";
 import { readLimitedResponse } from "@/lib/request-security";
 
 export const Route = createFileRoute("/api/public/face-session/end")({
+  staticData: { sitemap: false },
   server: { handlers: { POST: async ({ request }) => {
     if (request.headers.get("origin") !== new URL(request.url).origin) return new Response(null, { status: 403 });
     try {

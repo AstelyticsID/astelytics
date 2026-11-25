@@ -105,7 +105,7 @@ async function signChatSession(secret: string, expiresAt: number): Promise<strin
 async function hasValidChatSession(secret: string, cookieHeader: string | undefined): Promise<boolean> {
   if (!cookieHeader) return false;
   const match = cookieHeader.match(/(?:^|;\s*)astelytics_chat=([^;]+)/);
-  if (!match) return false;
+  if (!match?.[1]) return false;
   const [payload, sigHex] = decodeURIComponent(match[1]).split(".");
   const expiresAt = Number(payload);
   if (!payload || !sigHex || !Number.isFinite(expiresAt) || Date.now() > expiresAt) return false;

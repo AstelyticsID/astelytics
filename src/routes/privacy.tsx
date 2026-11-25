@@ -5,6 +5,7 @@ import { useI18n } from "@/lib/i18n";
 
 const url = "https://astelytics-demo-beacon.lovable.app/privacy";
 export const Route = createFileRoute("/privacy")({
+  staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Privacy Policy & GDPR Compliance — Astelytics" },
     { name: "description", content: "How Astelytics handles web demo portraits, enterprise inquiries, visitor analytics and anti-abuse verification, with privacy rights and deployment options." },

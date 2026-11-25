@@ -14,6 +14,7 @@ import { Route as CraComplianceRouteImport } from './routes/cra-compliance'
 import { Route as FaceLiveDemoRouteImport } from './routes/face-live-demo'
 import { Route as MobileSdkDemoRouteImport } from './routes/mobile-sdk-demo'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ApiPublicFaceGalleryEndRouteImport } from './routes/api/public/face-gallery/end'
 import { Route as ApiPublicFaceSessionEndRouteImport } from './routes/api/public/face-session/end'
 
@@ -42,6 +43,11 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicFaceGalleryEndRoute = ApiPublicFaceGalleryEndRouteImport.update({
   id: '/api/public/face-gallery/end',
   path: '/api/public/face-gallery/end',
@@ -59,6 +65,7 @@ export interface FileRoutesByFullPath {
   '/face-live-demo': typeof FaceLiveDemoRoute
   '/mobile-sdk-demo': typeof MobileSdkDemoRoute
   '/privacy': typeof PrivacyRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/public/face-gallery/end': typeof ApiPublicFaceGalleryEndRoute
   '/api/public/face-session/end': typeof ApiPublicFaceSessionEndRoute
 }
@@ -68,6 +75,7 @@ export interface FileRoutesByTo {
   '/face-live-demo': typeof FaceLiveDemoRoute
   '/mobile-sdk-demo': typeof MobileSdkDemoRoute
   '/privacy': typeof PrivacyRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/public/face-gallery/end': typeof ApiPublicFaceGalleryEndRoute
   '/api/public/face-session/end': typeof ApiPublicFaceSessionEndRoute
 }
@@ -78,6 +86,7 @@ export interface FileRoutesById {
   '/face-live-demo': typeof FaceLiveDemoRoute
   '/mobile-sdk-demo': typeof MobileSdkDemoRoute
   '/privacy': typeof PrivacyRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/public/face-gallery/end': typeof ApiPublicFaceGalleryEndRoute
   '/api/public/face-session/end': typeof ApiPublicFaceSessionEndRoute
 }
@@ -89,6 +98,7 @@ export interface FileRouteTypes {
     | '/face-live-demo'
     | '/mobile-sdk-demo'
     | '/privacy'
+    | '/sitemap.xml'
     | '/api/public/face-gallery/end'
     | '/api/public/face-session/end'
   fileRoutesByTo: FileRoutesByTo
@@ -98,6 +108,7 @@ export interface FileRouteTypes {
     | '/face-live-demo'
     | '/mobile-sdk-demo'
     | '/privacy'
+    | '/sitemap.xml'
     | '/api/public/face-gallery/end'
     | '/api/public/face-session/end'
   id:
@@ -107,6 +118,7 @@ export interface FileRouteTypes {
     | '/face-live-demo'
     | '/mobile-sdk-demo'
     | '/privacy'
+    | '/sitemap.xml'
     | '/api/public/face-gallery/end'
     | '/api/public/face-session/end'
   fileRoutesById: FileRoutesById
@@ -117,6 +129,7 @@ export interface RootRouteChildren {
   FaceLiveDemoRoute: typeof FaceLiveDemoRoute
   MobileSdkDemoRoute: typeof MobileSdkDemoRoute
   PrivacyRoute: typeof PrivacyRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   ApiPublicFaceGalleryEndRoute: typeof ApiPublicFaceGalleryEndRoute
   ApiPublicFaceSessionEndRoute: typeof ApiPublicFaceSessionEndRoute
 }
@@ -158,6 +171,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/face-gallery/end': {
       id: '/api/public/face-gallery/end'
       path: '/api/public/face-gallery/end'
@@ -181,6 +201,7 @@ const rootRouteChildren: RootRouteChildren = {
   FaceLiveDemoRoute: FaceLiveDemoRoute,
   MobileSdkDemoRoute: MobileSdkDemoRoute,
   PrivacyRoute: PrivacyRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   ApiPublicFaceGalleryEndRoute: ApiPublicFaceGalleryEndRoute,
   ApiPublicFaceSessionEndRoute: ApiPublicFaceSessionEndRoute,
 }

@@ -8,6 +8,7 @@ import { NistBenchmarkPanel } from "@/components/nist-benchmarks";
 import { useI18n } from "@/lib/i18n";
 
 export const Route = createFileRoute("/mobile-sdk-demo")({
+  staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Astelytics Mobile SDK Demo — Android Biometrics" },
     { name: "description", content: "Explore banking, digital government, and investigation demonstration scenarios with face matching and passive liveness in the Astelytics Android Mobile SDK Demo." },

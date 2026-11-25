@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { endGallerySchema } from "@/lib/face-gallery";
 
 export const Route = createFileRoute("/api/public/face-gallery/end")({
+  staticData: { sitemap: false },
   server: { handlers: { POST: async ({ request }) => {
     if (request.headers.get("origin") !== new URL(request.url).origin) return new Response(null, { status: 403 });
     if (Number(request.headers.get("content-length")) > 40000) return new Response(null, { status: 413 });

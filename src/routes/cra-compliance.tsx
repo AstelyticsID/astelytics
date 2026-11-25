@@ -6,6 +6,7 @@ import { CRA_CONTACT, CRA_PRINCIPLES, CRA_REQUIREMENTS, TECHNICAL_STANDARDS } fr
 const title = "EU Cyber Resilience Act & Technical Standards — Astelytics";
 const description = "How Astelytics VMS, AI video analytics and biometric solutions align with the EU Cyber Resilience Act, GDPR and video, streaming and security standards.";
 export const Route = createFileRoute("/cra-compliance")({
+  staticData: { sitemap: true },
   head: () => ({ meta: [
     { title }, { name: "description", content: description },
     { property: "og:title", content: title }, { property: "og:description", content: description },
