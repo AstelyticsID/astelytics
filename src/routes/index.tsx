@@ -59,6 +59,7 @@ const HERO_TITLE_KEYS: Record<string, MessageKey> = {
 
 function Index() {
   const [tab, setTab] = useState(0);
+  const [industryIndex, setIndustryIndex] = useState<number | null>(null);
   const { t } = useI18n();
   return (
     <div className="relative min-h-screen overflow-x-hidden">

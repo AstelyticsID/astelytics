@@ -64,3 +64,4 @@ use the editor.
 - Follow src/hooks/AGENTS.md for face camera lifecycles.
 
 - Follow src/lib/AGENTS.md for gallery search.
+- Industry cards show a fixed highlight count and open one shared detail dialog with decorative per-industry SVG stages; demo prefill uses a window event so the contact form stays decoupled.

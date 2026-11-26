@@ -32,7 +32,7 @@ const SCENES: Record<IndustryKey, React.ReactNode> = {
     <ellipse cx="200" cy="100" rx="55" ry="72" strokeOpacity=".7" />
     <path d="M150 80Q200 60 250 80M145 110Q200 125 255 110M200 28V172M170 35Q160 100 170 165M230 35Q240 100 230 165" strokeOpacity=".4" />
     <path d="M178 92h12M210 92h12M195 120h10M185 140q15 8 30 0" />
-    {[[160,75],[240,75],[200,100],[170,140],[230,140],[200,40]].map(([x,y],i)=><circle key={i} cx={x} cy={y} r="3.5" fill="currentColor" className="ind-pulse" style={{ animationDelay: `${i*0.25}s` }} />)}
+    {([[160,75],[240,75],[200,100],[170,140],[230,140],[200,40]] as const).map(([x,y],i)=><circle key={i} cx={x} cy={y} r="3.5" fill="currentColor" className="ind-pulse" style={{ animationDelay: `${i*0.25}s` }} />)}
     <g className="ind-scan"><path d="M120 30H280" strokeWidth="2" /><rect x="120" y="30" width="160" height="14" fill="url(#ind-beam)" stroke="none" transform="rotate(180 200 37)" /></g>
     <text x="300" y="60" className="ind-txt" fill="currentColor" stroke="none">LIVENESS</text><text x="300" y="76" className="ind-txt ind-pulse" fill="currentColor" stroke="none">PASS ●</text>
   </>,
@@ -92,7 +92,7 @@ const SCENES: Record<IndustryKey, React.ReactNode> = {
   infrastructure: <>
     <circle cx="200" cy="100" r="60" strokeDasharray="10 6" className="ind-spin" style={{ transformOrigin: "200px 100px" }} />
     <circle cx="200" cy="100" r="16" fill="currentColor" fillOpacity=".3" />
-    {[[60,40],[60,160],[340,40],[340,160],[200,20]].map(([x,y],i)=><g key={i}><path d={`M200 100L${x} ${y}`} className="ind-dash" strokeDasharray="5 6" strokeOpacity=".7" /><rect x={x-8} y={y-8} width="16" height="16" className="ind-pulse" style={{ animationDelay: `${i*0.3}s` }} /></g>)}
+    {([[60,40],[60,160],[340,40],[340,160],[200,20]] as const).map(([x,y],i)=><g key={i}><path d={`M200 100L${x} ${y}`} className="ind-dash" strokeDasharray="5 6" strokeOpacity=".7" /><rect x={x-8} y={y-8} width="16" height="16" className="ind-pulse" style={{ animationDelay: `${i*0.3}s` }} /></g>)}
     <text x="250" y="190" className="ind-txt" fill="currentColor" stroke="none">REDUNDANCY 2N</text>
   </>,
 };

@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { DEMO_PREFILL_EVENT } from "@/lib/industries";
 import { Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { ArrowRight, CheckCircle2, Mail, RotateCcw } from "lucide-react";
@@ -44,6 +45,15 @@ export function DemoForm() {
   const [startedAt, setStartedAt] = useState(0);
   const [token, setToken] = useState("");
   const [resetKey, setResetKey] = useState(0);
+  const messageRef = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => {
+    const onPrefill = (e: Event) => {
+      const message = (e as CustomEvent<{ message?: string }>).detail?.message;
+      if (messageRef.current && message) messageRef.current.value = message;
+    };
+    window.addEventListener(DEMO_PREFILL_EVENT, onPrefill);
+    return () => window.removeEventListener(DEMO_PREFILL_EVENT, onPrefill);
+  }, []);
   useEffect(() => setStartedAt(Date.now()), []);
   const siteKey = import.meta.env["VITE_TURNSTILE_SITE_KEY"];
 
@@ -230,6 +240,7 @@ export function DemoForm() {
         {t("form.message")}
         <textarea
           name="message"
+          ref={messageRef}
           rows={4}
           maxLength={2000}
           disabled={busy}
