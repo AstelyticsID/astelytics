@@ -24,6 +24,7 @@ import { SafeCityPlaylist } from "@/components/safe-city-playlist";
 import { useI18n } from "@/lib/i18n";
 import { CARD_HIGHLIGHTS, INDUSTRIES } from "@/lib/industries";
 import { IndustryModal } from "@/components/industry-modal";
+import { INDUSTRY_BANNERS } from "@/lib/industry-banners";
 import type { MessageKey } from "@/lib/i18n/locales/en";
 
 export const Route = createFileRoute("/")({
@@ -144,13 +145,16 @@ function Index() {
             const I = industryIcons[key];
             return (
               <article key={key}
-                className="flex min-w-0 flex-col rounded-lg glass p-5 text-start transition duration-200 hover:border-primary/50 hover:shadow-glow">
-                <I className="h-7 w-7 text-primary" />
+                className="ind-card group relative flex min-w-0 flex-col overflow-hidden rounded-lg glass p-5 text-start transition duration-300 hover:border-primary hover:shadow-glow">
+                <div className="flex items-start justify-between gap-2">
+                  <span className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-lg border border-primary/20 bg-primary/10"><I className="h-5 w-5 text-primary" /></span>
+                  <span dir="ltr" className="mt-1 truncate font-mono text-[9px] tracking-widest text-primary/70">{INDUSTRY_BANNERS[key].tag}</span>
+                </div>
                 <h3 className="mt-5 text-sm font-semibold leading-relaxed">{t(name)}</h3>
                 <ul className="mt-3 grid flex-1 content-start gap-1.5">
                   {useCases.slice(0, CARD_HIGHLIGHTS).map(u => <li key={u} className="flex items-start gap-1.5 text-xs text-muted-foreground"><CheckCircle2 className="mt-0.5 h-3 w-3 shrink-0 text-primary" />{t(u)}</li>)}
                 </ul>
-                <button type="button" onClick={() => setIndustryIndex(idx)} className="mt-4 inline-flex items-center gap-1.5 self-start text-xs font-medium text-primary underline-offset-4 hover:underline">{t("industry.more")}<ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" /></button>
+                <button type="button" onClick={() => setIndustryIndex(idx)} className="mt-4 inline-flex items-center gap-1.5 self-start text-xs font-medium text-primary underline-offset-4 hover:underline">{t("industry.more")}<ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" /></button>
               </article>
             );
           })}

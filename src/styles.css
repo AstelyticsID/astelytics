@@ -404,3 +404,7 @@
 @keyframes ind-move { from { transform: translateX(-40px); } to { transform: translateX(340px); } }
 @keyframes ind-queue { from { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } to { transform: translateX(30px); opacity: 0; } }
 @keyframes ind-bar { from { transform: scaleX(.25); } to { transform: scaleX(1); } }
+
+.ind-banner-fade { background: linear-gradient(to top, var(--background) 4%, color-mix(in oklab, var(--background) 20%, transparent) 55%, transparent 100%); }
+.ind-card::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(120% 60% at 50% 0%, color-mix(in oklab, var(--primary) 18%, transparent), transparent 70%); }
+.ind-card:hover::before { opacity: 1; }

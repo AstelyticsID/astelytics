@@ -1,7 +1,7 @@
 import { ChevronLeft, ChevronRight, CheckCircle2, X } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { IndustryVisual } from "@/components/industry-visual";
+import { INDUSTRY_BANNERS } from "@/lib/industry-banners";
 import { INDUSTRIES, requestIndustryDemo, stepIndustry } from "@/lib/industries";
 import { useI18n } from "@/lib/i18n";
 
@@ -20,9 +20,16 @@ export function IndustryModal({ index, onIndexChange }: { index: number | null; 
             <Button size="icon" variant="ghost" aria-label={t("industry.modal.close")} onClick={() => onIndexChange(null)}><X className="h-4 w-4" /></Button>
           </div>
           <div key={item.key} className="animate-in fade-in duration-300">
-            <div dir="ltr" className="relative h-[200px] overflow-hidden border-b border-border bg-card">
-              <IndustryVisual industry={item.key} />
-              <span className="absolute bottom-2 end-3 font-mono text-[9px] uppercase tracking-widest text-muted-foreground">{t("industry.modal.illustrative")}</span>
+            <div dir="ltr" className="relative h-[250px] overflow-hidden border-b border-border bg-background">
+              <img src={INDUSTRY_BANNERS[item.key].image} alt="" aria-hidden="true" className="h-full w-full object-cover animate-in fade-in zoom-in-105 duration-700" />
+              <div className="ind-banner-fade pointer-events-none absolute inset-0" />
+              <span className="absolute start-4 top-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-background/50 px-3 py-1 font-mono text-[10px] tracking-widest text-primary backdrop-blur-md">
+                <span className="relative flex h-2 w-2"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-70" /><span className="relative inline-flex h-2 w-2 rounded-full bg-primary" /></span>
+                {INDUSTRY_BANNERS[item.key].status}
+              </span>
+              <div className="absolute bottom-4 end-4 flex items-center gap-3 rounded-md border border-primary/25 bg-background/50 px-3 py-1.5 font-mono text-[10px] tracking-wider text-foreground/90 backdrop-blur-md">
+                <span>{INDUSTRY_BANNERS[item.key].metrics[0]}</span><span className="h-3 w-px bg-primary/40" /><span>{INDUSTRY_BANNERS[item.key].metrics[1]}</span>
+              </div>
             </div>
             <div className="grid gap-6 p-5 sm:p-6">
               <section><h4 className="font-mono text-[10px] uppercase tracking-widest text-primary">{t("industry.modal.overview")}</h4>
