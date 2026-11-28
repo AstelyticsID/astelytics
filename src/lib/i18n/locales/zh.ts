@@ -1,4 +1,4 @@
-import type { LocaleMessages } from './en';
+import type { LocaleMessages } from "./en";
 
 export const zh: LocaleMessages = {
   "language.select": "选择语言",
@@ -21,7 +21,8 @@ export const zh: LocaleMessages = {
   "footer.copyright": "© {year} Astelytics LLC。保留所有权利。注册于格鲁吉亚第比利斯。",
   "hero.pill": "统一视觉平台 · 人工智能分析 · 生物识别 · Digital Twin",
   "hero.title": "统一视觉智能平台",
-  "hero.subtitle": "融合实时人工智能视频分析、在 NIST 评测中表现领先的人脸生物识别、Visual LLM、Digital Twin 及新一代 VMS，服务覆盖北美、南美、欧洲、中东和北非、亚洲及非洲。",
+  "hero.subtitle":
+    "融合实时人工智能视频分析、在 NIST 评测中表现领先的人脸生物识别、Visual LLM、Digital Twin 及新一代 VMS，服务覆盖北美、南美、欧洲、中东和北非、亚洲及非洲。",
   "hero.request": "预约企业演示",
   "hero.explore": "探索解决方案",
   "hero.demo": "平台演示",
@@ -90,9 +91,11 @@ export const zh: LocaleMessages = {
   "technology.deployment.title": "灵活部署（本地与云端）",
   "technology.deployment.text": "可运行于本地 GPU 服务器、边缘设备或私有云环境，全面保障数据主权。",
   "technology.developer.title": "便于开发集成的 API 与移动 SDK",
-  "technology.developer.text": "通过 REST/gRPC API、网络回调以及原生 Android/iOS 生物识别 SDK，快速集成至银行和企业应用。",
+  "technology.developer.text":
+    "通过 REST/gRPC API、网络回调以及原生 Android/iOS 生物识别 SDK，快速集成至银行和企业应用。",
   "technology.security.title": "企业级安全与可扩展性",
-  "technology.security.text": "架构遵循 GDPR 原则，支持基于角色的访问控制、加密生物特征模板，以及从单一站点到全城部署的横向扩展。",
+  "technology.security.text":
+    "架构遵循 GDPR 原则，支持基于角色的访问控制、加密生物特征模板，以及从单一站点到全城部署的横向扩展。",
   "industry.cities": "平安城市与市政机构",
   "industry.banking": "银行与金融科技",
   "industry.telecom": "电信与数字身份",
@@ -104,13 +107,17 @@ export const zh: LocaleMessages = {
   "industry.hospitality": "智慧酒店与商业地产",
   "industry.infrastructure": "关键基础设施",
   "useCase.safety.title": "公共安全、VMS 与事件检测",
-  "useCase.safety.text": "集中式 VMS 监控，支持实时人脸识别、贵宾及布控名单告警、打斗与攻击行为检测、人员倒地告警，以及跨摄像头重识别。",
+  "useCase.safety.text":
+    "集中式 VMS 监控，支持实时人脸识别、贵宾及布控名单告警、打斗与攻击行为检测、人员倒地告警，以及跨摄像头重识别。",
   "useCase.traffic.title": "智能交通与 LPR/ANPR 分析",
-  "useCase.traffic.text": "支持多文字体系车牌识别（拉丁字母、阿拉伯字母、西里尔字母及亚洲文字）、车辆品牌/型号/颜色分类、车速与车道分析，以及自动化出入管控。",
+  "useCase.traffic.text":
+    "支持多文字体系车牌识别（拉丁字母、阿拉伯字母、西里尔字母及亚洲文字）、车辆品牌/型号/颜色分类、车速与车道分析，以及自动化出入管控。",
   "useCase.ekyc.title": "数字化开户、eKYC 与深度伪造防护",
-  "useCase.ekyc.text": "支持被动式与主动式活体检测、一秒内完成 1:1 和 1:N 人脸比对、证件 OCR，以及针对深度伪造和重放攻击的防欺诈保护。",
+  "useCase.ekyc.text":
+    "支持被动式与主动式活体检测、一秒内完成 1:1 和 1:N 人脸比对、证件 OCR，以及针对深度伪造和重放攻击的防欺诈保护。",
   "useCase.retail.title": "零售、工业健康安全与环境管理及空间分析",
-  "useCase.retail.text": "支持客流统计、排队监测、热力图、高峰时段预测、匿名性别与年龄统计，以及工作场所制度执行（手机使用与安全合规）。",
+  "useCase.retail.text":
+    "支持客流统计、排队监测、热力图、高峰时段预测、匿名性别与年龄统计，以及工作场所制度执行（手机使用与安全合规）。",
   "form.aria": "企业演示申请",
   "form.fullName": "姓名",
   "form.fullNamePlaceholder": "例如：张明",
@@ -190,7 +197,8 @@ export const zh: LocaleMessages = {
   "mobile.investigation.history.title": "历史人脸检索",
   "mobile.investigation.history.text": "探索在轨迹地图上展示的演示用摄像头历史发现记录。",
   "mobile.investigation.attributes.title": "基于属性的检索",
-  "mobile.investigation.attributes.text": "使用 SDK 估计的属性筛选已录入的人脸记录，如年龄、外观性别、面部毛发、眼镜、头发特征及头部穿戴物。",
+  "mobile.investigation.attributes.text":
+    "使用 SDK 估计的属性筛选已录入的人脸记录，如年龄、外观性别、面部毛发、眼镜、头发特征及头部穿戴物。",
   "mobile.tryTitle": "在 Android 上体验 Astelytics ID v1.1.0",
   "mobile.tryText": "下载 Astelytics 移动演示应用，直接在您的 Android 智能手机上体验生物识别。",
   "mobile.android": "Android 8.0 或更高版本",
@@ -201,24 +209,36 @@ export const zh: LocaleMessages = {
   "privacy.back": "返回 Astelytics",
   "privacy.title": "隐私政策与 GDPR 声明",
   "privacy.updated": "Astelytics LLC · 格鲁吉亚第比利斯 · 更新于 2026 年 11 月 21 日",
-  "privacy.intro": "本声明说明当前演示网站的情况。企业隐私义务取决于部署方式、处理目的及适用法律；本声明不构成法律合规认证。",
+  "privacy.intro":
+    "本声明说明当前演示网站的情况。企业隐私义务取决于部署方式、处理目的及适用法律；本声明不构成法律合规认证。",
   "privacy.1.title": "1. 网页人像与生物识别评估",
-  "privacy.1.text1": "未连接外部服务的网页演示仅在本地执行示意性检查，并非真正的生物识别推理。人像、摄像头采集帧及结果会保留在浏览器内存中，直到您将其移除或离开页面。它们不会写入浏览器持久存储或应用数据库，不会录入人脸库，也不会由本网页演示用于模型训练。摄像头视频流会在拍摄、关闭摄像头或离开工作区时停止。",
-  "privacy.1.text2": "如连接了外部人脸服务，选择“运行分析”会通过我们的 HTTPS 服务器代理将所选人像发送至该服务。代理使用 Cache-Control: no-store，且不会有意持久保存图像内容或将其记入日志。图像和结果在清除前仍会显示在工作区中，并非检查完成后立即丢弃。连接的服务提供商会收到这些图像，因此在使用真实个人数据前，必须确认其身份、处理地点、保留期限及训练条款。对于尚未配置的服务，我们无法承诺零保留。",
+  "privacy.1.text1":
+    "未连接外部服务的网页演示仅在本地执行示意性检查，并非真正的生物识别推理。人像、摄像头采集帧及结果会保留在浏览器内存中，直到您将其移除或离开页面。它们不会写入浏览器持久存储或应用数据库，不会录入人脸库，也不会由本网页演示用于模型训练。摄像头视频流会在拍摄、关闭摄像头或离开工作区时停止。",
+  "privacy.1.text2":
+    "如连接了外部人脸服务，选择“运行分析”会通过我们的 HTTPS 服务器代理将所选人像发送至该服务。代理使用 Cache-Control: no-store，且不会有意持久保存图像内容或将其记入日志。图像和结果在清除前仍会显示在工作区中，并非检查完成后立即丢弃。连接的服务提供商会收到这些图像，因此在使用真实个人数据前，必须确认其身份、处理地点、保留期限及训练条款。对于尚未配置的服务，我们无法承诺零保留。",
   "privacy.2.title": "2. 移动 SDK 与企业数据主权",
-  "privacy.2.text1": "Android SDK 用于展示端侧生物识别评估。本网站不会接收来自 APK 的人像。应用本身的权限、网络行为及保留机制须结合已发布版本进行审查；仅凭本网站无法确定这些实践。APK 下载托管于 GitHub，GitHub 会根据其自身的隐私条款接收下载请求。",
-  "privacy.2.text2": "本地、私有云及物理隔离网络等企业部署选项支持客户控制视频流和生物特征模板。架构可支持欧盟 GDPR 的合法性、数据最小化、目的限制和存储期限限制原则，以及中东和北非地区适用的个人数据保护法（PDPL）等区域框架。合规需要针对具体部署确定法律依据、保障措施、合同及保留期限；生物识别处理可能需要额外保护。",
+  "privacy.2.text1":
+    "Android SDK 用于展示端侧生物识别评估。本网站不会接收来自 APK 的人像。应用本身的权限、网络行为及保留机制须结合已发布版本进行审查；仅凭本网站无法确定这些实践。APK 下载托管于 GitHub，GitHub 会根据其自身的隐私条款接收下载请求。",
+  "privacy.2.text2":
+    "本地、私有云及物理隔离网络等企业部署选项支持客户控制视频流和生物特征模板。架构可支持欧盟 GDPR 的合法性、数据最小化、目的限制和存储期限限制原则，以及中东和北非地区适用的个人数据保护法（PDPL）等区域框架。合规需要针对具体部署确定法律依据、保障措施、合同及保留期限；生物识别处理可能需要额外保护。",
   "privacy.3.title": "3. 联系咨询与同意",
-  "privacy.3.text1": "Astelytics LLC（位于格鲁吉亚第比利斯）是咨询信息的数据控制者，相关信息包括姓名、邮箱、公司、地区及可选留言。当您同意并提交后，我们会保存您的咨询及注明日期的同意记录，以回复您的企业业务请求。咨询数据不会被出售，也不会用于无关营销。我们的托管服务提供商 Lovable Cloud 代表我们处理和存储这些数据；发送紧急邮件还会涉及您和我们的邮件服务提供商。",
-  "privacy.3.text2": "我们仅在处理请求及履行适用法律义务所必需的期限内保留咨询信息。您可联系 info@astelytics.com，在适用情况下请求访问、更正、删除、限制处理或数据可携带，反对处理，或撤回同意。撤回不影响此前合法处理的效力。您可以向相关监管机构投诉。请勿在咨询留言中发送敏感生物识别信息。",
+  "privacy.3.text1":
+    "Astelytics LLC（位于格鲁吉亚第比利斯）是咨询信息的数据控制者，相关信息包括姓名、邮箱、公司、地区及可选留言。当您同意并提交后，我们会保存您的咨询及注明日期的同意记录，以回复您的企业业务请求。咨询数据不会被出售，也不会用于无关营销。我们的托管服务提供商 Lovable Cloud 代表我们处理和存储这些数据；发送紧急邮件还会涉及您和我们的邮件服务提供商。",
+  "privacy.3.text2":
+    "我们仅在处理请求及履行适用法律义务所必需的期限内保留咨询信息。您可联系 info@astelytics.com，在适用情况下请求访问、更正、删除、限制处理或数据可携带，反对处理，或撤回同意。撤回不影响此前合法处理的效力。您可以向相关监管机构投诉。请勿在咨询留言中发送敏感生物识别信息。",
   "privacy.4.title": "4. 安全与滥用防范",
-  "privacy.4.text1": "已发布网站上的请求使用 HTTPS。我们验证输入内容，使用隐藏式垃圾信息诱捕字段及最短填写时间检查，并尽力对联系表单（每个网络地址每十分钟最多提交三次）和人脸代理实施各服务器级限流。临时计数器可能重置，且不会在服务器间共享。如配置了可选的 Cloudflare Turnstile，它会接收验证令牌、网络地址及浏览器/设备信号，并依据 Cloudflare 隐私政策评估滥用风险。未配置时，不会加载 Turnstile 脚本。用于防范滥用的网络标识符仅用于验证及内存中的临时计数器，不会随咨询信息一同保存。任何保障措施都不构成绝对安全保证。",
+  "privacy.4.text1":
+    "已发布网站上的请求使用 HTTPS。我们验证输入内容，使用隐藏式垃圾信息诱捕字段及最短填写时间检查，并尽力对联系表单（每个网络地址每十分钟最多提交三次）和人脸代理实施各服务器级限流。临时计数器可能重置，且不会在服务器间共享。如配置了可选的 Cloudflare Turnstile，它会接收验证令牌、网络地址及浏览器/设备信号，并依据 Cloudflare 隐私政策评估滥用风险。未配置时，不会加载 Turnstile 脚本。用于防范滥用的网络标识符仅用于验证及内存中的临时计数器，不会随咨询信息一同保存。任何保障措施都不构成绝对安全保证。",
   "privacy.5.title": "5. 访客分析",
-  "privacy.5.text1": "在已发布的网站上，我们会记录每位访客的页面访问、页面停留时间、页面速度及错误，也会记录按钮和链接点击。本网站没有同意横幅。Lovable 分析不使用 Cookie，不在您的设备上存储任何内容，不保留 IP 地址，也不识别访客身份。",
-  "privacy.5.text2": "记录内容包括访问页面、访客来源、国家、浏览器、操作系统及设备类型、停留时间、页面加载速度、错误，以及按钮和链接点击。详细数据保留 90 天，每日汇总保留一年。Lovable 代表我们收集这些数据，其隐私政策说明了数据处理方式。",
+  "privacy.5.text1":
+    "在已发布的网站上，我们会记录每位访客的页面访问、页面停留时间、页面速度及错误，也会记录按钮和链接点击。本网站没有同意横幅。Lovable 分析不使用 Cookie，不在您的设备上存储任何内容，不保留 IP 地址，也不识别访客身份。",
+  "privacy.5.text2":
+    "记录内容包括访问页面、访客来源、国家、浏览器、操作系统及设备类型、停留时间、页面加载速度、错误，以及按钮和链接点击。详细数据保留 90 天，每日汇总保留一年。Lovable 代表我们收集这些数据，其隐私政策说明了数据处理方式。",
   "privacy.6.title": "6. 其他网站服务与存储",
-  "privacy.6.text1": "Google Fonts 提供本网站字体，我们的媒体分发服务会接收已录制演示视频及素材的请求。这些服务会接收网络请求，包括交付内容所需的地址，并可能根据各自条款处理请求中的技术信息。浏览器可能缓存字体和媒体；这与人像处理相互独立。公开演示无需登录。如建立了托管认证会话，认证客户端可能在浏览器存储中保存会话令牌；这些令牌并非生物特征模板。",
-  "privacy.6.text2": "请勿使用演示来识别人员，或作出真实的访问权限、安全或执法决策。如有隐私问题，或需了解特定部署的数据处理条款，请联系 info@astelytics.com。",
+  "privacy.6.text1":
+    "Google Fonts 提供本网站字体，我们的媒体分发服务会接收已录制演示视频及素材的请求。这些服务会接收网络请求，包括交付内容所需的地址，并可能根据各自条款处理请求中的技术信息。浏览器可能缓存字体和媒体；这与人像处理相互独立。公开演示无需登录。如建立了托管认证会话，认证客户端可能在浏览器存储中保存会话令牌；这些令牌并非生物特征模板。",
+  "privacy.6.text2":
+    "请勿使用演示来识别人员，或作出真实的访问权限、安全或执法决策。如有隐私问题，或需了解特定部署的数据处理条款，请联系 info@astelytics.com。",
   "nist.kicker": "独立评测 · NIST FRTE",
   "nist.title": "NIST FRTE 基准评测表现",
   "nist.subtitle": "所报告的评测结果涵盖大规模 1:N 身份识别（160 万人库）及高安全性 1:1 核验评测类别。",
@@ -315,24 +335,124 @@ export const zh: LocaleMessages = {
   "industry.modal.deployment": "部署与架构",
   "industry.modal.illustrative": "示意图展示",
   "industry.modal.demoMessage": "我们希望预约针对{industry}的 Astelytics 产品演示。",
-  "industry.cities.overview": "将数以万计的城市摄像头汇聚为统一的指挥画面，使调度人员能够在数秒内（而非数小时）精准定位人员、车辆及各类突发事件。",
-  "industry.cities.deploy": "Astelytics VMS 与分析服务运行于市政数据中心或主权云端，结合与 GIS 联动的控制中心及区域级边缘处理架构。",
-  "industry.banking.overview": "通过生物识别身份验证支持客户远程开户，有效防范伪造攻击、深度伪造（Deepfake）以及重复欺诈账户。",
-  "industry.banking.deploy": "以 Astelytics API 和移动端 SDK 形式部署于银行自身安全边界内，配备加密特征模板与全链路审计日志。",
+  "industry.cities.overview":
+    "将数以万计的城市摄像头汇聚为统一的指挥画面，使调度人员能够在数秒内（而非数小时）精准定位人员、车辆及各类突发事件。",
+  "industry.cities.deploy":
+    "Astelytics VMS 与分析服务运行于市政数据中心或主权云端，结合与 GIS 联动的控制中心及区域级边缘处理架构。",
+  "industry.banking.overview":
+    "通过生物识别身份验证支持客户远程开户，有效防范伪造攻击、深度伪造（Deepfake）以及重复欺诈账户。",
+  "industry.banking.deploy":
+    "以 Astelytics API 和移动端 SDK 形式部署于银行自身安全边界内，配备加密特征模板与全链路审计日志。",
   "industry.telecom.overview": "通过证件与人脸核验实现 SIM 卡与数字账户实名注册，彻底拦截虚假合成身份与重复登记。",
-  "industry.telecom.deploy": "Astelytics SDK 运行于网点代理设备并支持离线比对，在联网时自动与本地部署的核验核心系统进行同步。",
-  "industry.retail.overview": "将门店摄像头转化为匿名客流、排队时长及驻留洞察，助力优化排班调度、卖场布局并加强损耗预防。",
-  "industry.retail.deploy": "各门店边缘分析节点将汇总后的匿名化指标上传至 Astelytics 中央仪表板；原始视频数据绝不离开本地。",
+  "industry.telecom.deploy":
+    "Astelytics SDK 运行于网点代理设备并支持离线比对，在联网时自动与本地部署的核验核心系统进行同步。",
+  "industry.retail.overview":
+    "将门店摄像头转化为匿名客流、排队时长及驻留洞察，助力优化排班调度、卖场布局并加强损耗预防。",
+  "industry.retail.deploy":
+    "各门店边缘分析节点将汇总后的匿名化指标上传至 Astelytics 中央仪表板；原始视频数据绝不离开本地。",
   "industry.airports.overview": "通过生物识别登机缩短旅客过检时间，全天候保障航站楼、机坪及登机口的安全运营。",
-  "industry.airports.deploy": "支持多航站楼的 Astelytics VMS，配备冗余录像服务器与自动故障转移机制，无缝集成现有门禁控制系统。",
-  "industry.border.overview": "在维持高吞吐通关的同时，精准比对旅客证件与预警名单，并实时识别各通关口岸的车辆号牌与集装箱编码。",
-  "industry.border.deploy": "完全物理隔离（Air-gapped）的 Astelytics 国家级基础设施部署方案，特征比对过程无需任何外部网络连接。",
-  "industry.energy.overview": "在 3D 数字孪生系统中可视化呈现偏远及高危作业区，及早发现火灾、烟雾、泄漏与违规操作行为。",
-  "industry.energy.deploy": "加固型工业级边缘节点在本地处理视频数据，并将报警信息与遥测数据实时流式传输至 Astelytics 统一运营中心。",
-  "industry.manufacturing.overview": "在保障重型机械与车辆周边人员作业安全的同时，精准统计全厂出勤情况并监测物料流转状态。",
-  "industry.manufacturing.deploy": "本地化部署的 Astelytics 服务器接入工厂现有摄像头，可通过标准化集成协议触发声光报警或控制信号。",
+  "industry.airports.deploy":
+    "支持多航站楼的 Astelytics VMS，配备冗余录像服务器与自动故障转移机制，无缝集成现有门禁控制系统。",
+  "industry.border.overview":
+    "在维持高吞吐通关的同时，精准比对旅客证件与预警名单，并实时识别各通关口岸的车辆号牌与集装箱编码。",
+  "industry.border.deploy":
+    "完全物理隔离（Air-gapped）的 Astelytics 国家级基础设施部署方案，特征比对过程无需任何外部网络连接。",
+  "industry.energy.overview":
+    "在 3D 数字孪生系统中可视化呈现偏远及高危作业区，及早发现火灾、烟雾、泄漏与违规操作行为。",
+  "industry.energy.deploy":
+    "加固型工业级边缘节点在本地处理视频数据，并将报警信息与遥测数据实时流式传输至 Astelytics 统一运营中心。",
+  "industry.manufacturing.overview":
+    "在保障重型机械与车辆周边人员作业安全的同时，精准统计全厂出勤情况并监测物料流转状态。",
+  "industry.manufacturing.deploy":
+    "本地化部署的 Astelytics 服务器接入工厂现有摄像头，可通过标准化集成协议触发声光报警或控制信号。",
   "industry.hospitality.overview": "为住客与租户提供无感通行体验，同时全面洞察各楼宇的空间占用率与服务交付水平。",
-  "industry.hospitality.deploy": "Astelytics 无缝联动闸机、电梯与停车场道闸系统，支持按物业资产组合提供云端或本地化管理控制台。",
+  "industry.hospitality.deploy":
+    "Astelytics 无缝联动闸机、电梯与停车场道闸系统，支持按物业资产组合提供云端或本地化管理控制台。",
   "industry.infrastructure.overview": "采用多层级周界防护，全面保障出入口与物流枢纽安全，并提供防篡改的完整证据链。",
-  "industry.infrastructure.deploy": "高冗余 Astelytics 架构，支持边缘录像断网续传恢复，并提供可导出的高强度加密审计日志以供合规审查与调查取证。",
+  "industry.infrastructure.deploy":
+    "高冗余 Astelytics 架构，支持边缘录像断网续传恢复，并提供可导出的高强度加密审计日志以供合规审查与调查取证。",
+  "technology.pillar.vms.title": "可扩展 VMS 与高可用性",
+  "technology.pillar.vms.text":
+    "通过统一界面管理不限数量的摄像头和服务器，支持自动故障切换、中断后从摄像头 SD 卡恢复录像，以及面向封闭网络的离线部署。",
+  "technology.pillar.vms.tag1": "本地与混合部署",
+  "technology.pillar.vms.tag2": "自动故障切换",
+  "technology.pillar.vms.tag3": "支持物理隔离网络",
+  "technology.pillar.streams.title": "通用摄像头与视频流支持",
+  "technology.pillar.streams.text":
+    "可连接几乎所有 IP 摄像头或网络硬盘录像机，支持多 GPU 解码，并可直接在网页、桌面及移动应用中以超低延迟观看实时视频。",
+  "technology.pillar.streams.tag1": "ONVIF 与 RTSP",
+  "technology.pillar.streams.tag2": "H.264 / H.265 / AV1",
+  "technology.pillar.streams.tag3": "WebRTC",
+  "technology.pillar.ai.title": "本地 AI 与视觉检索",
+  "technology.pillar.ai.text":
+    "内置本地 AI 助手，让团队通过自然语言创建自定义检测规则并检索历史录像；全程可离线运行，并支持自定义 AI 模型。",
+  "technology.pillar.ai.tag1": "本地 AI 助手",
+  "technology.pillar.ai.tag2": "自定义模型",
+  "technology.pillar.ai.tag3": "取证检索",
+  "technology.pillar.biometrics.title": "生物识别与跨平台 SDK",
+  "technology.pillar.biometrics.text":
+    "支持大规模 1:1 与 1:N 人脸识别、被动式与主动式活体检测，提供支持离线授权的服务端 Linux SDK，以及原生 iOS/Android 移动 SDK。",
+  "technology.pillar.biometrics.tag1": "1:1 与 1:N 识别",
+  "technology.pillar.biometrics.tag2": "活体检测",
+  "technology.pillar.biometrics.tag3": "Linux 与移动 SDK",
+  "technology.pillar.automation.title": "无代码自动化与系统集成",
+  "technology.pillar.automation.text":
+    "通过可视化拖放式工作流构建器触发告警、利用 AI 核验事件，并无缝对接门禁、POS/自动取款机、对讲系统及第三方 API。",
+  "technology.pillar.automation.tag1": "可视化工作流",
+  "technology.pillar.automation.tag2": "REST 与事件回调",
+  "technology.pillar.automation.tag3": "门禁与 POS",
+  "technology.pillar.security.title": "企业级安全与合规",
+  "technology.pillar.security.text":
+    "提供多租户基于角色的访问控制、目录服务登录（LDAP）与 2FA、防篡改水印视频导出及审计日志，全面符合欧盟 GDPR 与《网络韧性法案》（EU CRA）要求。",
+  "technology.pillar.security.tag1": "RBAC 与 2FA",
+  "technology.pillar.security.tag2": "防篡改导出",
+  "technology.pillar.security.tag3": "GDPR 与 EU CRA",
+  "technology.flow1.title": "摄像头与移动设备",
+  "technology.flow1.text": "接入 IP 摄像头及移动设备的视频。",
+  "technology.flow2.title": "AI 与 VMS 核心",
+  "technology.flow2.text": "通过本地 AI 处理视频流，并由 VMS 进行集中管理。",
+  "technology.flow3.title": "存储与故障切换",
+  "technology.flow3.text": "录制视频，支持自动故障切换与中断恢复。",
+  "technology.flow4.title": "告警、API 与门禁",
+  "technology.flow4.text": "将事件分发至告警、API 及门禁系统。",
+  "industry.cities.banner.tag": "VMS · GIS",
+  "industry.cities.banner.status": "UVP-01 · 全市地理信息系统与重识别",
+  "industry.cities.banner.metric1": "延迟 < 120ms",
+  "industry.cities.banner.metric2": "视频流 10K+",
+  "industry.banking.banner.tag": "eKYC · SDK",
+  "industry.banking.banner.status": "NIST 评测领先 · eKYC 与活体检测",
+  "industry.banking.banner.metric1": "1:1 比对 < 0.3s",
+  "industry.banking.banner.metric2": "ISO 30107-3",
+  "industry.telecom.banner.tag": "OCR · 活体检测",
+  "industry.telecom.banner.status": "数字身份 · SIM 入网",
+  "industry.telecom.banner.metric1": "入网办理 < 60s",
+  "industry.telecom.banner.metric2": "OCR 支持 200+ 种证件",
+  "industry.retail.banner.tag": "热力图",
+  "industry.retail.banner.status": "客流 · 排队分析",
+  "industry.retail.banner.metric1": "计数准确率 98%",
+  "industry.retail.banner.metric2": "区域实时监测",
+  "industry.airports.banner.tag": "eGATE · AI",
+  "industry.airports.banner.status": "生物识别 eGATE · 旅客流量",
+  "industry.airports.banner.metric1": "闸机通行 < 8s",
+  "industry.airports.banner.metric2": "1:N 检索 < 0.5s",
+  "industry.border.banner.tag": "ANPR · 1:N",
+  "industry.border.banner.status": "多文字体系 ANPR · 边境闸口",
+  "industry.border.banner.metric1": "车牌识别率 99%",
+  "industry.border.banner.metric2": "多车道",
+  "industry.energy.banner.tag": "热成像 · 3D",
+  "industry.energy.banner.status": "3D 数字孪生 · 热成像 HSE 监测",
+  "industry.energy.banner.metric1": "周界监测 24/7",
+  "industry.energy.banner.metric2": "告警 < 2s",
+  "industry.manufacturing.banner.tag": "HSE · PPE",
+  "industry.manufacturing.banner.status": "PPE 合规 · 安全区域",
+  "industry.manufacturing.banner.metric1": "PPE 类别 12",
+  "industry.manufacturing.banner.metric2": "告警 < 1s",
+  "industry.hospitality.banner.tag": "门禁 · LPR",
+  "industry.hospitality.banner.status": "无接触通行 · 在场人数",
+  "industry.hospitality.banner.metric1": "入场 < 1s",
+  "industry.hospitality.banner.metric2": "ISO 30107-3",
+  "industry.infrastructure.banner.tag": "周界",
+  "industry.infrastructure.banner.status": "多层周界防护 · LiDAR",
+  "industry.infrastructure.banner.metric1": "检测 < 1s",
+  "industry.infrastructure.banner.metric2": "运行可用率 99.9%",
 };
