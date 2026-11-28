@@ -18,6 +18,8 @@ import { it as italian } from "@/lib/i18n/locales/it";
 import { id } from "@/lib/i18n/locales/id";
 import { ka } from "@/lib/i18n/locales/ka";
 import { ms } from "@/lib/i18n/locales/ms";
+import { ARCHITECTURE_FLOW, TECHNOLOGY_PILLARS } from "@/lib/technology-content";
+import { INDUSTRY_BANNERS } from "@/lib/industry-banners";
 
 const catalogs: Record<string, Partial<Messages>> = { en, ar, es, fr, de, pt, ru, zh, ja, ko, tr, hi, it: italian, id, ka, ms };
 const keys = Object.keys(en) as MessageKey[];
@@ -44,6 +46,21 @@ describe("Native internationalization", () => {
       const catalog = catalogs[language.code];
       expect(catalog, language.code).toBeDefined();
       for (const key of keys) expect(catalog?.[key], `${language.code}:${key}`).toBeTruthy();
+    }
+  });
+
+  it("defines every technology and industry banner key explicitly in all 16 catalogs without relying on fallback", () => {
+    const presentationKeys = [
+      ...TECHNOLOGY_PILLARS.flatMap(p => [p.title, p.text, ...p.tags]),
+      ...ARCHITECTURE_FLOW.flatMap(step => [step.title, step.text]),
+      ...Object.values(INDUSTRY_BANNERS).flatMap(banner => [banner.tag, banner.status, ...banner.metrics]),
+    ];
+    expect(new Set(presentationKeys).size).toBe(78);
+    for (const language of LANGUAGES) {
+      const catalog = catalogs[language.code];
+      for (const key of presentationKeys) {
+        expect(Object.hasOwn(catalog ?? {}, key), `${language.code}:${key}`).toBe(true);
+      }
     }
   });
 

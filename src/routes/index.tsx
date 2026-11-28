@@ -120,19 +120,19 @@ function Index() {
             return (
               <div key={key} className="flex flex-col rounded-xl border border-border bg-card p-6 transition hover:border-primary/50">
                 <I className="h-6 w-6 text-primary" />
-                <h3 className="mt-4 font-bold">{title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{text}</p>
-                <div className="mt-5 flex flex-wrap gap-2">{tags.map((tag) => <span key={tag} className="rounded-md border border-border bg-muted px-2 py-1 text-[11px] font-medium text-muted-foreground">{tag}</span>)}</div>
+                <h3 className="mt-4 font-bold">{t(title)}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{t(text)}</p>
+                <div className="mt-5 flex flex-wrap gap-2">{tags.map((tag) => <span key={tag} className="rounded-md border border-border bg-muted px-2 py-1 text-[11px] font-medium text-muted-foreground">{t(tag)}</span>)}</div>
               </div>
             );
           })}
         </div>
-        <ol className="mt-8 grid gap-3 md:grid-cols-4" dir="ltr">
+        <ol className="mt-8 grid gap-3 md:grid-cols-4">
           {ARCHITECTURE_FLOW.map((step, i) => (
-            <li key={step} className="relative flex items-center gap-3 rounded-lg border border-border bg-card px-4 py-4">
+            <li key={step.title} className="relative flex items-center gap-3 rounded-lg border border-border bg-card px-4 py-4">
               <span className="font-mono text-xs font-bold text-primary">{String(i + 1).padStart(2, "0")}</span>
-              <span className="text-sm font-semibold">{step}</span>
-              {i < ARCHITECTURE_FLOW.length - 1 && <ArrowRight aria-hidden className="absolute -right-3 top-1/2 z-10 hidden h-4 w-4 -translate-y-1/2 text-primary md:block" />}
+              <div className="min-w-0"><span className="text-sm font-semibold">{t(step.title)}</span><p className="mt-1 text-xs leading-relaxed text-muted-foreground">{t(step.text)}</p></div>
+              {i < ARCHITECTURE_FLOW.length - 1 && <ArrowRight aria-hidden className="absolute -end-3 top-1/2 z-10 hidden h-4 w-4 -translate-y-1/2 text-primary md:block rtl:rotate-180" />}
             </li>
           ))}
         </ol>
@@ -148,7 +148,7 @@ function Index() {
                 className="ind-card group relative flex min-w-0 flex-col overflow-hidden rounded-lg glass p-5 text-start transition duration-300 hover:border-primary hover:shadow-glow">
                 <div className="flex items-start justify-between gap-2">
                   <span className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-lg border border-primary/20 bg-primary/10"><I className="h-5 w-5 text-primary" /></span>
-                  <span dir="ltr" className="mt-1 truncate font-mono text-[9px] tracking-widest text-primary/70">{INDUSTRY_BANNERS[key].tag}</span>
+                  <span className="mt-1 min-w-0 break-words text-end font-mono text-[9px] text-primary/70">{t(INDUSTRY_BANNERS[key].tag)}</span>
                 </div>
                 <h3 className="mt-5 text-sm font-semibold leading-relaxed">{t(name)}</h3>
                 <ul className="mt-3 grid flex-1 content-start gap-1.5">

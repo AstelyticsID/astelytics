@@ -65,3 +65,4 @@ use the editor.
 
 - Follow src/lib/AGENTS.md for gallery search.
 - Industry cards open one shared detail dialog; demo prefill uses a window event to keep the form decoupled.
+

@@ -1,48 +1,50 @@
+import type { MessageKey } from "@/lib/i18n/locales/en";
+
 export const TECHNOLOGY_PILLARS = [
   {
     key: "vms",
-    title: "Scalable VMS & High Availability",
-    text: "Manage unlimited cameras and servers from one interface with automatic failover, camera SD-card recovery after outages, and offline deployment for closed networks.",
-    tags: ["On-Premise & Hybrid", "Auto Failover", "Air-Gapped Ready"],
+    title: "technology.pillar.vms.title",
+    text: "technology.pillar.vms.text",
+    tags: ["technology.pillar.vms.tag1", "technology.pillar.vms.tag2", "technology.pillar.vms.tag3"],
   },
   {
     key: "streams",
-    title: "Universal Camera & Stream Support",
-    text: "Connects to virtually any IP camera or NVR with multi-GPU decoding and ultra-low-latency live viewing directly in web, desktop, and mobile apps.",
-    tags: ["ONVIF & RTSP", "H.264 / H.265 / AV1", "WebRTC"],
+    title: "technology.pillar.streams.title",
+    text: "technology.pillar.streams.text",
+    tags: ["technology.pillar.streams.tag1", "technology.pillar.streams.tag2", "technology.pillar.streams.tag3"],
   },
   {
     key: "ai",
-    title: "On-Premise AI & Visual Search",
-    text: "Built-in local AI assistant lets teams create custom detection rules and search video archives using plain language—completely offline, with support for custom AI models.",
-    tags: ["Local AI Assistant", "Custom Models", "Forensic Search"],
+    title: "technology.pillar.ai.title",
+    text: "technology.pillar.ai.text",
+    tags: ["technology.pillar.ai.tag1", "technology.pillar.ai.tag2", "technology.pillar.ai.tag3"],
   },
   {
     key: "biometrics",
-    title: "Biometrics & Cross-Platform SDKs",
-    text: "High-scale 1:1 & 1:N facial recognition, passive and active liveness detection, server-side Linux SDK with offline licensing, and native iOS/Android Mobile SDKs.",
-    tags: ["1:1 & 1:N Recognition", "Liveness Detection", "Linux & Mobile SDK"],
+    title: "technology.pillar.biometrics.title",
+    text: "technology.pillar.biometrics.text",
+    tags: ["technology.pillar.biometrics.tag1", "technology.pillar.biometrics.tag2", "technology.pillar.biometrics.tag3"],
   },
   {
     key: "automation",
-    title: "No-Code Automation & Integrations",
-    text: "Visual drag-and-drop workflow builder to trigger alerts, verify events with AI, and connect seamlessly with access control, POS/ATM, intercoms, and third-party APIs.",
-    tags: ["Visual Workflows", "REST & Webhooks", "Access Control & POS"],
+    title: "technology.pillar.automation.title",
+    text: "technology.pillar.automation.text",
+    tags: ["technology.pillar.automation.tag1", "technology.pillar.automation.tag2", "technology.pillar.automation.tag3"],
   },
   {
     key: "security",
-    title: "Enterprise Security & Compliance",
-    text: "Multi-tenant role-based access, directory login (LDAP) & 2FA, tamper-proof watermarked video exports, audit logs, and full EU GDPR & Cyber Resilience Act alignment.",
-    tags: ["RBAC & 2FA", "Tamper-Proof Export", "GDPR & EU CRA"],
+    title: "technology.pillar.security.title",
+    text: "technology.pillar.security.text",
+    tags: ["technology.pillar.security.tag1", "technology.pillar.security.tag2", "technology.pillar.security.tag3"],
   },
-] as const;
+] as const satisfies readonly { key: string; title: MessageKey; text: MessageKey; tags: readonly MessageKey[] }[];
 
 export const ARCHITECTURE_FLOW = [
-  "Cameras & Mobile",
-  "AI & VMS Core",
-  "Storage & Failover",
-  "Alerts, API & Access Control",
-] as const;
+  { title: "technology.flow1.title", text: "technology.flow1.text" },
+  { title: "technology.flow2.title", text: "technology.flow2.text" },
+  { title: "technology.flow3.title", text: "technology.flow3.text" },
+  { title: "technology.flow4.title", text: "technology.flow4.text" }
+] as const satisfies readonly { title: MessageKey; text: MessageKey }[];
 
 export const CRA_PRINCIPLES = [
   {

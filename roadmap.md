@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Localize all Technologies cards, architecture steps, and Industry banner labels in all 16 catalogs; verify selector updates and narrow/RTL layouts
+
 - [x] SEO sitemap: router-derived public page inventory, cleanup endpoints excluded, existing crawler rules preserved; five-page XML verified
 
 - [x] Face Search: threshold-only default results, resettable below-threshold disclosure, and localized empty state; real 99.8% search, repeat-run reset and 100% empty state verified
