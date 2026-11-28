@@ -1,4 +1,4 @@
-import type { LocaleMessages } from './en';
+import type { LocaleMessages } from "./en";
 
 export const fr: LocaleMessages = {
   "language.select": "Choisir la langue",
@@ -21,7 +21,8 @@ export const fr: LocaleMessages = {
   "footer.copyright": "© {year} Astelytics LLC. Tous droits réservés. Société enregistrée à Tbilissi, Géorgie.",
   "hero.pill": "Plateforme visuelle unifiée · Analytique par IA · Biométrie · Digital Twin",
   "hero.title": "Plateforme unifiée d’intelligence visuelle",
-  "hero.subtitle": "Une solution associant l’analyse vidéo par IA en temps réel, la biométrie faciale parmi les mieux classées par le NIST, Visual LLM, Digital Twin et un VMS de nouvelle génération en Amérique du Nord et du Sud, en Europe, au Moyen-Orient et en Afrique du Nord, en Asie et en Afrique.",
+  "hero.subtitle":
+    "Une solution associant l’analyse vidéo par IA en temps réel, la biométrie faciale parmi les mieux classées par le NIST, Visual LLM, Digital Twin et un VMS de nouvelle génération en Amérique du Nord et du Sud, en Europe, au Moyen-Orient et en Afrique du Nord, en Asie et en Afrique.",
   "hero.request": "Demander une démonstration pour entreprise",
   "hero.explore": "Découvrir les solutions",
   "hero.demo": "DÉMONSTRATION DE LA PLATEFORME",
@@ -42,7 +43,8 @@ export const fr: LocaleMessages = {
   "section.contact.title": "Demandez une démonstration pour entreprise.",
   "solution.uvp.label": "Plateforme unifiée",
   "solution.uvp.heading": "Plateforme visuelle unifiée",
-  "solution.uvp.desc": "Une intelligence visuelle tout-en-un réunissant un VMS de nouvelle génération, l’analytique par IA en temps réel, Visual LLM, Digital Twin et PSIM / SCADA.",
+  "solution.uvp.desc":
+    "Une intelligence visuelle tout-en-un réunissant un VMS de nouvelle génération, l’analytique par IA en temps réel, Visual LLM, Digital Twin et PSIM / SCADA.",
   "solution.uvp.item1": "Supervision multicaméra et lecture synchronisée dans le VMS",
   "solution.uvp.item2": "Analytique par IA en temps réel, listes de surveillance et LPR/ANPR",
   "solution.uvp.item3": "Recherche de séquences en langage naturel avec Visual LLM",
@@ -50,7 +52,8 @@ export const fr: LocaleMessages = {
   "solution.uvp.item5": "Automatisation intersystèmes PSIM / SCADA",
   "solution.city.label": "Ville sûre",
   "solution.city.heading": "Ville sûre et sécurité publique",
-  "solution.city.desc": "Reconnaissance faciale en temps réel, LPR/ANPR multiécriture et analyse comportementale de sécurité pour les collectivités et les sites critiques.",
+  "solution.city.desc":
+    "Reconnaissance faciale en temps réel, LPR/ANPR multiécriture et analyse comportementale de sécurité pour les collectivités et les sites critiques.",
   "solution.city.item1": "Comparaison en temps réel aux listes de surveillance et réidentification entre caméras",
   "solution.city.item2": "LPR/ANPR multiécriture et classification des véhicules",
   "solution.city.item3": "Alertes de sécurité (bagarre, personne au sol, zone interdite)",
@@ -58,7 +61,8 @@ export const fr: LocaleMessages = {
   "solution.city.item5": "Déploiement sur site et en périphérie sur processeurs graphiques",
   "solution.bank.label": "Banque et eKYC",
   "solution.bank.heading": "Banque et eKYC",
-  "solution.bank.desc": "Entrée en relation numérique sécurisée avec détection biométrique du vivant, comparaison faciale 1:1/1:N et vérification des pièces d’identité.",
+  "solution.bank.desc":
+    "Entrée en relation numérique sécurisée avec détection biométrique du vivant, comparaison faciale 1:1/1:N et vérification des pièces d’identité.",
   "solution.bank.item1": "Détection du vivant sur une seule capture et détection active",
   "solution.bank.item2": "Vérification faciale 1:1 et identification 1:N",
   "solution.bank.item3": "Protection contre les hypertrucages et l’usurpation",
@@ -66,7 +70,8 @@ export const fr: LocaleMessages = {
   "solution.bank.item5": "Vérification en moins d’une seconde (< 1 s)",
   "solution.retail.label": "Commerce de détail et entreprises",
   "solution.retail.heading": "Commerce de détail et entreprises",
-  "solution.retail.desc": "Analyse vidéo par IA en temps réel pour la fréquentation, les cartes thermiques, le suivi des files d’attente, les données démographiques et la sécurité au travail.",
+  "solution.retail.desc":
+    "Analyse vidéo par IA en temps réel pour la fréquentation, les cartes thermiques, le suivi des files d’attente, les données démographiques et la sécurité au travail.",
   "solution.retail.item1": "Cartes de chaleur et temps de présence",
   "solution.retail.item2": "Comptage de personnes et prévision des heures de pointe",
   "solution.retail.item3": "Suivi des files d’attente et alertes",
@@ -74,25 +79,31 @@ export const fr: LocaleMessages = {
   "solution.retail.item5": "Intelligence commerciale et de sécurité multisite",
   "solution.traffic.label": "Gestion du trafic",
   "solution.traffic.heading": "Gestion du trafic et analyse des systèmes de transport intelligents",
-  "solution.traffic.desc": "Contrôle automatisé des infractions routières, LPR/ANPR multiécriture, classification des véhicules et analyse de la congestion en temps réel.",
+  "solution.traffic.desc":
+    "Contrôle automatisé des infractions routières, LPR/ANPR multiécriture, classification des véhicules et analyse de la congestion en temps réel.",
   "solution.traffic.item1": "Détection des excès de vitesse et des infractions à grande vitesse",
   "solution.traffic.item2": "Alertes de circulation à contresens et d’infractions de voie",
   "solution.traffic.item3": "Surveillance du stationnement interdit et des véhicules arrêtés",
   "solution.traffic.item4": "Analyse des embouteillages, de la longueur des files et de la densité du trafic",
-  "solution.traffic.item5": "Lecture de plaques multiécriture et identification de la marque, du modèle et de la couleur des véhicules",
+  "solution.traffic.item5":
+    "Lecture de plaques multiécriture et identification de la marque, du modèle et de la couleur des véhicules",
   "cta.uvp": "Ouvrir la console de commandement de la plateforme visuelle unifiée",
   "cta.city": "Ouvrir le mur vidéo en direct du VMS",
   "cta.retail": "Tableaux de bord en temps réel",
   "cta.traffic": "Ouvrir le rapport de gestion du trafic",
   "cta.nist": "Précision parmi les mieux classées au NIST FRTE",
   "technology.ingestion.title": "Acquisition universelle des flux vidéo et des caméras",
-  "technology.ingestion.text": "Intégration fluide avec les caméras IP existantes, les flux RTSP/ONVIF et les plateformes VMS d’entreprise.",
+  "technology.ingestion.text":
+    "Intégration fluide avec les caméras IP existantes, les flux RTSP/ONVIF et les plateformes VMS d’entreprise.",
   "technology.deployment.title": "Déploiement flexible (sur site et dans le nuage)",
-  "technology.deployment.text": "Exécution sur des serveurs locaux à processeurs graphiques, des équipements en périphérie ou des environnements de nuage privé, avec une pleine souveraineté des données.",
+  "technology.deployment.text":
+    "Exécution sur des serveurs locaux à processeurs graphiques, des équipements en périphérie ou des environnements de nuage privé, avec une pleine souveraineté des données.",
   "technology.developer.title": "API et kit de développement mobile prêts à intégrer",
-  "technology.developer.text": "API REST/gRPC, notifications par webhooks et kits biométriques natifs Android/iOS pour une intégration rapide aux applications bancaires et d’entreprise.",
+  "technology.developer.text":
+    "API REST/gRPC, notifications par webhooks et kits biométriques natifs Android/iOS pour une intégration rapide aux applications bancaires et d’entreprise.",
   "technology.security.title": "Sécurité et évolutivité d’entreprise",
-  "technology.security.text": "Architecture alignée sur le GDPR avec contrôle d’accès par rôles, gabarits biométriques chiffrés et mise à l’échelle horizontale, d’un site unique à une ville entière.",
+  "technology.security.text":
+    "Architecture alignée sur le GDPR avec contrôle d’accès par rôles, gabarits biométriques chiffrés et mise à l’échelle horizontale, d’un site unique à une ville entière.",
   "industry.cities": "Villes sûres et collectivités",
   "industry.banking": "Banque et technologies financières",
   "industry.telecom": "Télécommunications et identité numérique",
@@ -104,13 +115,17 @@ export const fr: LocaleMessages = {
   "industry.hospitality": "Hôtellerie intelligente et immobilier commercial",
   "industry.infrastructure": "Infrastructures critiques",
   "useCase.safety.title": "Sécurité publique, VMS et détection d’incidents",
-  "useCase.safety.text": "Supervision VMS centralisée avec reconnaissance faciale en temps réel, alertes pour les personnalités et listes de surveillance, détection des bagarres et agressions, alertes de personne au sol et réidentification entre caméras.",
+  "useCase.safety.text":
+    "Supervision VMS centralisée avec reconnaissance faciale en temps réel, alertes pour les personnalités et listes de surveillance, détection des bagarres et agressions, alertes de personne au sol et réidentification entre caméras.",
   "useCase.traffic.title": "Gestion intelligente du trafic et analyse LPR/ANPR",
-  "useCase.traffic.text": "Lecture de plaques dans plusieurs systèmes d’écriture (latin, arabe, cyrillique et asiatiques), classification des véhicules par marque, modèle et couleur, analyse des vitesses et des voies, et contrôle d’accès automatisé.",
+  "useCase.traffic.text":
+    "Lecture de plaques dans plusieurs systèmes d’écriture (latin, arabe, cyrillique et asiatiques), classification des véhicules par marque, modèle et couleur, analyse des vitesses et des voies, et contrôle d’accès automatisé.",
   "useCase.ekyc.title": "Entrée en relation numérique, eKYC et protection contre les hypertrucages",
-  "useCase.ekyc.text": "Détection passive et active du vivant, comparaison faciale 1:1 et 1:N en moins d’une seconde, reconnaissance optique de documents et protection contre l’usurpation par hypertrucages et attaques par rejeu.",
+  "useCase.ekyc.text":
+    "Détection passive et active du vivant, comparaison faciale 1:1 et 1:N en moins d’une seconde, reconnaissance optique de documents et protection contre l’usurpation par hypertrucages et attaques par rejeu.",
   "useCase.retail.title": "Commerce de détail, hygiène-sécurité-environnement industriel et analyse des espaces",
-  "useCase.retail.text": "Comptage des visiteurs, suivi des files d’attente, cartes thermiques, prévision des heures de pointe, données démographiques anonymes sur le sexe et l’âge, et contrôle du respect des règles au travail (téléphone portable et consignes de sécurité).",
+  "useCase.retail.text":
+    "Comptage des visiteurs, suivi des files d’attente, cartes thermiques, prévision des heures de pointe, données démographiques anonymes sur le sexe et l’âge, et contrôle du respect des règles au travail (téléphone portable et consignes de sécurité).",
   "form.aria": "Demande de démonstration pour entreprise",
   "form.fullName": "Nom complet",
   "form.fullNamePlaceholder": "P. ex., Alex Martin",
@@ -120,22 +135,26 @@ export const fr: LocaleMessages = {
   "form.region": "Région / Pays",
   "form.regionPlaceholder": "P. ex., Émirats arabes unis, Arabie saoudite, Europe",
   "form.message": "Message",
-  "form.messagePlaceholder": "Présentez votre projet, le nombre de caméras ou le périmètre de l’intégration biométrique…",
+  "form.messagePlaceholder":
+    "Présentez votre projet, le nombre de caméras ou le périmètre de l’intégration biométrique…",
   "form.required": "Obligatoire",
   "form.invalidEmail": "Adresse électronique non valide",
   "form.consentBefore": "J’accepte la",
   "form.consentLink": "Politique de confidentialité et notice GDPR",
-  "form.consentAfter": "et je consens au traitement des informations de ma demande par Astelytics LLC afin d’y répondre.",
+  "form.consentAfter":
+    "et je consens au traitement des informations de ma demande par Astelytics LLC afin d’y répondre.",
   "form.consentRequired": "Veuillez accepter la Politique de confidentialité et la notice GDPR.",
   "form.turnstileRequired": "Veuillez effectuer la vérification antipourriel.",
-  "form.turnstileFailed": "Impossible de charger la vérification antipourriel. Actualisez la page pour réessayer ou écrivez à info@astelytics.com.",
+  "form.turnstileFailed":
+    "Impossible de charger la vérification antipourriel. Actualisez la page pour réessayer ou écrivez à info@astelytics.com.",
   "form.send": "Envoyer",
   "form.sending": "Envoi en cours…",
   "form.failure": "Nous n’avons pas pu enregistrer votre demande. Veuillez réessayer ou écrire à",
   "form.toastTitle": "Demande de démonstration reçue",
   "form.toastBody": "Votre demande a été enregistrée pour notre équipe de solutions d’entreprise.",
   "form.doneTitle": "Demande de démonstration reçue",
-  "form.doneBody": "Merci. Notre équipe de solutions d’entreprise a enregistré votre demande et vous contactera sous 24 heures.",
+  "form.doneBody":
+    "Merci. Notre équipe de solutions d’entreprise a enregistré votre demande et vous contactera sous 24 heures.",
   "form.urgent": "Envoyez un courriel urgent à",
   "form.another": "Envoyer une autre demande",
   "trust.gdpr": "Principes alignés sur le GDPR",
@@ -144,55 +163,78 @@ export const fr: LocaleMessages = {
   "trust.privacy": "Confidentialité et GDPR",
   "face.kicker": "MOTEUR BIOMÉTRIQUE · ENVIRONNEMENT DE TEST INTERACTIF",
   "face.title": "Testez la reconnaissance faciale Astelytics en direct.",
-  "face.subtitle": "Importez un portrait ou utilisez votre caméra pour évaluer la détection en temps réel, la comparaison 1:1/1:N, la détection du vivant et les attributs faciaux.",
-  "face.subtitle.detection": "Importez un portrait, une scène de foule ou utilisez votre caméra pour détecter les visages en temps réel.",
-  "face.subtitle.verification": "Comparez deux photos (1:1) — par exemple un selfie et un passeport — pour vérifier l’identité.",
-  "face.subtitle.recognition": "Importez un portrait de référence et activez votre webcam pour la reconnaissance en temps réel.",
-  "face.subtitle.search": "Importez un visage ou utilisez votre caméra pour rechercher des correspondances 1:N dans la base de la galerie.",
-  "face.subtitle.liveness": "Utilisez votre webcam pour détecter passivement le vivant et tester les fraudes par photo ou écran.",
-  "face.subtitle.attributes": "Importez un portrait ou utilisez votre caméra pour analyser l’âge, le genre, les émotions et les attributs faciaux.",
-  "face.subtitle.dashboard": "Consultez les métriques de session en direct, l’historique de reconnaissance et les journaux de performance API.",
-  "face.subtitle.mobile": "Explorez la vérification biométrique sur appareil, l’intégration eKYC et la détection active du vivant sur Android.",
+  "face.subtitle":
+    "Importez un portrait ou utilisez votre caméra pour évaluer la détection en temps réel, la comparaison 1:1/1:N, la détection du vivant et les attributs faciaux.",
+  "face.subtitle.detection":
+    "Importez un portrait, une scène de foule ou utilisez votre caméra pour détecter les visages en temps réel.",
+  "face.subtitle.verification":
+    "Comparez deux photos (1:1) — par exemple un selfie et un passeport — pour vérifier l’identité.",
+  "face.subtitle.recognition":
+    "Importez un portrait de référence et activez votre webcam pour la reconnaissance en temps réel.",
+  "face.subtitle.search":
+    "Importez un visage ou utilisez votre caméra pour rechercher des correspondances 1:N dans la base de la galerie.",
+  "face.subtitle.liveness":
+    "Utilisez votre webcam pour détecter passivement le vivant et tester les fraudes par photo ou écran.",
+  "face.subtitle.attributes":
+    "Importez un portrait ou utilisez votre caméra pour analyser l’âge, le genre, les émotions et les attributs faciaux.",
+  "face.subtitle.dashboard":
+    "Consultez les métriques de session en direct, l’historique de reconnaissance et les journaux de performance API.",
+  "face.subtitle.mobile":
+    "Explorez la vérification biométrique sur appareil, l’intégration eKYC et la détection active du vivant sur Android.",
   "face.api": "ENVIRONNEMENT DE TEST API DISPONIBLE",
   "face.maxUpload": "TAILLE MAXIMALE D’IMPORTATION : 10 Mo",
   "face.ready": "ENVIRONNEMENT DE TEST INTERACTIF · PRÊT POUR UN DÉPLOIEMENT SUR SITE ET PAR API",
   "face.mobileLink": "Besoin de tester sur l’appareil ? Accédez à la démonstration du kit mobile (Android APK) →",
   "mobile.kicker": "KIT DE DÉVELOPPEMENT DE BIOMÉTRIE MOBILE",
   "mobile.title": "Démonstration du kit de développement mobile Astelytics",
-  "mobile.subtitle": "Découvrez la reconnaissance faciale d’entreprise, la comparaison 1:1/1:N et la détection passive du vivant directement sur votre téléphone Android.",
+  "mobile.subtitle":
+    "Découvrez la reconnaissance faciale d’entreprise, la comparaison 1:1/1:N et la détection passive du vivant directement sur votre téléphone Android.",
   "mobile.scenariosAria": "Scénarios de démonstration du kit de développement mobile",
   "mobile.testLabel": "CE QUE VOUS POUVEZ TESTER",
-  "mobile.included": "Également inclus : un laboratoire du kit de développement pour tester directement la détection des visages, la vérification (1:1), la reconnaissance (1:N), les attributs faciaux et la détection du vivant.",
+  "mobile.included":
+    "Également inclus : un laboratoire du kit de développement pour tester directement la détection des visages, la vérification (1:1), la reconnaissance (1:N), les attributs faciaux et la détection du vivant.",
   "mobile.bank.title": "Banque — Expérience biométrique sécurisée",
-  "mobile.bank.subtitle": "Découvrez comment la reconnaissance faciale peut faciliter l’inscription bancaire, la vérification d’identité et l’autorisation sécurisée des transactions.",
+  "mobile.bank.subtitle":
+    "Découvrez comment la reconnaissance faciale peut faciliter l’inscription bancaire, la vérification d’identité et l’autorisation sécurisée des transactions.",
   "mobile.bank.registration.title": "Inscription des clients",
-  "mobile.bank.registration.text": "Testez un parcours d’entrée en relation bancaire avec capture d’une pièce d’identité et d’un autoportrait.",
+  "mobile.bank.registration.text":
+    "Testez un parcours d’entrée en relation bancaire avec capture d’une pièce d’identité et d’un autoportrait.",
   "mobile.bank.verification.title": "Vérification faciale (1:1)",
   "mobile.bank.verification.text": "Comparez un autoportrait pris en direct à un visage de référence.",
   "mobile.bank.liveness.title": "Détection du vivant",
   "mobile.bank.liveness.text": "Vérifiez si un visage capturé satisfait à la vérification biométrique du vivant.",
   "mobile.bank.transaction.title": "Approbation des transactions",
-  "mobile.bank.transaction.text": "Testez l’approbation d’un virement bancaire de démonstration par authentification biométrique.",
+  "mobile.bank.transaction.text":
+    "Testez l’approbation d’un virement bancaire de démonstration par authentification biométrique.",
   "mobile.government.title": "Administration électronique — Vérification d’identité numérique",
-  "mobile.government.subtitle": "Découvrez comment l’identification biométrique peut simplifier l’accès aux portails administratifs et favoriser des services publics numériques sécurisés.",
+  "mobile.government.subtitle":
+    "Découvrez comment l’identification biométrique peut simplifier l’accès aux portails administratifs et favoriser des services publics numériques sécurisés.",
   "mobile.government.identification.title": "Identification des citoyens (1:N)",
-  "mobile.government.identification.text": "Identifiez un citoyen dans une base de démonstration préalablement constituée.",
+  "mobile.government.identification.text":
+    "Identifiez un citoyen dans une base de démonstration préalablement constituée.",
   "mobile.government.login.title": "Connexion biométrique",
-  "mobile.government.login.text": "Testez l’accès biométrique à un compte de démonstration de l’administration numérique.",
+  "mobile.government.login.text":
+    "Testez l’accès biométrique à un compte de démonstration de l’administration numérique.",
   "mobile.government.liveness.title": "Détection du vivant",
   "mobile.government.liveness.text": "Validez un autoportrait pris en direct lors de l’authentification.",
   "mobile.government.approval.title": "Approbation des demandes",
-  "mobile.government.approval.text": "Vérifiez l’identité dans un parcours de démonstration d’approbation d’un service public.",
+  "mobile.government.approval.text":
+    "Vérifiez l’identité dans un parcours de démonstration d’approbation d’un service public.",
   "mobile.investigation.title": "Forces de l’ordre — Outils d’enquête intelligents",
-  "mobile.investigation.subtitle": "Explorez les capacités d’enquête biométrique à travers des scénarios de démonstration contrôlés pour les forces de l’ordre, reposant sur la technologie de reconnaissance faciale Astelytics.",
+  "mobile.investigation.subtitle":
+    "Explorez les capacités d’enquête biométrique à travers des scénarios de démonstration contrôlés pour les forces de l’ordre, reposant sur la technologie de reconnaissance faciale Astelytics.",
   "mobile.investigation.wanted.title": "Liste de personnes recherchées en temps réel",
-  "mobile.investigation.wanted.text": "Utilisez la caméra du téléphone pour comparer un visage à une liste de démonstration de personnes recherchées préalablement enregistrées, avec la reconnaissance faciale 1:N.",
+  "mobile.investigation.wanted.text":
+    "Utilisez la caméra du téléphone pour comparer un visage à une liste de démonstration de personnes recherchées préalablement enregistrées, avec la reconnaissance faciale 1:N.",
   "mobile.investigation.history.title": "Recherche faciale dans l’historique",
-  "mobile.investigation.history.text": "Explorez des détections historiques de démonstration issues de caméras, affichées sur une carte de parcours.",
+  "mobile.investigation.history.text":
+    "Explorez des détections historiques de démonstration issues de caméras, affichées sur une carte de parcours.",
   "mobile.investigation.attributes.title": "Recherche par attributs",
-  "mobile.investigation.attributes.text": "Filtrez les fiches faciales enregistrées selon les attributs estimés par le kit de développement : âge, genre perçu, pilosité faciale, lunettes, caractéristiques des cheveux et couvre-chefs.",
+  "mobile.investigation.attributes.text":
+    "Filtrez les fiches faciales enregistrées selon les attributs estimés par le kit de développement : âge, genre perçu, pilosité faciale, lunettes, caractéristiques des cheveux et couvre-chefs.",
   "mobile.tryTitle": "Essayez Astelytics ID v1.1.0 sur Android",
-  "mobile.tryText": "Téléchargez l’application de démonstration mobile Astelytics et découvrez la reconnaissance biométrique directement sur votre téléphone Android.",
+  "mobile.tryText":
+    "Téléchargez l’application de démonstration mobile Astelytics et découvrez la reconnaissance biométrique directement sur votre téléphone Android.",
   "mobile.android": "Android 8.0 ou version ultérieure",
   "mobile.release": "Distribution directe (APK)",
   "mobile.onDevice": "Traitement biométrique sur l’appareil",
@@ -201,29 +243,43 @@ export const fr: LocaleMessages = {
   "privacy.back": "Retour à Astelytics",
   "privacy.title": "Politique de confidentialité et notice GDPR",
   "privacy.updated": "Astelytics LLC · Tbilissi, Géorgie · Mise à jour le 21 novembre 2026",
-  "privacy.intro": "Cette notice explique le fonctionnement actuel du site de démonstration. Les obligations de confidentialité des entreprises dépendent du déploiement, de la finalité du traitement et du droit applicable ; cette notice ne constitue pas une certification de conformité juridique.",
+  "privacy.intro":
+    "Cette notice explique le fonctionnement actuel du site de démonstration. Les obligations de confidentialité des entreprises dépendent du déploiement, de la finalité du traitement et du droit applicable ; cette notice ne constitue pas une certification de conformité juridique.",
   "privacy.1.title": "1. Portraits web et évaluation biométrique",
-  "privacy.1.text1": "La démonstration de l’interface web non connectée à un service effectue localement des vérifications illustratives, et non une véritable inférence biométrique. Les portraits, les images capturées par webcam et les résultats restent dans la mémoire du navigateur jusqu’à leur suppression ou votre départ de la page. Ils ne sont ni écrits dans le stockage persistant du navigateur ou la base de données de l’application, ni enregistrés dans une galerie, ni utilisés par cette démonstration web pour entraîner des modèles. Les flux de la webcam s’arrêtent à la capture, à la fermeture ou lorsque vous quittez l’espace de travail.",
-  "privacy.1.text2": "Si un service facial externe est connecté, sélectionner Exécuter l’analyse envoie votre portrait sélectionné à ce service via notre serveur mandataire HTTPS. Celui-ci utilise Cache-Control: no-store et ne conserve ni ne journalise intentionnellement le contenu des images. Les images et les résultats restent visibles dans l’espace de travail jusqu’à leur effacement ; ils ne sont pas supprimés immédiatement après une vérification. Un fournisseur connecté reçoit ces images : son identité, le lieu du traitement et ses conditions de conservation et d’entraînement doivent donc être confirmés avant toute utilisation de véritables données personnelles. Nous ne pouvons pas garantir une conservation nulle par un service qui n’a pas encore été configuré.",
+  "privacy.1.text1":
+    "La démonstration de l’interface web non connectée à un service effectue localement des vérifications illustratives, et non une véritable inférence biométrique. Les portraits, les images capturées par webcam et les résultats restent dans la mémoire du navigateur jusqu’à leur suppression ou votre départ de la page. Ils ne sont ni écrits dans le stockage persistant du navigateur ou la base de données de l’application, ni enregistrés dans une galerie, ni utilisés par cette démonstration web pour entraîner des modèles. Les flux de la webcam s’arrêtent à la capture, à la fermeture ou lorsque vous quittez l’espace de travail.",
+  "privacy.1.text2":
+    "Si un service facial externe est connecté, sélectionner Exécuter l’analyse envoie votre portrait sélectionné à ce service via notre serveur mandataire HTTPS. Celui-ci utilise Cache-Control: no-store et ne conserve ni ne journalise intentionnellement le contenu des images. Les images et les résultats restent visibles dans l’espace de travail jusqu’à leur effacement ; ils ne sont pas supprimés immédiatement après une vérification. Un fournisseur connecté reçoit ces images : son identité, le lieu du traitement et ses conditions de conservation et d’entraînement doivent donc être confirmés avant toute utilisation de véritables données personnelles. Nous ne pouvons pas garantir une conservation nulle par un service qui n’a pas encore été configuré.",
   "privacy.2.title": "2. Kit de développement mobile et souveraineté des données d’entreprise",
-  "privacy.2.text1": "Le kit de développement Android est présenté pour l’évaluation biométrique sur l’appareil. Ce site web ne reçoit aucun portrait provenant de l’APK. Les autorisations, le comportement réseau et la conservation des données propres à l’application doivent être examinés pour sa version publiée ; ce site web seul ne permet pas d’établir ces pratiques. Le téléchargement de l’APK est hébergé sur GitHub, qui reçoit les demandes de téléchargement selon ses propres conditions de confidentialité.",
-  "privacy.2.text2": "Les options de déploiement d’entreprise sur site, dans un nuage privé ou en environnement isolé du réseau permettent au client de garder le contrôle des flux vidéo et des gabarits biométriques. L’architecture peut prendre en charge les principes de licéité, de minimisation des données, de limitation des finalités et de limitation de la conservation du GDPR de l’UE, ainsi que les cadres régionaux tels que les lois applicables sur la protection des données personnelles au Moyen-Orient et en Afrique du Nord. La conformité nécessite des bases juridiques, des garanties, des contrats et des décisions de conservation propres au déploiement ; le traitement biométrique peut exiger des protections supplémentaires.",
+  "privacy.2.text1":
+    "Le kit de développement Android est présenté pour l’évaluation biométrique sur l’appareil. Ce site web ne reçoit aucun portrait provenant de l’APK. Les autorisations, le comportement réseau et la conservation des données propres à l’application doivent être examinés pour sa version publiée ; ce site web seul ne permet pas d’établir ces pratiques. Le téléchargement de l’APK est hébergé sur GitHub, qui reçoit les demandes de téléchargement selon ses propres conditions de confidentialité.",
+  "privacy.2.text2":
+    "Les options de déploiement d’entreprise sur site, dans un nuage privé ou en environnement isolé du réseau permettent au client de garder le contrôle des flux vidéo et des gabarits biométriques. L’architecture peut prendre en charge les principes de licéité, de minimisation des données, de limitation des finalités et de limitation de la conservation du GDPR de l’UE, ainsi que les cadres régionaux tels que les lois applicables sur la protection des données personnelles au Moyen-Orient et en Afrique du Nord. La conformité nécessite des bases juridiques, des garanties, des contrats et des décisions de conservation propres au déploiement ; le traitement biométrique peut exiger des protections supplémentaires.",
   "privacy.3.title": "3. Demandes de contact et consentement",
-  "privacy.3.text1": "Astelytics LLC, à Tbilissi, en Géorgie, est responsable du traitement des informations de demande : nom complet, adresse électronique, entreprise, région et message facultatif. Lorsque vous consentez et soumettez le formulaire, nous enregistrons votre demande ainsi qu’une preuve datée de votre consentement pour répondre à votre demande professionnelle. Les données des demandes ne sont ni vendues ni utilisées à des fins de marketing sans rapport avec celles-ci. Notre prestataire d’hébergement géré, Lovable Cloud, les traite et les stocke pour notre compte ; l’envoi d’un courriel urgent implique également votre fournisseur de messagerie et le nôtre.",
-  "privacy.3.text2": "Nous ne conservons les demandes que le temps nécessaire à leur traitement et au respect des obligations légales applicables. Contactez info@astelytics.com pour demander l’accès, la rectification, l’effacement, la limitation ou la portabilité, le cas échéant, vous opposer au traitement ou retirer votre consentement. Le retrait n’affecte pas la licéité du traitement antérieur. Vous pouvez déposer une réclamation auprès de l’autorité de contrôle compétente. Évitez d’envoyer des informations biométriques sensibles dans le message de demande.",
+  "privacy.3.text1":
+    "Astelytics LLC, à Tbilissi, en Géorgie, est responsable du traitement des informations de demande : nom complet, adresse électronique, entreprise, région et message facultatif. Lorsque vous consentez et soumettez le formulaire, nous enregistrons votre demande ainsi qu’une preuve datée de votre consentement pour répondre à votre demande professionnelle. Les données des demandes ne sont ni vendues ni utilisées à des fins de marketing sans rapport avec celles-ci. Notre prestataire d’hébergement géré, Lovable Cloud, les traite et les stocke pour notre compte ; l’envoi d’un courriel urgent implique également votre fournisseur de messagerie et le nôtre.",
+  "privacy.3.text2":
+    "Nous ne conservons les demandes que le temps nécessaire à leur traitement et au respect des obligations légales applicables. Contactez info@astelytics.com pour demander l’accès, la rectification, l’effacement, la limitation ou la portabilité, le cas échéant, vous opposer au traitement ou retirer votre consentement. Le retrait n’affecte pas la licéité du traitement antérieur. Vous pouvez déposer une réclamation auprès de l’autorité de contrôle compétente. Évitez d’envoyer des informations biométriques sensibles dans le message de demande.",
   "privacy.4.title": "4. Sécurité et prévention des abus",
-  "privacy.4.text1": "Les requêtes sur le site publié utilisent HTTPS. Nous validons les saisies, utilisons des pièges antipourriel masqués et un contrôle de durée minimale de remplissage, et appliquons, dans la mesure du possible, des limites de débit par serveur au formulaire de contact (trois envois par adresse réseau toutes les dix minutes) et au serveur mandataire facial. Les compteurs temporaires peuvent être réinitialisés et ne sont pas partagés entre les serveurs. Lorsque l’option Cloudflare Turnstile est configurée, elle reçoit un jeton de vérification, l’adresse réseau et des signaux du navigateur et de l’appareil afin d’évaluer les abus selon la politique de confidentialité de Cloudflare. Sans cette option, aucun script Turnstile n’est chargé. Les identifiants réseau de prévention des abus servent à la vérification et aux compteurs temporaires en mémoire ; ils ne sont pas enregistrés avec la demande. Aucune mesure ne constitue une garantie absolue de sécurité.",
+  "privacy.4.text1":
+    "Les requêtes sur le site publié utilisent HTTPS. Nous validons les saisies, utilisons des pièges antipourriel masqués et un contrôle de durée minimale de remplissage, et appliquons, dans la mesure du possible, des limites de débit par serveur au formulaire de contact (trois envois par adresse réseau toutes les dix minutes) et au serveur mandataire facial. Les compteurs temporaires peuvent être réinitialisés et ne sont pas partagés entre les serveurs. Lorsque l’option Cloudflare Turnstile est configurée, elle reçoit un jeton de vérification, l’adresse réseau et des signaux du navigateur et de l’appareil afin d’évaluer les abus selon la politique de confidentialité de Cloudflare. Sans cette option, aucun script Turnstile n’est chargé. Les identifiants réseau de prévention des abus servent à la vérification et aux compteurs temporaires en mémoire ; ils ne sont pas enregistrés avec la demande. Aucune mesure ne constitue une garantie absolue de sécurité.",
   "privacy.5.title": "5. Analyse des visites",
-  "privacy.5.text1": "Sur le site publié, les pages consultées, le temps passé, la vitesse des pages et les erreurs sont enregistrés pour chaque visiteur. Les clics sur les boutons et les liens sont également enregistrés. Ce site ne comporte aucune bannière de consentement. L’outil d’analyse de Lovable n’utilise aucun témoin de connexion, ne stocke rien sur votre appareil, ne conserve pas les adresses IP et n’identifie pas les visiteurs.",
-  "privacy.5.text2": "Il enregistre les pages consultées, la provenance des visiteurs, le pays, le navigateur, le système d’exploitation et le type d’appareil, le temps passé, la vitesse de chargement, les erreurs et les clics sur les boutons et les liens. Les données détaillées sont conservées 90 jours et les synthèses quotidiennes un an. Lovable collecte ces données pour notre compte. Sa politique de confidentialité explique comment elles sont traitées.",
+  "privacy.5.text1":
+    "Sur le site publié, les pages consultées, le temps passé, la vitesse des pages et les erreurs sont enregistrés pour chaque visiteur. Les clics sur les boutons et les liens sont également enregistrés. Ce site ne comporte aucune bannière de consentement. L’outil d’analyse de Lovable n’utilise aucun témoin de connexion, ne stocke rien sur votre appareil, ne conserve pas les adresses IP et n’identifie pas les visiteurs.",
+  "privacy.5.text2":
+    "Il enregistre les pages consultées, la provenance des visiteurs, le pays, le navigateur, le système d’exploitation et le type d’appareil, le temps passé, la vitesse de chargement, les erreurs et les clics sur les boutons et les liens. Les données détaillées sont conservées 90 jours et les synthèses quotidiennes un an. Lovable collecte ces données pour notre compte. Sa politique de confidentialité explique comment elles sont traitées.",
   "privacy.6.title": "6. Autres services du site et stockage",
-  "privacy.6.text1": "Google Fonts fournit nos polices et notre service de diffusion multimédia reçoit les demandes de séquences de démonstration enregistrées et de ressources. Ces services reçoivent des requêtes réseau, notamment l’adresse nécessaire à la diffusion du contenu, et peuvent traiter des informations techniques sur les requêtes selon leurs propres conditions. Les polices et les médias peuvent être mis en cache par votre navigateur ; ce stockage est distinct du traitement des portraits. Les démonstrations publiques ne nécessitent aucune connexion. Lorsqu’une session authentifiée gérée est établie, le client d’authentification peut conserver des jetons de session dans le stockage du navigateur ; il ne s’agit pas de gabarits biométriques.",
-  "privacy.6.text2": "N’utilisez pas les démonstrations pour identifier des personnes ni pour prendre de véritables décisions d’accès, de sécurité ou d’application de la loi. Pour toute question de confidentialité ou concernant les conditions de traitement des données propres à un déploiement, contactez info@astelytics.com.",
+  "privacy.6.text1":
+    "Google Fonts fournit nos polices et notre service de diffusion multimédia reçoit les demandes de séquences de démonstration enregistrées et de ressources. Ces services reçoivent des requêtes réseau, notamment l’adresse nécessaire à la diffusion du contenu, et peuvent traiter des informations techniques sur les requêtes selon leurs propres conditions. Les polices et les médias peuvent être mis en cache par votre navigateur ; ce stockage est distinct du traitement des portraits. Les démonstrations publiques ne nécessitent aucune connexion. Lorsqu’une session authentifiée gérée est établie, le client d’authentification peut conserver des jetons de session dans le stockage du navigateur ; il ne s’agit pas de gabarits biométriques.",
+  "privacy.6.text2":
+    "N’utilisez pas les démonstrations pour identifier des personnes ni pour prendre de véritables décisions d’accès, de sécurité ou d’application de la loi. Pour toute question de confidentialité ou concernant les conditions de traitement des données propres à un déploiement, contactez info@astelytics.com.",
   "nist.kicker": "ÉVALUATION INDÉPENDANTE · NIST FRTE",
   "nist.title": "Performances aux essais de référence NIST FRTE",
-  "nist.subtitle": "Résultats d’évaluation communiqués pour l’identification 1:N à grande échelle (galerie de 1,6 million) et les volets de vérification 1:1 à haute sécurité.",
+  "nist.subtitle":
+    "Résultats d’évaluation communiqués pour l’identification 1:N à grande échelle (galerie de 1,6 million) et les volets de vérification 1:1 à haute sécurité.",
   "nist.modalSubtitle": "Résultats communiqués d’identification 1:N et de vérification 1:1 à haute sécurité.",
-  "nist.pending": "Chiffres fournis par le propriétaire · Date du rapport NIST et identifiant de soumission de l’algorithme en attente de vérification.",
+  "nist.pending":
+    "Chiffres fournis par le propriétaire · Date du rapport NIST et identifiant de soumission de l’algorithme en attente de vérification.",
   "nist.identification": "Identification 1:N",
   "nist.verification": "Vérification 1:1",
   "nist.identificationCaption": "IDENTIFICATION 1:N · GALERIE : 1,6 MILLION D’IDENTITÉS",
@@ -232,7 +288,8 @@ export const fr: LocaleMessages = {
   "nist.track": "Volet d’évaluation",
   "nist.gallery": "Galerie",
   "nist.oneInMillion": "(1 sur 1 million)",
-  "nist.note": "Le NIST ne publie pas de classement universel unique des fournisseurs ; les résultats reflètent des scénarios d’évaluation FRTE, des jeux de données et des seuils de fonctionnement spécifiques.",
+  "nist.note":
+    "Le NIST ne publie pas de classement universel unique des fournisseurs ; les résultats reflètent des scénarios d’évaluation FRTE, des jeux de données et des seuils de fonctionnement spécifiques.",
   "contact.headquarters": "Siège social",
   "contact.sales": "Renseignements généraux et ventes",
   "contact.support": "Assistance technique",
@@ -315,24 +372,129 @@ export const fr: LocaleMessages = {
   "industry.modal.deployment": "Déploiement et architecture",
   "industry.modal.illustrative": "Visualisation illustrative",
   "industry.modal.demoMessage": "Nous souhaitons une démonstration d'Astelytics pour {industry}.",
-  "industry.cities.overview": "Unifiez des milliers de caméras urbaines en une vue opérationnelle unique, permettant aux opérateurs d'identifier personnes, véhicules et incidents en quelques secondes plutôt qu'en plusieurs heures.",
-  "industry.cities.deploy": "Le VMS et les analyses Astelytics s'exécutent dans un centre de données municipal ou un cloud souverain, avec des salles de contrôle reliées au GIS et un traitement edge à l'échelle du quartier.",
-  "industry.banking.overview": "Enregistrez vos clients à distance grâce à des vérifications biométriques d'identité qui bloquent l'usurpation, les deepfakes et les comptes frauduleux dupliqués.",
-  "industry.banking.deploy": "Fourni sous forme d'API et de SDK mobile Astelytics au sein du périmètre propre à la banque, avec des gabarits chiffrés et une journalisation d'audit complète.",
-  "industry.telecom.overview": "Enregistrez les cartes SIM et les comptes numériques avec une vérification documentaire et faciale bloquant les identités synthétiques et répétées.",
-  "industry.telecom.deploy": "Le SDK Astelytics s'exécute sur les terminaux des agents avec comparaison hors ligne, se synchronisant avec un moteur de vérification sur site dès la connexion rétablie.",
-  "industry.retail.overview": "Transformez les caméras de vos magasins en données anonymes de fréquentation, de files d'attente et de temps de présence pour optimiser le personnel, l'agencement et la prévention des pertes.",
-  "industry.retail.deploy": "L'analyse edge dans chaque point de vente transmet des indicateurs agrégés et anonymisés à un tableau de bord central Astelytics ; aucun flux vidéo brut ne quitte le site.",
-  "industry.airports.overview": "Fluidifiez le passage des voyageurs aux points de contrôle grâce à l'embarquement biométrique tout en protégeant en continu terminaux, tarmacs et portes d'embarquement.",
-  "industry.airports.deploy": "Le VMS multi-terminaux Astelytics, doté de serveurs d'enregistrement redondants et d'un basculement automatique, s'intègre au système de contrôle d'accès existant.",
-  "industry.border.overview": "Vérifiez les voyageurs par rapport à leurs documents et aux listes de surveillance à cadence élevée, tout en lisant les plaques d'immatriculation et les conteneurs à chaque point de passage.",
-  "industry.border.deploy": "Déploiement Astelytics totalement isolé (air-gapped) sur infrastructure nationale, ne nécessitant aucune connectivité externe pour la vérification.",
-  "industry.energy.overview": "Détectez de manière précoce les départs de feu, fumées, fuites et comportements à risque sur des sites industriels distants et dangereux visualisés via un jumeau numérique 3D.",
-  "industry.energy.deploy": "Des nœuds edge durcis traitent la vidéo sur place et transmettent alertes et télémétrie à un centre opérationnel centralisé Astelytics.",
-  "industry.manufacturing.overview": "Garantissez la sécurité des opérateurs à proximité des machines et des engins tout en mesurant les flux de présence et de matériaux dans l'usine.",
-  "industry.manufacturing.deploy": "Des serveurs Astelytics sur site se connectent aux caméras existantes de l'usine et peuvent déclencher des alarmes ou des signaux via des intégrations standards.",
-  "industry.hospitality.overview": "Offrez aux clients et résidents un accès sans contact tout en analysant l'occupation et les niveaux de service au sein de chaque bâtiment.",
-  "industry.hospitality.deploy": "Astelytics s'interface avec les tourniquets, ascenseurs et barrières de parking, avec une console d'administration sur site ou dans le cloud par portefeuille.",
-  "industry.infrastructure.overview": "Protégez les périmètres, points d'accès et plateformes logistiques grâce à une détection multicouche et des pistes d'audit infalsifiables.",
-  "industry.infrastructure.deploy": "Architecture Astelytics redondante avec récupération des enregistrements sur site (edge) et pistes d'audit chiffrées et exportables pour les enquêtes.",
+  "industry.cities.overview":
+    "Unifiez des milliers de caméras urbaines en une vue opérationnelle unique, permettant aux opérateurs d'identifier personnes, véhicules et incidents en quelques secondes plutôt qu'en plusieurs heures.",
+  "industry.cities.deploy":
+    "Le VMS et les analyses Astelytics s'exécutent dans un centre de données municipal ou un cloud souverain, avec des salles de contrôle reliées au GIS et un traitement edge à l'échelle du quartier.",
+  "industry.banking.overview":
+    "Enregistrez vos clients à distance grâce à des vérifications biométriques d'identité qui bloquent l'usurpation, les deepfakes et les comptes frauduleux dupliqués.",
+  "industry.banking.deploy":
+    "Fourni sous forme d'API et de SDK mobile Astelytics au sein du périmètre propre à la banque, avec des gabarits chiffrés et une journalisation d'audit complète.",
+  "industry.telecom.overview":
+    "Enregistrez les cartes SIM et les comptes numériques avec une vérification documentaire et faciale bloquant les identités synthétiques et répétées.",
+  "industry.telecom.deploy":
+    "Le SDK Astelytics s'exécute sur les terminaux des agents avec comparaison hors ligne, se synchronisant avec un moteur de vérification sur site dès la connexion rétablie.",
+  "industry.retail.overview":
+    "Transformez les caméras de vos magasins en données anonymes de fréquentation, de files d'attente et de temps de présence pour optimiser le personnel, l'agencement et la prévention des pertes.",
+  "industry.retail.deploy":
+    "L'analyse edge dans chaque point de vente transmet des indicateurs agrégés et anonymisés à un tableau de bord central Astelytics ; aucun flux vidéo brut ne quitte le site.",
+  "industry.airports.overview":
+    "Fluidifiez le passage des voyageurs aux points de contrôle grâce à l'embarquement biométrique tout en protégeant en continu terminaux, tarmacs et portes d'embarquement.",
+  "industry.airports.deploy":
+    "Le VMS multi-terminaux Astelytics, doté de serveurs d'enregistrement redondants et d'un basculement automatique, s'intègre au système de contrôle d'accès existant.",
+  "industry.border.overview":
+    "Vérifiez les voyageurs par rapport à leurs documents et aux listes de surveillance à cadence élevée, tout en lisant les plaques d'immatriculation et les conteneurs à chaque point de passage.",
+  "industry.border.deploy":
+    "Déploiement Astelytics totalement isolé (air-gapped) sur infrastructure nationale, ne nécessitant aucune connectivité externe pour la vérification.",
+  "industry.energy.overview":
+    "Détectez de manière précoce les départs de feu, fumées, fuites et comportements à risque sur des sites industriels distants et dangereux visualisés via un jumeau numérique 3D.",
+  "industry.energy.deploy":
+    "Des nœuds edge durcis traitent la vidéo sur place et transmettent alertes et télémétrie à un centre opérationnel centralisé Astelytics.",
+  "industry.manufacturing.overview":
+    "Garantissez la sécurité des opérateurs à proximité des machines et des engins tout en mesurant les flux de présence et de matériaux dans l'usine.",
+  "industry.manufacturing.deploy":
+    "Des serveurs Astelytics sur site se connectent aux caméras existantes de l'usine et peuvent déclencher des alarmes ou des signaux via des intégrations standards.",
+  "industry.hospitality.overview":
+    "Offrez aux clients et résidents un accès sans contact tout en analysant l'occupation et les niveaux de service au sein de chaque bâtiment.",
+  "industry.hospitality.deploy":
+    "Astelytics s'interface avec les tourniquets, ascenseurs et barrières de parking, avec une console d'administration sur site ou dans le cloud par portefeuille.",
+  "industry.infrastructure.overview":
+    "Protégez les périmètres, points d'accès et plateformes logistiques grâce à une détection multicouche et des pistes d'audit infalsifiables.",
+  "industry.infrastructure.deploy":
+    "Architecture Astelytics redondante avec récupération des enregistrements sur site (edge) et pistes d'audit chiffrées et exportables pour les enquêtes.",
+  "technology.pillar.vms.title": "VMS évolutif et haute disponibilité",
+  "technology.pillar.vms.text":
+    "Gérez un nombre illimité de caméras et de serveurs depuis une seule interface, avec basculement automatique, récupération des enregistrements sur les cartes SD des caméras après une panne et déploiement hors ligne pour les réseaux fermés.",
+  "technology.pillar.vms.tag1": "Sur site et hybride",
+  "technology.pillar.vms.tag2": "Basculement automatique",
+  "technology.pillar.vms.tag3": "Compatible avec les réseaux isolés",
+  "technology.pillar.streams.title": "Prise en charge universelle des caméras et des flux",
+  "technology.pillar.streams.text":
+    "Connectez pratiquement toute caméra IP ou tout enregistreur vidéo réseau, avec décodage multi-GPU et visualisation en direct à très faible latence dans les applications web, de bureau et mobiles.",
+  "technology.pillar.streams.tag1": "ONVIF et RTSP",
+  "technology.pillar.streams.tag2": "H.264 / H.265 / AV1",
+  "technology.pillar.streams.tag3": "WebRTC",
+  "technology.pillar.ai.title": "AI sur site et recherche visuelle",
+  "technology.pillar.ai.text":
+    "L’assistant AI local intégré permet aux équipes de créer des règles de détection personnalisées et de rechercher dans les archives vidéo en langage naturel, entièrement hors ligne, avec prise en charge de modèles AI personnalisés.",
+  "technology.pillar.ai.tag1": "Assistant AI local",
+  "technology.pillar.ai.tag2": "Modèles personnalisés",
+  "technology.pillar.ai.tag3": "Recherche à des fins d’investigation",
+  "technology.pillar.biometrics.title": "Biométrie et SDK multiplateformes",
+  "technology.pillar.biometrics.text":
+    "Reconnaissance faciale 1:1 et 1:N à grande échelle, détection passive et active du vivant, SDK Linux côté serveur avec gestion des licences hors ligne et SDK mobiles natifs iOS/Android.",
+  "technology.pillar.biometrics.tag1": "Reconnaissance 1:1 et 1:N",
+  "technology.pillar.biometrics.tag2": "Détection du vivant",
+  "technology.pillar.biometrics.tag3": "SDK Linux et mobiles",
+  "technology.pillar.automation.title": "Automatisation sans code et intégrations",
+  "technology.pillar.automation.text":
+    "Un concepteur visuel de processus par glisser-déposer pour déclencher des alertes, vérifier les événements avec l’AI et s’intégrer facilement aux systèmes de contrôle d’accès, aux POS et distributeurs automatiques de billets, aux interphones et aux API tierces.",
+  "technology.pillar.automation.tag1": "Processus visuels",
+  "technology.pillar.automation.tag2": "REST et rappels HTTP",
+  "technology.pillar.automation.tag3": "Contrôle d’accès et POS",
+  "technology.pillar.security.title": "Sécurité et conformité pour les entreprises",
+  "technology.pillar.security.text":
+    "Accès multilocataire fondé sur les rôles, authentification par annuaire (LDAP) et 2FA, exports vidéo infalsifiables avec filigrane, journaux d’audit et conformité complète au GDPR et au règlement EU CRA sur la cyberrésilience.",
+  "technology.pillar.security.tag1": "RBAC et 2FA",
+  "technology.pillar.security.tag2": "Export infalsifiable",
+  "technology.pillar.security.tag3": "GDPR et EU CRA",
+  "technology.flow1.title": "Caméras et appareils mobiles",
+  "technology.flow1.text": "Collectez les flux vidéo des caméras IP et des appareils mobiles.",
+  "technology.flow2.title": "Cœur AI et VMS",
+  "technology.flow2.text": "Traitez les flux avec une AI locale et une gestion VMS centralisée.",
+  "technology.flow3.title": "Stockage et basculement",
+  "technology.flow3.text": "Enregistrez les vidéos avec basculement automatique et récupération après panne.",
+  "technology.flow4.title": "Alertes, API et contrôle d’accès",
+  "technology.flow4.text":
+    "Acheminez les événements vers les systèmes d’alerte, les API et les systèmes de contrôle d’accès.",
+  "industry.cities.banner.tag": "VMS · SIG",
+  "industry.cities.banner.status": "UVP-01 · SIG ET RÉIDENTIFICATION À L’ÉCHELLE URBAINE",
+  "industry.cities.banner.metric1": "LATENCE < 120ms",
+  "industry.cities.banner.metric2": "FLUX 10K+",
+  "industry.banking.banner.tag": "eKYC · SDK",
+  "industry.banking.banner.status": "PARMI LES MIEUX CLASSÉS PAR LE NIST · eKYC ET DÉTECTION DU VIVANT",
+  "industry.banking.banner.metric1": "COMPARAISON 1:1 < 0.3s",
+  "industry.banking.banner.metric2": "ISO 30107-3",
+  "industry.telecom.banner.tag": "OCR · DÉTECTION DU VIVANT",
+  "industry.telecom.banner.status": "IDENTITÉ NUMÉRIQUE · ENREGISTREMENT SIM",
+  "industry.telecom.banner.metric1": "ENREGISTREMENT < 60s",
+  "industry.telecom.banner.metric2": "OCR 200+ DOCUMENTS",
+  "industry.retail.banner.tag": "CARTES DE CHALEUR",
+  "industry.retail.banner.status": "FRÉQUENTATION · ANALYSE DES FILES D’ATTENTE",
+  "industry.retail.banner.metric1": "PRÉCISION DU COMPTAGE 98%",
+  "industry.retail.banner.metric2": "ZONES EN TEMPS RÉEL",
+  "industry.airports.banner.tag": "eGATE · AI",
+  "industry.airports.banner.status": "eGATE BIOMÉTRIQUE · FLUX DE PASSAGERS",
+  "industry.airports.banner.metric1": "PASSAGE DU PORTIQUE < 8s",
+  "industry.airports.banner.metric2": "RECHERCHE 1:N < 0.5s",
+  "industry.border.banner.tag": "ANPR · 1:N",
+  "industry.border.banner.status": "ANPR MULTIÉCRITURE · POSTE-FRONTIÈRE",
+  "industry.border.banner.metric1": "LECTURE DES PLAQUES 99%",
+  "industry.border.banner.metric2": "VOIES MULTIPLES",
+  "industry.energy.banner.tag": "THERMIQUE · 3D",
+  "industry.energy.banner.status": "JUMEAU NUMÉRIQUE 3D · SURVEILLANCE THERMIQUE HSE",
+  "industry.energy.banner.metric1": "PÉRIMÈTRE 24/7",
+  "industry.energy.banner.metric2": "ALERTE < 2s",
+  "industry.manufacturing.banner.tag": "HSE · PPE",
+  "industry.manufacturing.banner.status": "CONFORMITÉ DES PPE · ZONES DE SÉCURITÉ",
+  "industry.manufacturing.banner.metric1": "CATÉGORIES DE PPE 12",
+  "industry.manufacturing.banner.metric2": "ALERTE < 1s",
+  "industry.hospitality.banner.tag": "ACCÈS · LPR",
+  "industry.hospitality.banner.status": "ACCÈS SANS CONTACT · OCCUPATION",
+  "industry.hospitality.banner.metric1": "ENTRÉE < 1s",
+  "industry.hospitality.banner.metric2": "ISO 30107-3",
+  "industry.infrastructure.banner.tag": "PÉRIMÈTRE",
+  "industry.infrastructure.banner.status": "PROTECTION PÉRIMÉTRIQUE MULTICOUCHE · LiDAR",
+  "industry.infrastructure.banner.metric1": "DÉTECTION < 1s",
+  "industry.infrastructure.banner.metric2": "DISPONIBILITÉ 99.9%",
 };
