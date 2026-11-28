@@ -1,4 +1,4 @@
-import type { LocaleMessages } from './en';
+import type { LocaleMessages } from "./en";
 
 export const ja: LocaleMessages = {
   "language.select": "言語を選択",
@@ -21,7 +21,8 @@ export const ja: LocaleMessages = {
   "footer.copyright": "© {year} Astelytics LLC. 無断転載を禁じます。ジョージア・トビリシにて登記。",
   "hero.pill": "統合ビジュアルプラットフォーム · AI 分析 · 生体認証 · Digital Twin",
   "hero.title": "統合ビジュアルインテリジェンスプラットフォーム",
-  "hero.subtitle": "リアルタイム AI 映像分析、NIST 評価で上位の顔生体認証、Visual LLM、Digital Twin、次世代 VMS を統合し、南北アメリカ、欧州、中東・北アフリカ、アジア、アフリカで展開しています。",
+  "hero.subtitle":
+    "リアルタイム AI 映像分析、NIST 評価で上位の顔生体認証、Visual LLM、Digital Twin、次世代 VMS を統合し、南北アメリカ、欧州、中東・北アフリカ、アジア、アフリカで展開しています。",
   "hero.request": "企業向けデモを申し込む",
   "hero.explore": "ソリューションを見る",
   "hero.demo": "プラットフォームデモ",
@@ -42,7 +43,8 @@ export const ja: LocaleMessages = {
   "section.contact.title": "企業向けデモをお申し込みください。",
   "solution.uvp.label": "統合プラットフォーム",
   "solution.uvp.heading": "統合ビジュアルプラットフォーム",
-  "solution.uvp.desc": "次世代 VMS、リアルタイム AI 分析、Visual LLM、Digital Twin、PSIM/SCADA を一体化したビジュアルインテリジェンスです。",
+  "solution.uvp.desc":
+    "次世代 VMS、リアルタイム AI 分析、Visual LLM、Digital Twin、PSIM/SCADA を一体化したビジュアルインテリジェンスです。",
   "solution.uvp.item1": "複数カメラの監視と VMS の同期再生",
   "solution.uvp.item2": "リアルタイム AI 分析、監視対象リスト、LPR/ANPR",
   "solution.uvp.item3": "Visual LLM による自然言語での映像検索",
@@ -50,7 +52,8 @@ export const ja: LocaleMessages = {
   "solution.uvp.item5": "PSIM / SCADA によるシステム横断の自動化",
   "solution.city.label": "セーフシティ",
   "solution.city.heading": "セーフシティと公共の安全",
-  "solution.city.desc": "自治体や重要施設に向けて、リアルタイム顔認識、複数文字体系に対応する LPR/ANPR、安全確保のための行動分析を提供します。",
+  "solution.city.desc":
+    "自治体や重要施設に向けて、リアルタイム顔認識、複数文字体系に対応する LPR/ANPR、安全確保のための行動分析を提供します。",
   "solution.city.item1": "監視対象リストとのリアルタイム照合とカメラ間の再識別",
   "solution.city.item2": "複数文字体系対応の LPR/ANPR と車両分類",
   "solution.city.item3": "安全アラート（けんか、人物の転倒、立入禁止区域）",
@@ -58,7 +61,8 @@ export const ja: LocaleMessages = {
   "solution.city.item5": "オンプレミスおよびエッジ GPU への導入",
   "solution.bank.label": "銀行・eKYC",
   "solution.bank.heading": "銀行・eKYC",
-  "solution.bank.desc": "生体ライブネス検知、1:1/1:N 顔照合、本人確認書類の検証により、安全なオンライン顧客登録を実現します。",
+  "solution.bank.desc":
+    "生体ライブネス検知、1:1/1:N 顔照合、本人確認書類の検証により、安全なオンライン顧客登録を実現します。",
   "solution.bank.item1": "単一画像でのライブネス検知とアクティブ型ライブネス検知",
   "solution.bank.item2": "1:1 顔照合と 1:N 個人識別",
   "solution.bank.item3": "ディープフェイクとなりすましへの対策",
@@ -66,7 +70,8 @@ export const ja: LocaleMessages = {
   "solution.bank.item5": "1 秒未満での検証（< 1 秒）",
   "solution.retail.label": "小売・企業",
   "solution.retail.heading": "小売・企業",
-  "solution.retail.desc": "来店者数、ヒートマップ、待ち行列の監視、属性統計、職場の安全を対象とするリアルタイム AI 映像分析です。",
+  "solution.retail.desc":
+    "来店者数、ヒートマップ、待ち行列の監視、属性統計、職場の安全を対象とするリアルタイム AI 映像分析です。",
   "solution.retail.item1": "ヒートマップと滞在時間",
   "solution.retail.item2": "人数カウントと混雑時間帯の予測",
   "solution.retail.item3": "待ち行列の監視とアラート",
@@ -74,7 +79,8 @@ export const ja: LocaleMessages = {
   "solution.retail.item5": "複数拠点の小売・安全インテリジェンス",
   "solution.traffic.label": "交通管制",
   "solution.traffic.heading": "交通管制と高度道路交通システム分析",
-  "solution.traffic.desc": "交通安全違反の自動取締り、複数文字体系対応の LPR/ANPR、車両分類、リアルタイムの渋滞分析を提供します。",
+  "solution.traffic.desc":
+    "交通安全違反の自動取締り、複数文字体系対応の LPR/ANPR、車両分類、リアルタイムの渋滞分析を提供します。",
   "solution.traffic.item1": "速度超過および高速走行時の違反検知",
   "solution.traffic.item2": "逆走と車線違反のアラート",
   "solution.traffic.item3": "違法駐車と停止車両の監視",
@@ -86,13 +92,17 @@ export const ja: LocaleMessages = {
   "cta.traffic": "交通管制レポートを開く",
   "cta.nist": "NIST FRTE で上位の認識精度",
   "technology.ingestion.title": "汎用的な映像・カメラ取り込み",
-  "technology.ingestion.text": "既存の IP カメラ、RTSP/ONVIF ストリーム、企業向け VMS プラットフォームとシームレスに連携します。",
+  "technology.ingestion.text":
+    "既存の IP カメラ、RTSP/ONVIF ストリーム、企業向け VMS プラットフォームとシームレスに連携します。",
   "technology.deployment.title": "柔軟な導入形態（オンプレミス・クラウド）",
-  "technology.deployment.text": "ローカル GPU サーバー、エッジ機器、プライベートクラウドで稼働し、データ主権を完全に確保できます。",
+  "technology.deployment.text":
+    "ローカル GPU サーバー、エッジ機器、プライベートクラウドで稼働し、データ主権を完全に確保できます。",
   "technology.developer.title": "開発・連携に適した API とモバイル SDK",
-  "technology.developer.text": "REST/gRPC API、ウェブフック、Android/iOS ネイティブの生体認証 SDK により、銀行・企業向けアプリへ迅速に組み込めます。",
+  "technology.developer.text":
+    "REST/gRPC API、ウェブフック、Android/iOS ネイティブの生体認証 SDK により、銀行・企業向けアプリへ迅速に組み込めます。",
   "technology.security.title": "企業向けのセキュリティと拡張性",
-  "technology.security.text": "GDPR の原則に沿ったアーキテクチャで、ロールベースのアクセス制御、生体情報テンプレートの暗号化、単一拠点から都市全域までの水平スケーリングに対応します。",
+  "technology.security.text":
+    "GDPR の原則に沿ったアーキテクチャで、ロールベースのアクセス制御、生体情報テンプレートの暗号化、単一拠点から都市全域までの水平スケーリングに対応します。",
   "industry.cities": "セーフシティ・自治体",
   "industry.banking": "銀行・金融テクノロジー",
   "industry.telecom": "通信・デジタル ID",
@@ -104,13 +114,17 @@ export const ja: LocaleMessages = {
   "industry.hospitality": "スマートホスピタリティ・商業用不動産",
   "industry.infrastructure": "重要インフラ",
   "useCase.safety.title": "公共の安全、VMS、インシデント検知",
-  "useCase.safety.text": "VMS による一元監視に、リアルタイム顔認識、VIP・監視対象リストのアラート、けんか・攻撃行動の検知、人物の転倒アラート、カメラ間の再識別を組み合わせます。",
+  "useCase.safety.text":
+    "VMS による一元監視に、リアルタイム顔認識、VIP・監視対象リストのアラート、けんか・攻撃行動の検知、人物の転倒アラート、カメラ間の再識別を組み合わせます。",
   "useCase.traffic.title": "高度交通管理と LPR/ANPR 分析",
-  "useCase.traffic.text": "複数文字体系（ラテン文字、アラビア文字、キリル文字、アジアの文字）のナンバープレート認識、メーカー・車種・色による車両分類、速度・車線の分析、自動入退場管理に対応します。",
+  "useCase.traffic.text":
+    "複数文字体系（ラテン文字、アラビア文字、キリル文字、アジアの文字）のナンバープレート認識、メーカー・車種・色による車両分類、速度・車線の分析、自動入退場管理に対応します。",
   "useCase.ekyc.title": "オンライン顧客登録、eKYC、ディープフェイク対策",
-  "useCase.ekyc.text": "パッシブ型・アクティブ型ライブネス検知、1 秒未満の 1:1・1:N 顔照合、書類 OCR、ディープフェイクやリプレイ攻撃に対するなりすまし防止機能を提供します。",
+  "useCase.ekyc.text":
+    "パッシブ型・アクティブ型ライブネス検知、1 秒未満の 1:1・1:N 顔照合、書類 OCR、ディープフェイクやリプレイ攻撃に対するなりすまし防止機能を提供します。",
   "useCase.retail.title": "小売、産業の労働安全衛生・環境管理、空間分析",
-  "useCase.retail.text": "来店者数のカウント、待ち行列の監視、ヒートマップ、混雑時間帯予測、性別・年齢の匿名統計、職場規程の遵守確認（携帯電話の使用と安全規則への適合）に対応します。",
+  "useCase.retail.text":
+    "来店者数のカウント、待ち行列の監視、ヒートマップ、混雑時間帯予測、性別・年齢の匿名統計、職場規程の遵守確認（携帯電話の使用と安全規則への適合）に対応します。",
   "form.aria": "企業向けデモのお申し込み",
   "form.fullName": "氏名",
   "form.fullNamePlaceholder": "例：山田 太郎",
@@ -128,14 +142,16 @@ export const ja: LocaleMessages = {
   "form.consentAfter": "に同意し、Astelytics LLC が本件への回答のためにお問い合わせ情報を処理することに同意します。",
   "form.consentRequired": "プライバシーポリシーおよび GDPR に関する通知に同意してください。",
   "form.turnstileRequired": "スパム対策の認証を完了してください。",
-  "form.turnstileFailed": "スパム対策の認証を読み込めませんでした。ページを更新して再試行するか、info@astelytics.com までメールでご連絡ください。",
+  "form.turnstileFailed":
+    "スパム対策の認証を読み込めませんでした。ページを更新して再試行するか、info@astelytics.com までメールでご連絡ください。",
   "form.send": "送信",
   "form.sending": "送信中…",
   "form.failure": "お申し込みを保存できませんでした。再試行するか、次の宛先までメールでご連絡ください：",
   "form.toastTitle": "デモのお申し込みを受け付けました",
   "form.toastBody": "企業向けソリューション担当チームへのお申し込みを登録しました。",
   "form.doneTitle": "デモのお申し込みを受け付けました",
-  "form.doneBody": "ありがとうございます。企業向けソリューション担当チームがお申し込みを登録しました。24 時間以内にご連絡いたします。",
+  "form.doneBody":
+    "ありがとうございます。企業向けソリューション担当チームがお申し込みを登録しました。24 時間以内にご連絡いたします。",
   "form.urgent": "お急ぎの場合のメール宛先：",
   "form.another": "別のお申し込みを送信",
   "trust.gdpr": "GDPR の原則に準拠した方針",
@@ -144,7 +160,8 @@ export const ja: LocaleMessages = {
   "trust.privacy": "プライバシーと GDPR",
   "face.kicker": "生体認証エンジン · 対話型検証環境",
   "face.title": "Astelytics の顔認識をリアルタイムでお試しください。",
-  "face.subtitle": "顔写真をアップロードするかカメラを使用して、リアルタイム検出、1:1/1:N 照合、ライブネス、顔属性を評価できます。",
+  "face.subtitle":
+    "顔写真をアップロードするかカメラを使用して、リアルタイム検出、1:1/1:N 照合、ライブネス、顔属性を評価できます。",
   "face.subtitle.detection": "顔写真や群衆の画像をアップロードするか、カメラでリアルタイムに顔を検出します。",
   "face.subtitle.verification": "自撮りとパスポートなど、2枚の写真を比較（1:1）して本人確認を行います。",
   "face.subtitle.recognition": "参照用の顔写真をアップロードしてウェブカメラを起動し、リアルタイム認識を行います。",
@@ -159,10 +176,12 @@ export const ja: LocaleMessages = {
   "face.mobileLink": "端末上でのテストをご希望ですか？モバイル SDK デモ（Android APK）へ →",
   "mobile.kicker": "モバイル生体認証 SDK",
   "mobile.title": "Astelytics モバイル SDK デモ",
-  "mobile.subtitle": "お使いの Android スマートフォンで、企業向け顔認識、1:1/1:N 照合、パッシブ型ライブネス検知を直接お試しいただけます。",
+  "mobile.subtitle":
+    "お使いの Android スマートフォンで、企業向け顔認識、1:1/1:N 照合、パッシブ型ライブネス検知を直接お試しいただけます。",
   "mobile.scenariosAria": "モバイル SDK のデモシナリオ",
   "mobile.testLabel": "お試しいただける機能",
-  "mobile.included": "SDK 検証ラボも付属し、顔検出、照合（1:1）、認識（1:N）、顔属性、ライブネス検知を直接テストできます。",
+  "mobile.included":
+    "SDK 検証ラボも付属し、顔検出、照合（1:1）、認識（1:N）、顔属性、ライブネス検知を直接テストできます。",
   "mobile.bank.title": "銀行業務 — 安全な生体認証体験",
   "mobile.bank.subtitle": "顔認識が銀行の顧客登録、本人確認、安全な取引承認にどのように役立つかをご確認いただけます。",
   "mobile.bank.registration.title": "顧客登録",
@@ -174,7 +193,8 @@ export const ja: LocaleMessages = {
   "mobile.bank.transaction.title": "取引承認",
   "mobile.bank.transaction.text": "生体認証によるデモ用銀行振込の承認をお試しいただけます。",
   "mobile.government.title": "電子政府 — デジタル本人確認",
-  "mobile.government.subtitle": "生体識別が行政ポータルへのアクセスを簡素化し、安全なデジタル公共サービスを支える仕組みをご体験いただけます。",
+  "mobile.government.subtitle":
+    "生体識別が行政ポータルへのアクセスを簡素化し、安全なデジタル公共サービスを支える仕組みをご体験いただけます。",
   "mobile.government.identification.title": "市民の個人識別（1:N）",
   "mobile.government.identification.text": "登録済みのデモ用データベースで市民を識別できます。",
   "mobile.government.login.title": "生体認証ログイン",
@@ -184,15 +204,19 @@ export const ja: LocaleMessages = {
   "mobile.government.approval.title": "申請承認",
   "mobile.government.approval.text": "行政サービスの申請承認デモフローで本人確認を行えます。",
   "mobile.investigation.title": "法執行 — インテリジェントな捜査ツール",
-  "mobile.investigation.subtitle": "Astelytics の顔認識技術を活用した、管理された法執行機関向けデモシナリオで、生体情報を用いた捜査機能をご確認いただけます。",
+  "mobile.investigation.subtitle":
+    "Astelytics の顔認識技術を活用した、管理された法執行機関向けデモシナリオで、生体情報を用いた捜査機能をご確認いただけます。",
   "mobile.investigation.wanted.title": "指名手配リストとのリアルタイム照合",
-  "mobile.investigation.wanted.text": "スマートフォンのカメラを使用し、1:N 顔認識で登録済みのデモ用指名手配リストと顔を照合できます。",
+  "mobile.investigation.wanted.text":
+    "スマートフォンのカメラを使用し、1:N 顔認識で登録済みのデモ用指名手配リストと顔を照合できます。",
   "mobile.investigation.history.title": "過去の顔検出履歴の検索",
   "mobile.investigation.history.text": "経路マップに表示される、デモ用の過去のカメラ検出履歴をご確認いただけます。",
   "mobile.investigation.attributes.title": "属性による検索",
-  "mobile.investigation.attributes.text": "年齢、外見上の性別、顔の毛、眼鏡、髪の特徴、帽子など、SDK が推定した属性で登録済みの顔記録を絞り込めます。",
+  "mobile.investigation.attributes.text":
+    "年齢、外見上の性別、顔の毛、眼鏡、髪の特徴、帽子など、SDK が推定した属性で登録済みの顔記録を絞り込めます。",
   "mobile.tryTitle": "Android で Astelytics ID v1.1.0 をお試しください",
-  "mobile.tryText": "Astelytics モバイルデモアプリをダウンロードして、Android スマートフォンで生体認識を直接お試しください。",
+  "mobile.tryText":
+    "Astelytics モバイルデモアプリをダウンロードして、Android スマートフォンで生体認識を直接お試しください。",
   "mobile.android": "Android 8.0 以降",
   "mobile.release": "直接配布版（APK）",
   "mobile.onDevice": "端末上での生体認証処理",
@@ -201,27 +225,40 @@ export const ja: LocaleMessages = {
   "privacy.back": "Astelytics に戻る",
   "privacy.title": "プライバシーポリシーおよび GDPR に関する通知",
   "privacy.updated": "Astelytics LLC · ジョージア・トビリシ · 更新日：2026 年 11 月 21 日",
-  "privacy.intro": "本通知は、現在のデモサイトについて説明するものです。企業のプライバシーに関する義務は、導入形態、処理目的、適用法によって異なります。本通知は法令遵守の認証ではありません。",
+  "privacy.intro":
+    "本通知は、現在のデモサイトについて説明するものです。企業のプライバシーに関する義務は、導入形態、処理目的、適用法によって異なります。本通知は法令遵守の認証ではありません。",
   "privacy.1.title": "1. ウェブ上の顔写真と生体認証の評価",
-  "privacy.1.text1": "外部サービスに接続されていないウェブデモは、実際の生体認証推論ではなく、説明用の確認処理をローカルで実行します。顔写真、ウェブカメラの撮影フレーム、結果は、削除するかページを離れるまでブラウザーのメモリに残ります。ブラウザーの永続ストレージやアプリケーションのデータベースへの書き込み、ギャラリーへの登録、本ウェブデモによるモデル学習への利用は行いません。ウェブカメラのストリームは、撮影時、カメラを閉じた時、またはワークスペースを離れた時に停止します。",
-  "privacy.1.text2": "外部の顔処理サービスが接続されている場合、「分析を実行」を選ぶと、選択した顔写真が当社の HTTPS サーバープロキシ経由でそのサービスに送信されます。プロキシは Cache-Control: no-store を使用し、画像データを意図的に永続保存したりログに記録したりしません。画像と結果は消去するまでワークスペースに表示され、確認直後に破棄されるわけではありません。接続先の提供事業者は画像を受信するため、実際の個人データを使用する前に、事業者の身元、処理場所、保存条件、学習利用条件を確認する必要があります。未設定のサービスについて、データを一切保持しないと約束することはできません。",
+  "privacy.1.text1":
+    "外部サービスに接続されていないウェブデモは、実際の生体認証推論ではなく、説明用の確認処理をローカルで実行します。顔写真、ウェブカメラの撮影フレーム、結果は、削除するかページを離れるまでブラウザーのメモリに残ります。ブラウザーの永続ストレージやアプリケーションのデータベースへの書き込み、ギャラリーへの登録、本ウェブデモによるモデル学習への利用は行いません。ウェブカメラのストリームは、撮影時、カメラを閉じた時、またはワークスペースを離れた時に停止します。",
+  "privacy.1.text2":
+    "外部の顔処理サービスが接続されている場合、「分析を実行」を選ぶと、選択した顔写真が当社の HTTPS サーバープロキシ経由でそのサービスに送信されます。プロキシは Cache-Control: no-store を使用し、画像データを意図的に永続保存したりログに記録したりしません。画像と結果は消去するまでワークスペースに表示され、確認直後に破棄されるわけではありません。接続先の提供事業者は画像を受信するため、実際の個人データを使用する前に、事業者の身元、処理場所、保存条件、学習利用条件を確認する必要があります。未設定のサービスについて、データを一切保持しないと約束することはできません。",
   "privacy.2.title": "2. モバイル SDK と企業のデータ主権",
-  "privacy.2.text1": "Android SDK は、端末上での生体認証評価を目的として提供されています。本サイトが APK から顔写真を受信することはありません。アプリ自体の権限、ネットワーク動作、保存方針は、公開されたバージョンに基づいて確認する必要があります。本サイトだけでそれらの実態を確定することはできません。APK のダウンロードは GitHub でホストされ、GitHub は独自のプライバシー条件に基づきダウンロード要求を受け取ります。",
-  "privacy.2.text2": "オンプレミス、プライベートクラウド、ネットワークから隔離された環境への企業向け導入オプションにより、お客様による映像ストリームと生体情報テンプレートの管理を支援します。アーキテクチャは、適法性、データ最小化、目的の限定、保存期間の制限という EU の GDPR の原則や、中東・北アフリカ地域で適用される個人データ保護法（PDPL）などの地域的な枠組みを支援できます。法令遵守には、導入ごとの法的根拠、保護措置、契約、保存期間の判断が必要です。生体情報の処理には追加の保護が求められる場合があります。",
+  "privacy.2.text1":
+    "Android SDK は、端末上での生体認証評価を目的として提供されています。本サイトが APK から顔写真を受信することはありません。アプリ自体の権限、ネットワーク動作、保存方針は、公開されたバージョンに基づいて確認する必要があります。本サイトだけでそれらの実態を確定することはできません。APK のダウンロードは GitHub でホストされ、GitHub は独自のプライバシー条件に基づきダウンロード要求を受け取ります。",
+  "privacy.2.text2":
+    "オンプレミス、プライベートクラウド、ネットワークから隔離された環境への企業向け導入オプションにより、お客様による映像ストリームと生体情報テンプレートの管理を支援します。アーキテクチャは、適法性、データ最小化、目的の限定、保存期間の制限という EU の GDPR の原則や、中東・北アフリカ地域で適用される個人データ保護法（PDPL）などの地域的な枠組みを支援できます。法令遵守には、導入ごとの法的根拠、保護措置、契約、保存期間の判断が必要です。生体情報の処理には追加の保護が求められる場合があります。",
   "privacy.3.title": "3. お問い合わせと同意",
-  "privacy.3.text1": "ジョージア・トビリシ所在の Astelytics LLC は、お問い合わせ情報（氏名、メールアドレス、会社名、地域、任意のメッセージ）の管理者です。同意のうえ送信された場合、法人のお問い合わせに回答するため、内容と日付付きの同意記録を保存します。お問い合わせデータを販売したり、無関係なマーケティングに使用したりすることはありません。マネージドホスティング提供事業者の Lovable Cloud が、当社に代わって処理・保存します。お急ぎのメールの送信には、お客様と当社のメール提供事業者も関与します。",
-  "privacy.3.text2": "お問い合わせは、対応と適用される法的義務の履行に必要な期間に限り保持します。適用される場合のアクセス、訂正、消去、処理の制限、データポータビリティの請求、処理への異議申立て、同意の撤回については、info@astelytics.com までご連絡ください。撤回は、それ以前の適法な処理に影響しません。関連する監督機関に苦情を申し立てることもできます。お問い合わせ本文に機微な生体情報を記載しないでください。",
+  "privacy.3.text1":
+    "ジョージア・トビリシ所在の Astelytics LLC は、お問い合わせ情報（氏名、メールアドレス、会社名、地域、任意のメッセージ）の管理者です。同意のうえ送信された場合、法人のお問い合わせに回答するため、内容と日付付きの同意記録を保存します。お問い合わせデータを販売したり、無関係なマーケティングに使用したりすることはありません。マネージドホスティング提供事業者の Lovable Cloud が、当社に代わって処理・保存します。お急ぎのメールの送信には、お客様と当社のメール提供事業者も関与します。",
+  "privacy.3.text2":
+    "お問い合わせは、対応と適用される法的義務の履行に必要な期間に限り保持します。適用される場合のアクセス、訂正、消去、処理の制限、データポータビリティの請求、処理への異議申立て、同意の撤回については、info@astelytics.com までご連絡ください。撤回は、それ以前の適法な処理に影響しません。関連する監督機関に苦情を申し立てることもできます。お問い合わせ本文に機微な生体情報を記載しないでください。",
   "privacy.4.title": "4. セキュリティと不正利用対策",
-  "privacy.4.text1": "公開サイトのリクエストには HTTPS を使用します。入力値を検証し、非表示のスパム誘導フィールドと最短入力時間の確認を用い、連絡フォーム（ネットワークアドレスごとに 10 分間で 3 回の送信）と顔処理プロキシに、可能な範囲でサーバー単位のレート制限を適用します。一時カウンターはリセットされることがあり、サーバー間では共有されません。任意の Cloudflare Turnstile が設定されている場合、同サービスは認証トークン、ネットワークアドレス、ブラウザー・端末のシグナルを受け取り、Cloudflare のプライバシーポリシーに従って不正利用を評価します。未設定の場合、Turnstile のスクリプトは読み込まれません。不正利用対策用のネットワーク識別子は、検証とメモリ内の一時カウンターに使用し、お問い合わせ情報と一緒には保存しません。いかなる保護措置も絶対的な安全を保証するものではありません。",
+  "privacy.4.text1":
+    "公開サイトのリクエストには HTTPS を使用します。入力値を検証し、非表示のスパム誘導フィールドと最短入力時間の確認を用い、連絡フォーム（ネットワークアドレスごとに 10 分間で 3 回の送信）と顔処理プロキシに、可能な範囲でサーバー単位のレート制限を適用します。一時カウンターはリセットされることがあり、サーバー間では共有されません。任意の Cloudflare Turnstile が設定されている場合、同サービスは認証トークン、ネットワークアドレス、ブラウザー・端末のシグナルを受け取り、Cloudflare のプライバシーポリシーに従って不正利用を評価します。未設定の場合、Turnstile のスクリプトは読み込まれません。不正利用対策用のネットワーク識別子は、検証とメモリ内の一時カウンターに使用し、お問い合わせ情報と一緒には保存しません。いかなる保護措置も絶対的な安全を保証するものではありません。",
   "privacy.5.title": "5. 訪問者分析",
-  "privacy.5.text1": "公開サイトでは、すべての訪問者について、ページ閲覧、滞在時間、ページの速度、エラーを記録します。ボタンやリンクのクリックも記録します。本サイトには同意バナーはありません。Lovable の分析は Cookie を使用せず、お使いの端末に何も保存せず、IP アドレスを保持せず、訪問者を特定しません。",
-  "privacy.5.text2": "訪問したページ、流入元、国、ブラウザー、OS、端末の種類、滞在時間、ページ読み込み速度、エラー、ボタンやリンクのクリックを記録します。詳細データは 90 日間、日次集計は 1 年間保持されます。Lovable が当社のためにこれらのデータを収集します。取扱いについては Lovable のプライバシーポリシーに説明されています。",
+  "privacy.5.text1":
+    "公開サイトでは、すべての訪問者について、ページ閲覧、滞在時間、ページの速度、エラーを記録します。ボタンやリンクのクリックも記録します。本サイトには同意バナーはありません。Lovable の分析は Cookie を使用せず、お使いの端末に何も保存せず、IP アドレスを保持せず、訪問者を特定しません。",
+  "privacy.5.text2":
+    "訪問したページ、流入元、国、ブラウザー、OS、端末の種類、滞在時間、ページ読み込み速度、エラー、ボタンやリンクのクリックを記録します。詳細データは 90 日間、日次集計は 1 年間保持されます。Lovable が当社のためにこれらのデータを収集します。取扱いについては Lovable のプライバシーポリシーに説明されています。",
   "privacy.6.title": "6. その他のウェブサービスとストレージ",
-  "privacy.6.text1": "Google Fonts が当社の書体を配信し、メディア配信サービスが録画済みデモ映像や素材へのリクエストを受け取ります。これらのサービスは、コンテンツ配信に必要なアドレスを含むネットワークリクエストを受信し、独自の条件に基づいて技術的なリクエスト情報を処理する場合があります。フォントやメディアはブラウザーにキャッシュされる場合がありますが、顔写真の処理とは別です。公開デモへのサインインは不要です。管理された認証済みセッションが確立された場合、認証クライアントがブラウザーのストレージにセッショントークンを保存することがあります。これらは生体情報テンプレートではありません。",
-  "privacy.6.text2": "デモを人物の特定や、実際のアクセス許可、安全、法執行の判断に使用しないでください。プライバシーに関するご質問や導入ごとのデータ処理条件については、info@astelytics.com までお問い合わせください。",
+  "privacy.6.text1":
+    "Google Fonts が当社の書体を配信し、メディア配信サービスが録画済みデモ映像や素材へのリクエストを受け取ります。これらのサービスは、コンテンツ配信に必要なアドレスを含むネットワークリクエストを受信し、独自の条件に基づいて技術的なリクエスト情報を処理する場合があります。フォントやメディアはブラウザーにキャッシュされる場合がありますが、顔写真の処理とは別です。公開デモへのサインインは不要です。管理された認証済みセッションが確立された場合、認証クライアントがブラウザーのストレージにセッショントークンを保存することがあります。これらは生体情報テンプレートではありません。",
+  "privacy.6.text2":
+    "デモを人物の特定や、実際のアクセス許可、安全、法執行の判断に使用しないでください。プライバシーに関するご質問や導入ごとのデータ処理条件については、info@astelytics.com までお問い合わせください。",
   "nist.kicker": "独立評価 · NIST FRTE",
   "nist.title": "NIST FRTE ベンチマーク性能",
-  "nist.subtitle": "大規模な 1:N 個人識別（ギャラリー 160 万件）と高セキュリティの 1:1 照合区分における、報告された評価結果です。",
+  "nist.subtitle":
+    "大規模な 1:N 個人識別（ギャラリー 160 万件）と高セキュリティの 1:1 照合区分における、報告された評価結果です。",
   "nist.modalSubtitle": "報告された 1:N 個人識別と高セキュリティの 1:1 照合の結果です。",
   "nist.pending": "所有者から提供された数値 · NIST レポートの日付とアルゴリズム提出 ID は未確認です。",
   "nist.identification": "1:N 個人識別",
@@ -232,7 +269,8 @@ export const ja: LocaleMessages = {
   "nist.track": "評価区分",
   "nist.gallery": "ギャラリー",
   "nist.oneInMillion": "（100 万分の 1）",
-  "nist.note": "NIST は、ベンダーの単一かつ普遍的なランキングを公表していません。結果は、特定の FRTE 評価シナリオ、データセット、運用しきい値を反映しています。",
+  "nist.note":
+    "NIST は、ベンダーの単一かつ普遍的なランキングを公表していません。結果は、特定の FRTE 評価シナリオ、データセット、運用しきい値を反映しています。",
   "contact.headquarters": "本社",
   "contact.sales": "一般お問い合わせ・営業",
   "contact.support": "テクニカルサポート",
@@ -315,24 +353,128 @@ export const ja: LocaleMessages = {
   "industry.modal.deployment": "導入とアーキテクチャ",
   "industry.modal.illustrative": "イメージ図",
   "industry.modal.demoMessage": "{industry}向けAstelyticsのデモを希望します。",
-  "industry.cities.overview": "何千台もの都市カメラを一元的な運用画面に統合し、オペレーターが人物、車両、インシデントを数時間ではなく数秒で特定できるようにします。",
-  "industry.cities.deploy": "Astelytics VMSと分析エンジンは自治体データセンターまたはソブリンクラウドで稼働し、GIS連携の管制室や地区レベルでのエッジ処理に対応します。",
-  "industry.banking.overview": "なりすまし、ディープフェイク、重複した不正口座を阻止する生体認証本人確認により、顧客のリモートオンボーディングを実現します。",
-  "industry.banking.deploy": "暗号化されたテンプレートと完全な監査ログを備え、銀行独自のセキュリティ境界内にAstelytics APIおよびモバイルSDKとして導入されます。",
-  "industry.telecom.overview": "合成IDや多重登録を遮断する書類・顔認証により、SIMカードやデジタルアカウントを安全に登録します。",
-  "industry.telecom.deploy": "Astelytics SDKは代理店端末上でオフライン照合を実行し、接続時にオンプレミスの認証コアと同期します。",
-  "industry.retail.overview": "店舗カメラを活用して匿名の来店客数、行列、滞在時間のインサイトを可視化し、人員配置、レイアウト、ロス防止を改善します。",
-  "industry.retail.deploy": "各店舗のエッジ分析が集約・匿名化された指標を中央のAstelyticsダッシュボードに送信し、未加工の映像が拠点外に出ることはありません。",
-  "industry.airports.overview": "生体認証搭乗により保安検査場の通過を迅速化しながら、ターミナル、エプロン、ゲートを24時間体制で保護します。",
-  "industry.airports.deploy": "冗長化録画サーバーと自動フェイルオーバーを備えたマルチターミナル対応のAstelytics VMSが、既存の入退室管理システムとシームレスに統合されます。",
-  "industry.border.overview": "高いスループットで旅行者と身元確認書類および要注意リストを照合し、すべての通過地点でナンバープレートやコンテナを読み取ります。",
-  "industry.border.deploy": "国家インフラ向けの完全エアギャップ環境に対応したAstelytics構成で、照合処理に外部接続を必要としません。",
-  "industry.energy.overview": "3Dデジタルツイン上で可視化された遠隔地や危険区域において、火災、煙、漏洩、危険行動を早期検知します。",
-  "industry.energy.deploy": "耐環境型エッジノードが現場で映像を処理し、Astelyticsの中央オペレーションセンターへアラートとテレメトリを送信します。",
-  "industry.manufacturing.overview": "工場内での勤怠や資材フローを測定しながら、機械や車両の周囲における作業員の安全を確保します。",
-  "industry.manufacturing.deploy": "オンプレミスのAstelyticsサーバーが工場の既存カメラに接続し、標準的な統合インターフェースを通じて警報や制御信号を出力します。",
-  "industry.hospitality.overview": "各施設の混雑度やサービスレベルを把握しながら、ゲストやテナントにタッチレスなアクセスを提供します。",
-  "industry.hospitality.deploy": "Astelyticsがフラッパーゲート、エレベーター、駐車場ゲートと連携し、管理ポートフォリオごとにクラウドまたはオンプレミスの管理コンソールを提供します。",
-  "industry.infrastructure.overview": "多層防御による検知と改ざん防止の証拠証跡により、外周境界、入退室ポイント、物流ハブを保護します。",
-  "industry.infrastructure.deploy": "エッジ録画の復旧機能を備えた冗長化Astelyticsアーキテクチャにより、調査用に暗号化された監査証跡をエクスポート可能です。",
+  "industry.cities.overview":
+    "何千台もの都市カメラを一元的な運用画面に統合し、オペレーターが人物、車両、インシデントを数時間ではなく数秒で特定できるようにします。",
+  "industry.cities.deploy":
+    "Astelytics VMSと分析エンジンは自治体データセンターまたはソブリンクラウドで稼働し、GIS連携の管制室や地区レベルでのエッジ処理に対応します。",
+  "industry.banking.overview":
+    "なりすまし、ディープフェイク、重複した不正口座を阻止する生体認証本人確認により、顧客のリモートオンボーディングを実現します。",
+  "industry.banking.deploy":
+    "暗号化されたテンプレートと完全な監査ログを備え、銀行独自のセキュリティ境界内にAstelytics APIおよびモバイルSDKとして導入されます。",
+  "industry.telecom.overview":
+    "合成IDや多重登録を遮断する書類・顔認証により、SIMカードやデジタルアカウントを安全に登録します。",
+  "industry.telecom.deploy":
+    "Astelytics SDKは代理店端末上でオフライン照合を実行し、接続時にオンプレミスの認証コアと同期します。",
+  "industry.retail.overview":
+    "店舗カメラを活用して匿名の来店客数、行列、滞在時間のインサイトを可視化し、人員配置、レイアウト、ロス防止を改善します。",
+  "industry.retail.deploy":
+    "各店舗のエッジ分析が集約・匿名化された指標を中央のAstelyticsダッシュボードに送信し、未加工の映像が拠点外に出ることはありません。",
+  "industry.airports.overview":
+    "生体認証搭乗により保安検査場の通過を迅速化しながら、ターミナル、エプロン、ゲートを24時間体制で保護します。",
+  "industry.airports.deploy":
+    "冗長化録画サーバーと自動フェイルオーバーを備えたマルチターミナル対応のAstelytics VMSが、既存の入退室管理システムとシームレスに統合されます。",
+  "industry.border.overview":
+    "高いスループットで旅行者と身元確認書類および要注意リストを照合し、すべての通過地点でナンバープレートやコンテナを読み取ります。",
+  "industry.border.deploy":
+    "国家インフラ向けの完全エアギャップ環境に対応したAstelytics構成で、照合処理に外部接続を必要としません。",
+  "industry.energy.overview":
+    "3Dデジタルツイン上で可視化された遠隔地や危険区域において、火災、煙、漏洩、危険行動を早期検知します。",
+  "industry.energy.deploy":
+    "耐環境型エッジノードが現場で映像を処理し、Astelyticsの中央オペレーションセンターへアラートとテレメトリを送信します。",
+  "industry.manufacturing.overview":
+    "工場内での勤怠や資材フローを測定しながら、機械や車両の周囲における作業員の安全を確保します。",
+  "industry.manufacturing.deploy":
+    "オンプレミスのAstelyticsサーバーが工場の既存カメラに接続し、標準的な統合インターフェースを通じて警報や制御信号を出力します。",
+  "industry.hospitality.overview":
+    "各施設の混雑度やサービスレベルを把握しながら、ゲストやテナントにタッチレスなアクセスを提供します。",
+  "industry.hospitality.deploy":
+    "Astelyticsがフラッパーゲート、エレベーター、駐車場ゲートと連携し、管理ポートフォリオごとにクラウドまたはオンプレミスの管理コンソールを提供します。",
+  "industry.infrastructure.overview":
+    "多層防御による検知と改ざん防止の証拠証跡により、外周境界、入退室ポイント、物流ハブを保護します。",
+  "industry.infrastructure.deploy":
+    "エッジ録画の復旧機能を備えた冗長化Astelyticsアーキテクチャにより、調査用に暗号化された監査証跡をエクスポート可能です。",
+  "technology.pillar.vms.title": "拡張性と高可用性を備えた VMS",
+  "technology.pillar.vms.text":
+    "台数制限なくカメラとサーバーを単一の画面で管理。自動フェイルオーバー、障害後のカメラ内 SD カードからの映像復旧、閉域ネットワークへのオフライン導入に対応します。",
+  "technology.pillar.vms.tag1": "オンプレミス・ハイブリッド",
+  "technology.pillar.vms.tag2": "自動フェイルオーバー",
+  "technology.pillar.vms.tag3": "物理分離ネットワーク対応",
+  "technology.pillar.streams.title": "幅広いカメラと映像ストリームに対応",
+  "technology.pillar.streams.text":
+    "ほぼすべての IP カメラや NVR に接続でき、複数 GPU によるデコードと、ウェブ・デスクトップ・モバイルアプリ内での超低遅延ライブ視聴に対応します。",
+  "technology.pillar.streams.tag1": "ONVIF・RTSP",
+  "technology.pillar.streams.tag2": "H.264 / H.265 / AV1",
+  "technology.pillar.streams.tag3": "WebRTC",
+  "technology.pillar.ai.title": "オンプレミス AI と映像検索",
+  "technology.pillar.ai.text":
+    "内蔵のローカル AI アシスタントにより、自然言語で独自の検知ルールを作成し、録画映像を検索できます。完全オフラインで動作し、独自の AI モデルにも対応します。",
+  "technology.pillar.ai.tag1": "ローカル AI アシスタント",
+  "technology.pillar.ai.tag2": "独自モデル",
+  "technology.pillar.ai.tag3": "証拠映像検索",
+  "technology.pillar.biometrics.title": "生体認証とクロスプラットフォーム SDK",
+  "technology.pillar.biometrics.text":
+    "大規模な 1:1・1:N 顔認識、パッシブ型およびアクティブ型ライブネス検知、オフラインライセンス対応のサーバー向け Linux SDK、iOS/Android 向けネイティブモバイル SDK を提供します。",
+  "technology.pillar.biometrics.tag1": "1:1・1:N 顔認識",
+  "technology.pillar.biometrics.tag2": "ライブネス検知",
+  "technology.pillar.biometrics.tag3": "Linux・モバイル SDK",
+  "technology.pillar.automation.title": "ノーコード自動化とシステム連携",
+  "technology.pillar.automation.text":
+    "ドラッグ＆ドロップで視覚的にワークフローを構築し、アラートの発報や AI によるイベント検証を実行。入退室管理、POS/ATM、インターホン、外部 API とシームレスに連携します。",
+  "technology.pillar.automation.tag1": "視覚的なワークフロー構築",
+  "technology.pillar.automation.tag2": "REST・ウェブフック",
+  "technology.pillar.automation.tag3": "入退室管理・POS",
+  "technology.pillar.security.title": "企業向けセキュリティと法令遵守",
+  "technology.pillar.security.text":
+    "マルチテナント対応のロールベースアクセス制御、ディレクトリ認証（LDAP）と 2FA、改ざん防止の透かし付き映像出力、監査ログを備え、EU の GDPR とサイバーレジリエンス法（EU CRA）に全面的に準拠します。",
+  "technology.pillar.security.tag1": "RBAC・2FA",
+  "technology.pillar.security.tag2": "改ざん防止付き出力",
+  "technology.pillar.security.tag3": "GDPR・EU CRA",
+  "technology.flow1.title": "カメラとモバイル端末",
+  "technology.flow1.text": "IP カメラとモバイル端末から映像を取り込みます。",
+  "technology.flow2.title": "AI・VMS 中核処理",
+  "technology.flow2.text": "ローカル AI と VMS の一元管理により映像ストリームを処理します。",
+  "technology.flow3.title": "映像保存とフェイルオーバー",
+  "technology.flow3.text": "自動フェイルオーバーと障害復旧に対応し、映像を録画します。",
+  "technology.flow4.title": "アラート・API・入退室管理",
+  "technology.flow4.text": "イベントをアラート、API、入退室管理システムへ振り分けます。",
+  "industry.cities.banner.tag": "VMS · GIS",
+  "industry.cities.banner.status": "UVP-01 · 市全域 GIS・再識別",
+  "industry.cities.banner.metric1": "遅延 < 120ms",
+  "industry.cities.banner.metric2": "映像配信数 10K+",
+  "industry.banking.banner.tag": "eKYC · SDK",
+  "industry.banking.banner.status": "NIST 評価上位 · eKYC・ライブネス検知",
+  "industry.banking.banner.metric1": "1:1 照合 < 0.3s",
+  "industry.banking.banner.metric2": "ISO 30107-3",
+  "industry.telecom.banner.tag": "OCR · ライブネス検知",
+  "industry.telecom.banner.status": "電子本人確認 · SIM 利用登録",
+  "industry.telecom.banner.metric1": "利用登録 < 60s",
+  "industry.telecom.banner.metric2": "OCR 対応書類 200+",
+  "industry.retail.banner.tag": "密度分布",
+  "industry.retail.banner.status": "来店者数 · 待ち行列分析",
+  "industry.retail.banner.metric1": "計数精度 98%",
+  "industry.retail.banner.metric2": "区域別・即時分析",
+  "industry.airports.banner.tag": "eGATE · AI",
+  "industry.airports.banner.status": "生体認証 eGATE · 旅客動線",
+  "industry.airports.banner.metric1": "通過 < 8s",
+  "industry.airports.banner.metric2": "1:N 検索 < 0.5s",
+  "industry.border.banner.tag": "ANPR · 1:N",
+  "industry.border.banner.status": "複数文字体系対応 ANPR · 国境検問所",
+  "industry.border.banner.metric1": "車両番号読取率 99%",
+  "industry.border.banner.metric2": "複数車線対応",
+  "industry.energy.banner.tag": "熱画像 · 3D",
+  "industry.energy.banner.status": "3D デジタルツイン · 熱画像 HSE",
+  "industry.energy.banner.metric1": "外周監視 24/7",
+  "industry.energy.banner.metric2": "警報 < 2s",
+  "industry.manufacturing.banner.tag": "HSE · PPE",
+  "industry.manufacturing.banner.status": "PPE 着用遵守 · 安全区域",
+  "industry.manufacturing.banner.metric1": "PPE 分類数 12",
+  "industry.manufacturing.banner.metric2": "警報 < 1s",
+  "industry.hospitality.banner.tag": "入退室管理 · LPR",
+  "industry.hospitality.banner.status": "非接触入退室 · 在室状況",
+  "industry.hospitality.banner.metric1": "入場 < 1s",
+  "industry.hospitality.banner.metric2": "ISO 30107-3",
+  "industry.infrastructure.banner.tag": "外周監視",
+  "industry.infrastructure.banner.status": "多層外周監視 · LiDAR",
+  "industry.infrastructure.banner.metric1": "検知 < 1s",
+  "industry.infrastructure.banner.metric2": "稼働率 99.9%",
 };
