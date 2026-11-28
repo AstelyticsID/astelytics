@@ -1,4 +1,4 @@
-import type { LocaleMessages } from './en';
+import type { LocaleMessages } from "./en";
 
 export const tr: LocaleMessages = {
   "language.select": "Dil seçin",
@@ -21,7 +21,8 @@ export const tr: LocaleMessages = {
   "footer.copyright": "© {year} Astelytics LLC. Tüm hakları saklıdır. Tiflis, Gürcistan’da tescillidir.",
   "hero.pill": "Birleşik Görsel Platform · Yapay Zekâ Analitiği · Biyometri · Digital Twin",
   "hero.title": "Birleşik Görsel Zekâ Platformu",
-  "hero.subtitle": "Kuzey ve Güney Amerika, Avrupa, Orta Doğu ve Kuzey Afrika, Asya ve Afrika genelinde gerçek zamanlı yapay zekâ destekli video analitiğini, NIST değerlendirmelerinde üst sıralardaki yüz biyometrisini, Visual LLM, Digital Twin ve yeni nesil VMS ile birleştirir.",
+  "hero.subtitle":
+    "Kuzey ve Güney Amerika, Avrupa, Orta Doğu ve Kuzey Afrika, Asya ve Afrika genelinde gerçek zamanlı yapay zekâ destekli video analitiğini, NIST değerlendirmelerinde üst sıralardaki yüz biyometrisini, Visual LLM, Digital Twin ve yeni nesil VMS ile birleştirir.",
   "hero.request": "Kurumsal Demo Talep Edin",
   "hero.explore": "Çözümleri Keşfedin",
   "hero.demo": "PLATFORM TANITIMI",
@@ -42,7 +43,8 @@ export const tr: LocaleMessages = {
   "section.contact.title": "Kurumsal demo talep edin.",
   "solution.uvp.label": "Birleşik Platform",
   "solution.uvp.heading": "Birleşik Görsel Platform",
-  "solution.uvp.desc": "Yeni nesil VMS, gerçek zamanlı yapay zekâ analitiği, Visual LLM, Digital Twin ve PSIM / SCADA çözümlerini birleştiren hepsi bir arada görsel zekâ.",
+  "solution.uvp.desc":
+    "Yeni nesil VMS, gerçek zamanlı yapay zekâ analitiği, Visual LLM, Digital Twin ve PSIM / SCADA çözümlerini birleştiren hepsi bir arada görsel zekâ.",
   "solution.uvp.item1": "Çoklu kamera izleme ve eşzamanlı VMS kayıttan oynatma",
   "solution.uvp.item2": "Gerçek zamanlı yapay zekâ analitiği, izleme listeleri ve LPR/ANPR",
   "solution.uvp.item3": "Visual LLM ile doğal dilde video kaydı arama",
@@ -50,7 +52,8 @@ export const tr: LocaleMessages = {
   "solution.uvp.item5": "PSIM / SCADA ile sistemler arası otomasyon",
   "solution.city.label": "Güvenli Şehir",
   "solution.city.heading": "Güvenli Şehir ve Kamu Güvenliği",
-  "solution.city.desc": "Belediyeler ve kritik tesisler için gerçek zamanlı yüz tanıma, çok alfabeli LPR/ANPR ve davranış tabanlı güvenlik analitiği.",
+  "solution.city.desc":
+    "Belediyeler ve kritik tesisler için gerçek zamanlı yüz tanıma, çok alfabeli LPR/ANPR ve davranış tabanlı güvenlik analitiği.",
   "solution.city.item1": "Gerçek zamanlı izleme listesi eşleştirmesi ve kameralar arası yeniden kimliklendirme",
   "solution.city.item2": "Çok alfabeli LPR/ANPR ve araç sınıflandırma",
   "solution.city.item3": "Güvenlik uyarıları: kavga, yere düşen kişi, kısıtlı bölge",
@@ -58,7 +61,8 @@ export const tr: LocaleMessages = {
   "solution.city.item5": "Kurum içi ve uç GPU kurulumu",
   "solution.bank.label": "Bankacılık ve eKYC",
   "solution.bank.heading": "Bankacılık ve eKYC",
-  "solution.bank.desc": "Biyometrik canlılık, 1:1/1:N yüz eşleştirme ve kimlik belgesi doğrulama ile güvenli dijital müşteri edinimi.",
+  "solution.bank.desc":
+    "Biyometrik canlılık, 1:1/1:N yüz eşleştirme ve kimlik belgesi doğrulama ile güvenli dijital müşteri edinimi.",
   "solution.bank.item1": "Tek çekimle ve aktif canlılık tespiti",
   "solution.bank.item2": "1:1 yüz doğrulama ve 1:N kimlik tespiti",
   "solution.bank.item3": "Yapay sahte içerik ve biyometrik aldatma saldırılarına karşı koruma",
@@ -66,7 +70,8 @@ export const tr: LocaleMessages = {
   "solution.bank.item5": "Bir saniyeden kısa sürede doğrulama (< 1 sn)",
   "solution.retail.label": "Perakende ve Kurumsal İşletmeler",
   "solution.retail.heading": "Perakende ve Kurumsal İşletmeler",
-  "solution.retail.desc": "Ziyaretçi trafiği, ısı haritaları, kuyruk takibi, demografik veriler ve iş yeri güvenliği için gerçek zamanlı yapay zekâ destekli video analitiği.",
+  "solution.retail.desc":
+    "Ziyaretçi trafiği, ısı haritaları, kuyruk takibi, demografik veriler ve iş yeri güvenliği için gerçek zamanlı yapay zekâ destekli video analitiği.",
   "solution.retail.item1": "Isı haritaları ve kalış süresi",
   "solution.retail.item2": "Kişi sayımı ve yoğun saat tahmini",
   "solution.retail.item3": "Kuyruk takibi ve uyarılar",
@@ -74,7 +79,8 @@ export const tr: LocaleMessages = {
   "solution.retail.item5": "Çok lokasyonlu perakende ve güvenlik analitiği",
   "solution.traffic.label": "Trafik Kontrolü",
   "solution.traffic.heading": "Trafik Kontrolü ve Akıllı Ulaşım Sistemleri Analitiği",
-  "solution.traffic.desc": "Otomatik trafik güvenliği denetimi, çok alfabeli LPR/ANPR, araç sınıflandırma ve gerçek zamanlı trafik sıkışıklığı analitiği.",
+  "solution.traffic.desc":
+    "Otomatik trafik güvenliği denetimi, çok alfabeli LPR/ANPR, araç sınıflandırma ve gerçek zamanlı trafik sıkışıklığı analitiği.",
   "solution.traffic.item1": "Hız aşımı ve yüksek hızdaki ihlallerin tespiti",
   "solution.traffic.item2": "Ters yönde sürüş ve şerit ihlali uyarıları",
   "solution.traffic.item3": "Hatalı park ve duran araç takibi",
@@ -86,13 +92,17 @@ export const tr: LocaleMessages = {
   "cta.traffic": "Trafik Kontrol Raporunu Açın",
   "cta.nist": "NIST FRTE Değerlendirmelerinde Üst Düzey Doğruluk",
   "technology.ingestion.title": "Evrensel Video ve Kamera Verisi Alımı",
-  "technology.ingestion.text": "Mevcut IP kameralar, RTSP/ONVIF akışları ve kurumsal VMS platformlarıyla sorunsuz entegrasyon.",
+  "technology.ingestion.text":
+    "Mevcut IP kameralar, RTSP/ONVIF akışları ve kurumsal VMS platformlarıyla sorunsuz entegrasyon.",
   "technology.deployment.title": "Esnek Kurulum: Kurum İçi ve Bulut",
-  "technology.deployment.text": "Tam veri egemenliğiyle yerel GPU sunucularında, uç cihazlarda veya özel bulut ortamlarında çalıştırın.",
+  "technology.deployment.text":
+    "Tam veri egemenliğiyle yerel GPU sunucularında, uç cihazlarda veya özel bulut ortamlarında çalıştırın.",
   "technology.developer.title": "Geliştiriciler İçin Hazır API’ler ve Mobil SDK",
-  "technology.developer.text": "Bankacılık ve kurumsal uygulamalara hızlı entegrasyon için REST/gRPC API’leri, web kancaları ve yerel Android/iOS biyometrik SDK’ları.",
+  "technology.developer.text":
+    "Bankacılık ve kurumsal uygulamalara hızlı entegrasyon için REST/gRPC API’leri, web kancaları ve yerel Android/iOS biyometrik SDK’ları.",
   "technology.security.title": "Kurumsal Güvenlik ve Ölçeklenebilirlik",
-  "technology.security.text": "Rol tabanlı erişim kontrolü, şifreli biyometrik şablonlar ve tek tesisten şehir geneline yatay ölçeklenebilirlik sunan, GDPR ilkeleriyle uyumlu mimari.",
+  "technology.security.text":
+    "Rol tabanlı erişim kontrolü, şifreli biyometrik şablonlar ve tek tesisten şehir geneline yatay ölçeklenebilirlik sunan, GDPR ilkeleriyle uyumlu mimari.",
   "industry.cities": "Güvenli Şehirler ve Belediyeler",
   "industry.banking": "Bankacılık ve Finansal Teknoloji",
   "industry.telecom": "Telekomünikasyon ve Dijital Kimlik",
@@ -104,13 +114,17 @@ export const tr: LocaleMessages = {
   "industry.hospitality": "Akıllı Konaklama ve Ticari Gayrimenkul",
   "industry.infrastructure": "Kritik Altyapı",
   "useCase.safety.title": "Kamu Güvenliği, VMS ve Olay Tespiti",
-  "useCase.safety.text": "Gerçek zamanlı yüz tanıma, önemli kişi ve izleme listesi uyarıları, kavga ve saldırganlık tespiti, yere düşen kişi uyarıları ve kameralar arası yeniden kimliklendirme ile merkezi VMS izleme.",
+  "useCase.safety.text":
+    "Gerçek zamanlı yüz tanıma, önemli kişi ve izleme listesi uyarıları, kavga ve saldırganlık tespiti, yere düşen kişi uyarıları ve kameralar arası yeniden kimliklendirme ile merkezi VMS izleme.",
   "useCase.traffic.title": "Akıllı Trafik ve LPR/ANPR Analitiği",
-  "useCase.traffic.text": "Çok alfabeli plaka tanıma (Latin, Arap, Kiril ve Asya yazı sistemleri), araç markası/modeli/rengi sınıflandırma, hız ve şerit analitiği, otomatik erişim kontrolü.",
+  "useCase.traffic.text":
+    "Çok alfabeli plaka tanıma (Latin, Arap, Kiril ve Asya yazı sistemleri), araç markası/modeli/rengi sınıflandırma, hız ve şerit analitiği, otomatik erişim kontrolü.",
   "useCase.ekyc.title": "Dijital Müşteri Edinimi, eKYC ve Yapay Sahte İçeriklere Karşı Koruma",
-  "useCase.ekyc.text": "Pasif/aktif canlılık, bir saniyeden kısa sürede 1:1 ve 1:N yüz eşleştirme, belgelerde optik karakter tanıma ve yapay sahte içerikler ile tekrar oynatma saldırılarına karşı koruma.",
+  "useCase.ekyc.text":
+    "Pasif/aktif canlılık, bir saniyeden kısa sürede 1:1 ve 1:N yüz eşleştirme, belgelerde optik karakter tanıma ve yapay sahte içerikler ile tekrar oynatma saldırılarına karşı koruma.",
   "useCase.retail.title": "Perakende, Endüstriyel Sağlık-Güvenlik-Çevre ve Alan Analitiği",
-  "useCase.retail.text": "Ziyaretçi sayımı, kuyruk takibi, ısı haritaları, yoğun saat tahmini, anonim cinsiyet/yaş demografisi ve iş yeri kurallarının denetimi: cep telefonu kullanımı ve güvenlik uyumu.",
+  "useCase.retail.text":
+    "Ziyaretçi sayımı, kuyruk takibi, ısı haritaları, yoğun saat tahmini, anonim cinsiyet/yaş demografisi ve iş yeri kurallarının denetimi: cep telefonu kullanımı ve güvenlik uyumu.",
   "form.aria": "Kurumsal demo talebi",
   "form.fullName": "Ad Soyad",
   "form.fullNamePlaceholder": "Örn. Deniz Yılmaz",
@@ -125,17 +139,20 @@ export const tr: LocaleMessages = {
   "form.invalidEmail": "Geçersiz e-posta",
   "form.consentBefore": "Şu metni kabul ediyorum:",
   "form.consentLink": "Gizlilik Politikası ve GDPR Bildirimi",
-  "form.consentAfter": "ve Astelytics LLC’nin bu talebi yanıtlamak üzere başvuru bilgilerimi işlemesine izin veriyorum.",
+  "form.consentAfter":
+    "ve Astelytics LLC’nin bu talebi yanıtlamak üzere başvuru bilgilerimi işlemesine izin veriyorum.",
   "form.consentRequired": "Lütfen Gizlilik Politikası ve GDPR Bildirimi’ni kabul edin.",
   "form.turnstileRequired": "Lütfen istenmeyen ileti doğrulamasını tamamlayın.",
-  "form.turnstileFailed": "İstenmeyen ileti doğrulaması yüklenemedi. Yeniden denemek için sayfayı yenileyin veya info@astelytics.com adresine yazın.",
+  "form.turnstileFailed":
+    "İstenmeyen ileti doğrulaması yüklenemedi. Yeniden denemek için sayfayı yenileyin veya info@astelytics.com adresine yazın.",
   "form.send": "Gönder",
   "form.sending": "Gönderiliyor…",
   "form.failure": "Talebiniz kaydedilemedi. Lütfen yeniden deneyin veya şu adrese e-posta gönderin:",
   "form.toastTitle": "Demo talebiniz alındı",
   "form.toastBody": "Talebiniz kurumsal çözümler ekibimize iletilmek üzere kaydedildi.",
   "form.doneTitle": "Demo talebiniz alındı",
-  "form.doneBody": "Teşekkür ederiz. Kurumsal çözümler ekibimiz talebinizi kaydetti ve 24 saat içinde sizinle iletişime geçecek.",
+  "form.doneBody":
+    "Teşekkür ederiz. Kurumsal çözümler ekibimiz talebinizi kaydetti ve 24 saat içinde sizinle iletişime geçecek.",
   "form.urgent": "Acil durumlar için e-posta adresi:",
   "form.another": "Yeni bir talep gönderin",
   "trust.gdpr": "GDPR ile uyumlu ilkeler",
@@ -144,13 +161,20 @@ export const tr: LocaleMessages = {
   "trust.privacy": "Gizlilik ve GDPR",
   "face.kicker": "BİYOMETRİK MOTOR · ETKİLEŞİMLİ TEST ORTAMI",
   "face.title": "Astelytics Yüz Tanıma’yı canlı deneyin.",
-  "face.subtitle": "Gerçek zamanlı tespit, 1:1/1:N eşleştirme, canlılık ve yüz özelliklerini değerlendirmek için bir portre yükleyin veya kameranızı kullanın.",
-  "face.subtitle.detection": "Bir portre veya kalabalık sahnesi yükleyin ya da kameranızla yüzleri gerçek zamanlı tespit edin.",
-  "face.subtitle.verification": "Kimliği doğrulamak için iki fotoğrafı (1:1) — örneğin selfie ve pasaport — karşılaştırın.",
-  "face.subtitle.recognition": "Bir referans portresi yükleyin ve canlı gerçek zamanlı tanıma için web kameranızı başlatın.",
-  "face.subtitle.search": "Bir sorgu yüzü yükleyin veya galeri veritabanında 1:N eşleşme aramak için kameranızı kullanın.",
-  "face.subtitle.liveness": "Pasif canlılık tespiti ve fotoğraf veya ekranla sahtecilik testleri için web kameranızı kullanın.",
-  "face.subtitle.attributes": "Yaş, cinsiyet, duygular ve yüz özelliklerini analiz etmek için portre yükleyin veya kameranızı kullanın.",
+  "face.subtitle":
+    "Gerçek zamanlı tespit, 1:1/1:N eşleştirme, canlılık ve yüz özelliklerini değerlendirmek için bir portre yükleyin veya kameranızı kullanın.",
+  "face.subtitle.detection":
+    "Bir portre veya kalabalık sahnesi yükleyin ya da kameranızla yüzleri gerçek zamanlı tespit edin.",
+  "face.subtitle.verification":
+    "Kimliği doğrulamak için iki fotoğrafı (1:1) — örneğin selfie ve pasaport — karşılaştırın.",
+  "face.subtitle.recognition":
+    "Bir referans portresi yükleyin ve canlı gerçek zamanlı tanıma için web kameranızı başlatın.",
+  "face.subtitle.search":
+    "Bir sorgu yüzü yükleyin veya galeri veritabanında 1:N eşleşme aramak için kameranızı kullanın.",
+  "face.subtitle.liveness":
+    "Pasif canlılık tespiti ve fotoğraf veya ekranla sahtecilik testleri için web kameranızı kullanın.",
+  "face.subtitle.attributes":
+    "Yaş, cinsiyet, duygular ve yüz özelliklerini analiz etmek için portre yükleyin veya kameranızı kullanın.",
   "face.subtitle.dashboard": "Canlı oturum ölçümlerini, tanıma geçmişini ve API performans günlüklerini inceleyin.",
   "face.subtitle.mobile": "Android’de cihaz içi biyometrik doğrulama, eKYC kaydı ve aktif canlılığı keşfedin.",
   "face.api": "API TEST ORTAMI HAZIR",
@@ -159,24 +183,31 @@ export const tr: LocaleMessages = {
   "face.mobileLink": "Cihaz üzerinde test mi gerekiyor? Mobil SDK Demosuna (Android APK) geçin →",
   "mobile.kicker": "MOBİL BİYOMETRİ SDK’SI",
   "mobile.title": "Astelytics Mobil SDK Demosu",
-  "mobile.subtitle": "Kurumsal yüz tanıma, 1:1/1:N eşleştirme ve pasif canlılık tespitini doğrudan Android akıllı telefonunuzda deneyimleyin.",
+  "mobile.subtitle":
+    "Kurumsal yüz tanıma, 1:1/1:N eşleştirme ve pasif canlılık tespitini doğrudan Android akıllı telefonunuzda deneyimleyin.",
   "mobile.scenariosAria": "Mobil SDK demo senaryoları",
   "mobile.testLabel": "TEST EDEBİLECEĞİNİZ ÖZELLİKLER",
-  "mobile.included": "Ayrıca yüz tespiti, doğrulama (1:1), tanıma (1:N), yüz özellikleri ve canlılık tespitini doğrudan test etmek için SDK Laboratuvarı da dahildir.",
+  "mobile.included":
+    "Ayrıca yüz tespiti, doğrulama (1:1), tanıma (1:N), yüz özellikleri ve canlılık tespitini doğrudan test etmek için SDK Laboratuvarı da dahildir.",
   "mobile.bank.title": "Bankacılık — Güvenli Biyometrik Deneyim",
-  "mobile.bank.subtitle": "Yüz tanımanın bankacılık kaydını, kimlik doğrulamayı ve güvenli işlem yetkilendirmesini nasıl destekleyebileceğini keşfedin.",
+  "mobile.bank.subtitle":
+    "Yüz tanımanın bankacılık kaydını, kimlik doğrulamayı ve güvenli işlem yetkilendirmesini nasıl destekleyebileceğini keşfedin.",
   "mobile.bank.registration.title": "Müşteri Kaydı",
-  "mobile.bank.registration.text": "Kimlik belgesi ve özçekim alımı içeren bir bankacılık müşteri edinim sürecini deneyin.",
+  "mobile.bank.registration.text":
+    "Kimlik belgesi ve özçekim alımı içeren bir bankacılık müşteri edinim sürecini deneyin.",
   "mobile.bank.verification.title": "Yüz Doğrulama (1:1)",
   "mobile.bank.verification.text": "Canlı özçekimi referans yüzle karşılaştırın.",
   "mobile.bank.liveness.title": "Canlılık Tespiti",
-  "mobile.bank.liveness.text": "Alınan yüz görüntüsünün biyometrik canlılık doğrulamasını geçip geçmediğini kontrol edin.",
+  "mobile.bank.liveness.text":
+    "Alınan yüz görüntüsünün biyometrik canlılık doğrulamasını geçip geçmediğini kontrol edin.",
   "mobile.bank.transaction.title": "İşlem Onayı",
   "mobile.bank.transaction.text": "Demo banka havalesinin biyometrik kimlik doğrulamayla onaylanmasını test edin.",
   "mobile.government.title": "Dijital Kamu Hizmetleri — Dijital Kimlik Doğrulama",
-  "mobile.government.subtitle": "Biyometrik kimlik tespitinin kamu portallarına erişimi nasıl kolaylaştırabileceğini ve güvenli dijital kamu hizmetlerini nasıl destekleyebileceğini deneyimleyin.",
+  "mobile.government.subtitle":
+    "Biyometrik kimlik tespitinin kamu portallarına erişimi nasıl kolaylaştırabileceğini ve güvenli dijital kamu hizmetlerini nasıl destekleyebileceğini deneyimleyin.",
   "mobile.government.identification.title": "Vatandaş Kimlik Tespiti (1:N)",
-  "mobile.government.identification.text": "Bir vatandaşın kimliğini kayıtlı demo veri tabanıyla karşılaştırarak tespit edin.",
+  "mobile.government.identification.text":
+    "Bir vatandaşın kimliğini kayıtlı demo veri tabanıyla karşılaştırarak tespit edin.",
   "mobile.government.login.title": "Biyometrik Giriş",
   "mobile.government.login.text": "Demo dijital kamu hesabına biyometrik erişimi test edin.",
   "mobile.government.liveness.title": "Canlılık Tespiti",
@@ -184,15 +215,20 @@ export const tr: LocaleMessages = {
   "mobile.government.approval.title": "Başvuru Onayı",
   "mobile.government.approval.text": "Demo kamu hizmeti onay iş akışında kimlik doğrulayın.",
   "mobile.investigation.title": "Kolluk Kuvvetleri — Akıllı Soruşturma Araçları",
-  "mobile.investigation.subtitle": "Astelytics yüz tanıma teknolojisiyle desteklenen kontrollü kolluk kuvveti demo senaryolarında biyometrik soruşturma olanaklarını keşfedin.",
+  "mobile.investigation.subtitle":
+    "Astelytics yüz tanıma teknolojisiyle desteklenen kontrollü kolluk kuvveti demo senaryolarında biyometrik soruşturma olanaklarını keşfedin.",
   "mobile.investigation.wanted.title": "Canlı Arananlar Listesi",
-  "mobile.investigation.wanted.text": "Akıllı telefon kamerasını kullanarak bir yüzü 1:N yüz tanımayla kayıtlı demo arananlar listesiyle karşılaştırın.",
+  "mobile.investigation.wanted.text":
+    "Akıllı telefon kamerasını kullanarak bir yüzü 1:N yüz tanımayla kayıtlı demo arananlar listesiyle karşılaştırın.",
   "mobile.investigation.history.title": "Geçmiş Kayıtlarda Yüz Arama",
-  "mobile.investigation.history.text": "Güzergâh haritasında gösterilen geçmiş kamera tespitlerine ait demo kayıtlarını inceleyin.",
+  "mobile.investigation.history.text":
+    "Güzergâh haritasında gösterilen geçmiş kamera tespitlerine ait demo kayıtlarını inceleyin.",
   "mobile.investigation.attributes.title": "Özelliklere Göre Arama",
-  "mobile.investigation.attributes.text": "Kayıtlı yüzleri yaş, algılanan cinsiyet, sakal/bıyık, gözlük, saç özellikleri ve başlık gibi SDK tarafından tahmin edilen özelliklerle filtreleyin.",
+  "mobile.investigation.attributes.text":
+    "Kayıtlı yüzleri yaş, algılanan cinsiyet, sakal/bıyık, gözlük, saç özellikleri ve başlık gibi SDK tarafından tahmin edilen özelliklerle filtreleyin.",
   "mobile.tryTitle": "Astelytics ID v1.1.0 Sürümünü Android’de Deneyin",
-  "mobile.tryText": "Astelytics Mobil Demo uygulamasını indirin ve biyometrik tanımayı doğrudan Android akıllı telefonunuzda deneyimleyin.",
+  "mobile.tryText":
+    "Astelytics Mobil Demo uygulamasını indirin ve biyometrik tanımayı doğrudan Android akıllı telefonunuzda deneyimleyin.",
   "mobile.android": "Android 8.0 veya üzeri",
   "mobile.release": "Doğrudan Dağıtım (APK)",
   "mobile.onDevice": "Cihaz üzerinde biyometrik işleme",
@@ -201,29 +237,43 @@ export const tr: LocaleMessages = {
   "privacy.back": "Astelytics’e Dön",
   "privacy.title": "Gizlilik Politikası ve GDPR Bildirimi",
   "privacy.updated": "Astelytics LLC · Tiflis, Gürcistan · Güncelleme: 21 Kasım 2026",
-  "privacy.intro": "Bu bildirim mevcut demo web sitesini açıklar. Kurumsal gizlilik yükümlülükleri kuruluma, işleme amacına ve yürürlükteki hukuka bağlıdır; bu bildirim yasal uyumluluk belgesi değildir.",
+  "privacy.intro":
+    "Bu bildirim mevcut demo web sitesini açıklar. Kurumsal gizlilik yükümlülükleri kuruluma, işleme amacına ve yürürlükteki hukuka bağlıdır; bu bildirim yasal uyumluluk belgesi değildir.",
   "privacy.1.title": "1. Web portreleri ve biyometrik değerlendirme",
-  "privacy.1.text1": "Harici hizmete bağlı olmayan Web Arayüzü Demosu, gerçek biyometrik çıkarım yerine yerel olarak örnek kontroller çalıştırır. Portreler, web kamerasından alınan kareler ve sonuçlar, siz kaldırana veya sayfadan ayrılana kadar tarayıcı belleğinde kalır. Kalıcı tarayıcı depolamasına veya uygulamanın veri tabanına yazılmaz, bir galeriye kaydedilmez ya da bu web demosu tarafından model eğitimi için kullanılmaz. Web kamerası akışları çekimde, kapatıldığında veya çalışma alanından ayrılınca durur.",
-  "privacy.1.text2": "Harici bir yüz hizmeti bağlanırsa Analizi Çalıştır seçeneği, seçtiğiniz portreyi HTTPS sunucu vekilimiz üzerinden o hizmete gönderir. Vekil, Cache-Control: no-store kullanır; görüntü içeriklerini kasıtlı olarak kalıcı saklamaz veya günlüğe kaydetmez. Görüntüler ve sonuçlar temizlenene kadar çalışma alanında görünür kalır; kontrol sonrasında hemen silinmez. Bağlanan sağlayıcı bu görüntüleri aldığından, gerçek kişisel veriler kullanılmadan önce sağlayıcının kimliği, işleme konumu, saklama ve eğitim koşulları teyit edilmelidir. Henüz yapılandırılmamış bir hizmetin hiç veri saklamayacağını taahhüt edemeyiz.",
+  "privacy.1.text1":
+    "Harici hizmete bağlı olmayan Web Arayüzü Demosu, gerçek biyometrik çıkarım yerine yerel olarak örnek kontroller çalıştırır. Portreler, web kamerasından alınan kareler ve sonuçlar, siz kaldırana veya sayfadan ayrılana kadar tarayıcı belleğinde kalır. Kalıcı tarayıcı depolamasına veya uygulamanın veri tabanına yazılmaz, bir galeriye kaydedilmez ya da bu web demosu tarafından model eğitimi için kullanılmaz. Web kamerası akışları çekimde, kapatıldığında veya çalışma alanından ayrılınca durur.",
+  "privacy.1.text2":
+    "Harici bir yüz hizmeti bağlanırsa Analizi Çalıştır seçeneği, seçtiğiniz portreyi HTTPS sunucu vekilimiz üzerinden o hizmete gönderir. Vekil, Cache-Control: no-store kullanır; görüntü içeriklerini kasıtlı olarak kalıcı saklamaz veya günlüğe kaydetmez. Görüntüler ve sonuçlar temizlenene kadar çalışma alanında görünür kalır; kontrol sonrasında hemen silinmez. Bağlanan sağlayıcı bu görüntüleri aldığından, gerçek kişisel veriler kullanılmadan önce sağlayıcının kimliği, işleme konumu, saklama ve eğitim koşulları teyit edilmelidir. Henüz yapılandırılmamış bir hizmetin hiç veri saklamayacağını taahhüt edemeyiz.",
   "privacy.2.title": "2. Mobil SDK ve kurumsal veri egemenliği",
-  "privacy.2.text1": "Android SDK, cihaz üzerinde biyometrik değerlendirme amacıyla sunulur. Bu web sitesi APK’dan portre almaz. Uygulamanın izinleri, ağ davranışı ve saklama uygulamaları yayımlanan sürümüyle birlikte incelenmelidir; bu web sitesi tek başına bu uygulamaları ortaya koymaz. APK indirmesi, indirme taleplerini kendi gizlilik koşulları kapsamında alan GitHub üzerinde barındırılır.",
-  "privacy.2.text2": "Kurum içi, özel bulut ve ağdan fiziksel olarak yalıtılmış kurumsal kurulum seçenekleri, video akışları ve biyometrik şablonlar üzerinde müşteri kontrolünü destekler. Mimari; AB GDPR kapsamındaki hukuka uygunluk, veri minimizasyonu, amaçla sınırlılık ve saklama süresiyle sınırlılık ilkelerini, ayrıca Orta Doğu ve Kuzey Afrika’daki geçerli PDPL yasaları gibi bölgesel çerçeveleri destekleyebilir. Uyumluluk, kuruluma özel hukuki dayanaklar, güvenceler, sözleşmeler ve saklama kararları gerektirir; biyometrik işleme ek korumalar gerektirebilir.",
+  "privacy.2.text1":
+    "Android SDK, cihaz üzerinde biyometrik değerlendirme amacıyla sunulur. Bu web sitesi APK’dan portre almaz. Uygulamanın izinleri, ağ davranışı ve saklama uygulamaları yayımlanan sürümüyle birlikte incelenmelidir; bu web sitesi tek başına bu uygulamaları ortaya koymaz. APK indirmesi, indirme taleplerini kendi gizlilik koşulları kapsamında alan GitHub üzerinde barındırılır.",
+  "privacy.2.text2":
+    "Kurum içi, özel bulut ve ağdan fiziksel olarak yalıtılmış kurumsal kurulum seçenekleri, video akışları ve biyometrik şablonlar üzerinde müşteri kontrolünü destekler. Mimari; AB GDPR kapsamındaki hukuka uygunluk, veri minimizasyonu, amaçla sınırlılık ve saklama süresiyle sınırlılık ilkelerini, ayrıca Orta Doğu ve Kuzey Afrika’daki geçerli PDPL yasaları gibi bölgesel çerçeveleri destekleyebilir. Uyumluluk, kuruluma özel hukuki dayanaklar, güvenceler, sözleşmeler ve saklama kararları gerektirir; biyometrik işleme ek korumalar gerektirebilir.",
   "privacy.3.title": "3. İletişim talepleri ve rıza",
-  "privacy.3.text1": "Tiflis, Gürcistan merkezli Astelytics LLC; ad soyad, e-posta, şirket, bölge ve isteğe bağlı mesajdan oluşan talep bilgilerinin veri sorumlusudur. Rıza verip gönderdiğinizde, işletmeler arası talebinizi yanıtlamak için başvurunuzu ve tarihli rıza kaydını saklarız. Talep verileri satılmaz veya ilgisiz pazarlama amaçlarıyla kullanılmaz. Yönetilen barındırma sağlayıcımız Lovable Cloud bu verileri bizim adımıza işler ve saklar; acil e-posta gönderimi ayrıca sizin ve bizim e-posta sağlayıcılarımızı da kapsar.",
-  "privacy.3.text2": "Talepleri yalnızca talebin ele alınması ve geçerli yasal yükümlülükler için gerekli süre boyunca saklarız. Uygun olduğu ölçüde erişim, düzeltme, silme, kısıtlama veya taşınabilirlik talep etmek, işlemeye itiraz etmek ya da rızanızı geri çekmek için info@astelytics.com adresine yazın. Rızanın geri çekilmesi önceki hukuka uygun işlemeyi etkilemez. İlgili denetim makamına şikâyette bulunabilirsiniz. Talep mesajında hassas biyometrik bilgiler göndermekten kaçının.",
+  "privacy.3.text1":
+    "Tiflis, Gürcistan merkezli Astelytics LLC; ad soyad, e-posta, şirket, bölge ve isteğe bağlı mesajdan oluşan talep bilgilerinin veri sorumlusudur. Rıza verip gönderdiğinizde, işletmeler arası talebinizi yanıtlamak için başvurunuzu ve tarihli rıza kaydını saklarız. Talep verileri satılmaz veya ilgisiz pazarlama amaçlarıyla kullanılmaz. Yönetilen barındırma sağlayıcımız Lovable Cloud bu verileri bizim adımıza işler ve saklar; acil e-posta gönderimi ayrıca sizin ve bizim e-posta sağlayıcılarımızı da kapsar.",
+  "privacy.3.text2":
+    "Talepleri yalnızca talebin ele alınması ve geçerli yasal yükümlülükler için gerekli süre boyunca saklarız. Uygun olduğu ölçüde erişim, düzeltme, silme, kısıtlama veya taşınabilirlik talep etmek, işlemeye itiraz etmek ya da rızanızı geri çekmek için info@astelytics.com adresine yazın. Rızanın geri çekilmesi önceki hukuka uygun işlemeyi etkilemez. İlgili denetim makamına şikâyette bulunabilirsiniz. Talep mesajında hassas biyometrik bilgiler göndermekten kaçının.",
   "privacy.4.title": "4. Güvenlik ve kötüye kullanımın önlenmesi",
-  "privacy.4.text1": "Yayımlanan sitedeki istekler HTTPS kullanır. Girdileri doğrular, gizli istenmeyen ileti tuzakları ve asgari tamamlama süresi kontrolü kullanırız; iletişim formuna (her ağ adresi için on dakikada üç gönderim) ve yüz vekiline sunucu bazında, imkânlar ölçüsünde hız sınırları uygularız. Geçici sayaçlar sıfırlanabilir ve sunucular arasında paylaşılmaz. İsteğe bağlı Cloudflare Turnstile yapılandırıldığında, Cloudflare gizlilik politikası kapsamında kötüye kullanımı değerlendirmek için doğrulama belirteci, ağ adresi ve tarayıcı/cihaz sinyalleri alır. Yapılandırılmadığında Turnstile betiği yüklenmez. Kötüye kullanımı önlemeye yönelik ağ tanımlayıcıları, doğrulama ve bellekteki geçici sayaçlar için kullanılır; taleple birlikte kaydedilmez. Hiçbir önlem mutlak güvenlik garantisi değildir.",
+  "privacy.4.text1":
+    "Yayımlanan sitedeki istekler HTTPS kullanır. Girdileri doğrular, gizli istenmeyen ileti tuzakları ve asgari tamamlama süresi kontrolü kullanırız; iletişim formuna (her ağ adresi için on dakikada üç gönderim) ve yüz vekiline sunucu bazında, imkânlar ölçüsünde hız sınırları uygularız. Geçici sayaçlar sıfırlanabilir ve sunucular arasında paylaşılmaz. İsteğe bağlı Cloudflare Turnstile yapılandırıldığında, Cloudflare gizlilik politikası kapsamında kötüye kullanımı değerlendirmek için doğrulama belirteci, ağ adresi ve tarayıcı/cihaz sinyalleri alır. Yapılandırılmadığında Turnstile betiği yüklenmez. Kötüye kullanımı önlemeye yönelik ağ tanımlayıcıları, doğrulama ve bellekteki geçici sayaçlar için kullanılır; taleple birlikte kaydedilmez. Hiçbir önlem mutlak güvenlik garantisi değildir.",
   "privacy.5.title": "5. Ziyaretçi analitiği",
-  "privacy.5.text1": "Yayımlanan web sitesinde her ziyaretçi için sayfa ziyaretleri, sayfada geçirilen süre, sayfa hızı ve hatalar kaydedilir. Düğme ve bağlantı tıklamaları da kaydedilir. Bu sitede rıza bildirimi bandı yoktur. Lovable analitiği çerez kullanmaz, cihazınızda hiçbir şey saklamaz, IP adreslerini tutmaz ve ziyaretçilerin kimliğini belirlemez.",
-  "privacy.5.text2": "Ziyaret edilen sayfalar, ziyaretçilerin geldiği kaynak, ülke, tarayıcı, işletim sistemi ve cihaz türü, geçirilen süre, sayfa yükleme hızı, hatalar, düğme ve bağlantı tıklamaları kaydedilir. Ayrıntılı veriler 90 gün, günlük özetler bir yıl saklanır. Lovable bu verileri bizim için toplar. Verileri nasıl işlediği Lovable gizlilik politikasında açıklanır.",
+  "privacy.5.text1":
+    "Yayımlanan web sitesinde her ziyaretçi için sayfa ziyaretleri, sayfada geçirilen süre, sayfa hızı ve hatalar kaydedilir. Düğme ve bağlantı tıklamaları da kaydedilir. Bu sitede rıza bildirimi bandı yoktur. Lovable analitiği çerez kullanmaz, cihazınızda hiçbir şey saklamaz, IP adreslerini tutmaz ve ziyaretçilerin kimliğini belirlemez.",
+  "privacy.5.text2":
+    "Ziyaret edilen sayfalar, ziyaretçilerin geldiği kaynak, ülke, tarayıcı, işletim sistemi ve cihaz türü, geçirilen süre, sayfa yükleme hızı, hatalar, düğme ve bağlantı tıklamaları kaydedilir. Ayrıntılı veriler 90 gün, günlük özetler bir yıl saklanır. Lovable bu verileri bizim için toplar. Verileri nasıl işlediği Lovable gizlilik politikasında açıklanır.",
   "privacy.6.title": "6. Diğer web sitesi hizmetleri ve depolama",
-  "privacy.6.text1": "Google Fonts yazı tiplerimizi sunar; medya dağıtım hizmetimiz kayıtlı demo görüntüleri ve varlıklar için gelen istekleri alır. Bu hizmetler, içeriği ulaştırmak için gereken adres dâhil ağ isteklerini alır ve teknik istek bilgilerini kendi koşulları kapsamında işleyebilir. Yazı tipleri ve medya tarayıcınız tarafından önbelleğe alınabilir; bu, portre işlemeden ayrıdır. Herkese açık demolar oturum açmayı gerektirmez. Yönetilen ve kimliği doğrulanmış bir oturum oluşturulursa kimlik doğrulama istemcisi oturum belirteçlerini tarayıcı depolamasında saklayabilir; bunlar biyometrik şablon değildir.",
-  "privacy.6.text2": "Demoları kişilerin kimliğini belirlemek veya gerçek erişim, güvenlik ya da yaptırım kararları vermek için kullanmayın. Gizlilik soruları veya kuruluma özel veri işleme koşulları için info@astelytics.com adresine başvurun.",
+  "privacy.6.text1":
+    "Google Fonts yazı tiplerimizi sunar; medya dağıtım hizmetimiz kayıtlı demo görüntüleri ve varlıklar için gelen istekleri alır. Bu hizmetler, içeriği ulaştırmak için gereken adres dâhil ağ isteklerini alır ve teknik istek bilgilerini kendi koşulları kapsamında işleyebilir. Yazı tipleri ve medya tarayıcınız tarafından önbelleğe alınabilir; bu, portre işlemeden ayrıdır. Herkese açık demolar oturum açmayı gerektirmez. Yönetilen ve kimliği doğrulanmış bir oturum oluşturulursa kimlik doğrulama istemcisi oturum belirteçlerini tarayıcı depolamasında saklayabilir; bunlar biyometrik şablon değildir.",
+  "privacy.6.text2":
+    "Demoları kişilerin kimliğini belirlemek veya gerçek erişim, güvenlik ya da yaptırım kararları vermek için kullanmayın. Gizlilik soruları veya kuruluma özel veri işleme koşulları için info@astelytics.com adresine başvurun.",
   "nist.kicker": "BAĞIMSIZ DEĞERLENDİRME · NIST FRTE",
   "nist.title": "NIST FRTE Karşılaştırmalı Test Performansı",
-  "nist.subtitle": "Büyük ölçekli 1:N kimlik tespiti (1,6 milyonluk galeri) ve yüksek güvenlikli 1:1 doğrulama kategorilerinde bildirilen değerlendirme sonuçları.",
+  "nist.subtitle":
+    "Büyük ölçekli 1:N kimlik tespiti (1,6 milyonluk galeri) ve yüksek güvenlikli 1:1 doğrulama kategorilerinde bildirilen değerlendirme sonuçları.",
   "nist.modalSubtitle": "Bildirilen 1:N kimlik tespiti ve yüksek güvenlikli 1:1 doğrulama sonuçları.",
-  "nist.pending": "Sahibi tarafından sağlanan veriler · NIST rapor tarihi ve sunulan algoritmanın başvuru kimliği doğrulanmayı bekliyor.",
+  "nist.pending":
+    "Sahibi tarafından sağlanan veriler · NIST rapor tarihi ve sunulan algoritmanın başvuru kimliği doğrulanmayı bekliyor.",
   "nist.identification": "1:N Kimlik Tespiti",
   "nist.verification": "1:1 Doğrulama",
   "nist.identificationCaption": "1:N KİMLİK TESPİTİ · GALERİ: 1,6 MİLYON KİMLİK",
@@ -232,7 +282,8 @@ export const tr: LocaleMessages = {
   "nist.track": "Değerlendirme kategorisi",
   "nist.gallery": "Galeri",
   "nist.oneInMillion": "(1 milyonda 1)",
-  "nist.note": "NIST tek ve evrensel bir tedarikçi sıralaması yayımlamaz; sonuçlar belirli FRTE değerlendirme senaryolarını, veri kümelerini ve çalışma eşiklerini yansıtır.",
+  "nist.note":
+    "NIST tek ve evrensel bir tedarikçi sıralaması yayımlamaz; sonuçlar belirli FRTE değerlendirme senaryolarını, veri kümelerini ve çalışma eşiklerini yansıtır.",
   "contact.headquarters": "Genel Merkez",
   "contact.sales": "Genel Sorular ve Satış",
   "contact.support": "Teknik Destek",
@@ -315,24 +366,128 @@ export const tr: LocaleMessages = {
   "industry.modal.deployment": "Dağıtım ve mimari",
   "industry.modal.illustrative": "Örnek görselleştirme",
   "industry.modal.demoMessage": "{industry} için Astelytics demosu talep ediyoruz.",
-  "industry.cities.overview": "Operatörlerin kişileri, araçları ve olayları saatler yerine saniyeler içinde bulabilmesi için binlerce şehir kamerasını tek bir komuta merkezinde birleştirin.",
-  "industry.cities.deploy": "Astelytics VMS ve analitikleri; GIS bağlantılı kontrol odaları ve ilçe düzeyinde uç işleme yetenekleriyle belediye veri merkezinde veya bağımsız yerel bulutta çalışır.",
-  "industry.banking.overview": "Kimlik sahteciliğini, deepfake girişimlerini ve mükerrer dolandırıcılık hesaplarını engelleyen biyometrik kontrollerle müşterileri uzaktan sisteme dahil edin.",
-  "industry.banking.deploy": "Şifrelenmiş şablonlar ve eksiksiz denetim kayıtları ile bankanın kendi güvenlik sınırları dahilinde Astelytics API'leri ve mobil SDK olarak sunulur.",
-  "industry.telecom.overview": "Sentetik ve yinelenen kimlikleri engelleyen belge ve yüz doğrulama çözümleriyle SIM kart ve dijital hesap aktivasyonlarını güvenle gerçekleştirin.",
-  "industry.telecom.deploy": "Astelytics SDK, çevrimdışı eşleştirme özellikleriyle saha temsilcisi cihazlarında çalışır ve bağlantı sağlandığında şirket içi (on-premise) bir doğrulama çekirdeği ile senkronize olur.",
-  "industry.retail.overview": "Mağaza kameralarını; personel planlamasını, yerleşimi ve kayıp önlemeyi geliştiren anonim ziyaretçi trafiği, kuyruk ve bekleme süresi analizlerine dönüştürün.",
-  "industry.retail.deploy": "Her mağazadaki uç analitikler, toplanmış ve anonimleştirilmiş metrikleri merkezi bir Astelytics paneline iletir; tesisten hiçbir ham video çıkışı yapılmaz.",
-  "industry.airports.overview": "Terminalleri, apronları ve kapıları günün her saati korurken, biyometrik biniş süreçleriyle yolcuların kontrol noktalarından hızla geçmesini sağlayın.",
-  "industry.airports.deploy": "Yedekli kayıt sunucuları ve otomatik yük devretme özelliklerine sahip çok terminalli Astelytics VMS, mevcut geçiş kontrol sistemleriyle sorunsuz entegre olur.",
-  "industry.border.overview": "Her sınır geçişinde araç plakalarını ve konteynerleri okurken, yüksek işlem hacmiyle yolcuları kimlik belgeleri ve izleme listeleriyle eşleştirin.",
-  "industry.border.deploy": "Eşleştirme işlemleri için harici bağlantı gerektirmeyen, ulusal altyapı üzerinde tamamen fiziksel olarak yalıtılmış (air-gapped) Astelytics kurulumu.",
-  "industry.energy.overview": "3D dijital ikiz ile görselleştirilen uzak ve tehlikeli sahalardaki yangın, duman, sızıntı ve güvensiz davranışları erken aşamada tespit edin.",
-  "industry.energy.deploy": "Endüstriyel koşullara dayanıklı uç düğümler videoyu yerinde işler; uyarıları ve telemetri verilerini merkezi bir Astelytics operasyon merkezine aktarır.",
-  "industry.manufacturing.overview": "Tesis genelinde mesai takibi ve malzeme akışını ölçerken, çalışanların makine ve araçların çevresinde güvende kalmasını sağlayın.",
-  "industry.manufacturing.deploy": "Şirket içi (on-premise) Astelytics sunucuları, mevcut tesis kameralarına bağlanır ve standart entegrasyonlar aracılığıyla alarm veya sinyal tetikleyebilir.",
-  "industry.hospitality.overview": "Her binadaki doluluk ve hizmet seviyelerini anlık izlerken, misafirlere ve kiracılara temassız erişim imkanı sunun.",
-  "industry.hospitality.deploy": "Astelytics; turnikelere, asansörlere ve otopark bariyerlerine entegre olur; portföy başına bulut veya yerinde yönetim konsolu sağlar.",
-  "industry.infrastructure.overview": "Tesis çevrelerini, erişim noktalarını ve lojistik merkezlerini katmanlı algılama ve müdahaleye dayanıklı delil kayıtlarıyla koruyun.",
-  "industry.infrastructure.deploy": "Uçta kayıt kurtarma ve adli incelemeler için şifreli, dışa aktarılabilir denetim kayıtlarına sahip yedekli Astelytics mimarisi.",
+  "industry.cities.overview":
+    "Operatörlerin kişileri, araçları ve olayları saatler yerine saniyeler içinde bulabilmesi için binlerce şehir kamerasını tek bir komuta merkezinde birleştirin.",
+  "industry.cities.deploy":
+    "Astelytics VMS ve analitikleri; GIS bağlantılı kontrol odaları ve ilçe düzeyinde uç işleme yetenekleriyle belediye veri merkezinde veya bağımsız yerel bulutta çalışır.",
+  "industry.banking.overview":
+    "Kimlik sahteciliğini, deepfake girişimlerini ve mükerrer dolandırıcılık hesaplarını engelleyen biyometrik kontrollerle müşterileri uzaktan sisteme dahil edin.",
+  "industry.banking.deploy":
+    "Şifrelenmiş şablonlar ve eksiksiz denetim kayıtları ile bankanın kendi güvenlik sınırları dahilinde Astelytics API'leri ve mobil SDK olarak sunulur.",
+  "industry.telecom.overview":
+    "Sentetik ve yinelenen kimlikleri engelleyen belge ve yüz doğrulama çözümleriyle SIM kart ve dijital hesap aktivasyonlarını güvenle gerçekleştirin.",
+  "industry.telecom.deploy":
+    "Astelytics SDK, çevrimdışı eşleştirme özellikleriyle saha temsilcisi cihazlarında çalışır ve bağlantı sağlandığında şirket içi (on-premise) bir doğrulama çekirdeği ile senkronize olur.",
+  "industry.retail.overview":
+    "Mağaza kameralarını; personel planlamasını, yerleşimi ve kayıp önlemeyi geliştiren anonim ziyaretçi trafiği, kuyruk ve bekleme süresi analizlerine dönüştürün.",
+  "industry.retail.deploy":
+    "Her mağazadaki uç analitikler, toplanmış ve anonimleştirilmiş metrikleri merkezi bir Astelytics paneline iletir; tesisten hiçbir ham video çıkışı yapılmaz.",
+  "industry.airports.overview":
+    "Terminalleri, apronları ve kapıları günün her saati korurken, biyometrik biniş süreçleriyle yolcuların kontrol noktalarından hızla geçmesini sağlayın.",
+  "industry.airports.deploy":
+    "Yedekli kayıt sunucuları ve otomatik yük devretme özelliklerine sahip çok terminalli Astelytics VMS, mevcut geçiş kontrol sistemleriyle sorunsuz entegre olur.",
+  "industry.border.overview":
+    "Her sınır geçişinde araç plakalarını ve konteynerleri okurken, yüksek işlem hacmiyle yolcuları kimlik belgeleri ve izleme listeleriyle eşleştirin.",
+  "industry.border.deploy":
+    "Eşleştirme işlemleri için harici bağlantı gerektirmeyen, ulusal altyapı üzerinde tamamen fiziksel olarak yalıtılmış (air-gapped) Astelytics kurulumu.",
+  "industry.energy.overview":
+    "3D dijital ikiz ile görselleştirilen uzak ve tehlikeli sahalardaki yangın, duman, sızıntı ve güvensiz davranışları erken aşamada tespit edin.",
+  "industry.energy.deploy":
+    "Endüstriyel koşullara dayanıklı uç düğümler videoyu yerinde işler; uyarıları ve telemetri verilerini merkezi bir Astelytics operasyon merkezine aktarır.",
+  "industry.manufacturing.overview":
+    "Tesis genelinde mesai takibi ve malzeme akışını ölçerken, çalışanların makine ve araçların çevresinde güvende kalmasını sağlayın.",
+  "industry.manufacturing.deploy":
+    "Şirket içi (on-premise) Astelytics sunucuları, mevcut tesis kameralarına bağlanır ve standart entegrasyonlar aracılığıyla alarm veya sinyal tetikleyebilir.",
+  "industry.hospitality.overview":
+    "Her binadaki doluluk ve hizmet seviyelerini anlık izlerken, misafirlere ve kiracılara temassız erişim imkanı sunun.",
+  "industry.hospitality.deploy":
+    "Astelytics; turnikelere, asansörlere ve otopark bariyerlerine entegre olur; portföy başına bulut veya yerinde yönetim konsolu sağlar.",
+  "industry.infrastructure.overview":
+    "Tesis çevrelerini, erişim noktalarını ve lojistik merkezlerini katmanlı algılama ve müdahaleye dayanıklı delil kayıtlarıyla koruyun.",
+  "industry.infrastructure.deploy":
+    "Uçta kayıt kurtarma ve adli incelemeler için şifreli, dışa aktarılabilir denetim kayıtlarına sahip yedekli Astelytics mimarisi.",
+  "technology.pillar.vms.title": "Ölçeklenebilir VMS ve Yüksek Erişilebilirlik",
+  "technology.pillar.vms.text":
+    "Otomatik yük devretme, kesintilerden sonra kamera SD kartlarından kayıt kurtarma ve kapalı ağlar için çevrimdışı kurulum desteğiyle sınırsız sayıda kamera ve sunucuyu tek arayüzden yönetin.",
+  "technology.pillar.vms.tag1": "Kurum İçi ve Hibrit",
+  "technology.pillar.vms.tag2": "Otomatik Yük Devretme",
+  "technology.pillar.vms.tag3": "İzole Ağlara Hazır",
+  "technology.pillar.streams.title": "Evrensel Kamera ve Video Akışı Desteği",
+  "technology.pillar.streams.text":
+    "Neredeyse tüm IP kameralara veya NVR cihazlarına bağlanır; çoklu GPU ile kod çözme ve doğrudan web, masaüstü ve mobil uygulamalarda çok düşük gecikmeli canlı izleme sağlar.",
+  "technology.pillar.streams.tag1": "ONVIF ve RTSP",
+  "technology.pillar.streams.tag2": "H.264 / H.265 / AV1",
+  "technology.pillar.streams.tag3": "WebRTC",
+  "technology.pillar.ai.title": "Kurum İçi Yapay Zekâ ve Görsel Arama",
+  "technology.pillar.ai.text":
+    "Yerleşik yerel yapay zekâ asistanı, ekiplerin tamamen çevrimdışı olarak doğal dilde özel tespit kuralları oluşturmasını ve video arşivlerinde arama yapmasını sağlar; özel yapay zekâ modellerini de destekler.",
+  "technology.pillar.ai.tag1": "Yerel Yapay Zekâ Asistanı",
+  "technology.pillar.ai.tag2": "Özel Modeller",
+  "technology.pillar.ai.tag3": "Adli Arama",
+  "technology.pillar.biometrics.title": "Biyometri ve Çoklu Platform SDK’ları",
+  "technology.pillar.biometrics.text":
+    "Yüksek ölçekli 1:1 ve 1:N yüz tanıma, pasif ve aktif canlılık tespiti, çevrimdışı lisanslama sunan sunucu taraflı Linux SDK ve yerel iOS/Android mobil SDK’ları.",
+  "technology.pillar.biometrics.tag1": "1:1 ve 1:N Tanıma",
+  "technology.pillar.biometrics.tag2": "Canlılık Tespiti",
+  "technology.pillar.biometrics.tag3": "Linux ve Mobil SDK",
+  "technology.pillar.automation.title": "Kod Yazmadan Otomasyon ve Entegrasyonlar",
+  "technology.pillar.automation.text":
+    "Uyarıları tetiklemek, olayları yapay zekâ ile doğrulamak ve erişim kontrolü, POS/ATM, interkom sistemleri ve üçüncü taraf API’lerle sorunsuz bağlantı kurmak için görsel sürükle-bırak iş akışı oluşturucu.",
+  "technology.pillar.automation.tag1": "Görsel İş Akışları",
+  "technology.pillar.automation.tag2": "REST ve Web Kancaları",
+  "technology.pillar.automation.tag3": "Erişim Kontrolü ve POS",
+  "technology.pillar.security.title": "Kurumsal Güvenlik ve Mevzuata Uyum",
+  "technology.pillar.security.text":
+    "Çok kiracılı, rol tabanlı erişim, dizin üzerinden oturum açma (LDAP) ve 2FA, kurcalamaya karşı korumalı filigranlı video dışa aktarma, denetim günlükleri ve AB GDPR ile Siber Dayanıklılık Yasası’na tam uyum.",
+  "technology.pillar.security.tag1": "RBAC ve 2FA",
+  "technology.pillar.security.tag2": "Kurcalamaya Karşı Korumalı Dışa Aktarma",
+  "technology.pillar.security.tag3": "GDPR ve EU CRA",
+  "technology.flow1.title": "Kameralar ve Mobil Cihazlar",
+  "technology.flow1.text": "IP kameralardan ve mobil cihazlardan video alın.",
+  "technology.flow2.title": "Yapay Zekâ ve VMS Çekirdeği",
+  "technology.flow2.text": "Video akışlarını yerel yapay zekâ ve merkezi VMS yönetimiyle işleyin.",
+  "technology.flow3.title": "Depolama ve Yük Devretme",
+  "technology.flow3.text": "Otomatik yük devretme ve kesinti sonrası kurtarma desteğiyle video kaydedin.",
+  "technology.flow4.title": "Uyarılar, API ve Erişim Kontrolü",
+  "technology.flow4.text": "Olayları uyarılara, API’lere ve erişim kontrol sistemlerine yönlendirin.",
+  "industry.cities.banner.tag": "VMS · GIS",
+  "industry.cities.banner.status": "UVP-01 · ŞEHİR GENELİNDE GIS VE YENİDEN KİMLİKLENDİRME",
+  "industry.cities.banner.metric1": "GECİKME < 120ms",
+  "industry.cities.banner.metric2": "VİDEO AKIŞI 10K+",
+  "industry.banking.banner.tag": "eKYC · SDK",
+  "industry.banking.banner.status": "NIST DEĞERLENDİRMELERİNDE ÜST SIRALARDA · eKYC VE CANLILIK",
+  "industry.banking.banner.metric1": "1:1 EŞLEŞTİRME < 0.3s",
+  "industry.banking.banner.metric2": "ISO 30107-3",
+  "industry.telecom.banner.tag": "OCR · CANLILIK",
+  "industry.telecom.banner.status": "DİJİTAL KİMLİK · SIM KAYDI",
+  "industry.telecom.banner.metric1": "KAYIT < 60s",
+  "industry.telecom.banner.metric2": "OCR 200+ BELGE",
+  "industry.retail.banner.tag": "ISI HARİTALARI",
+  "industry.retail.banner.status": "ZİYARETÇİ SAYISI · KUYRUK ANALİTİĞİ",
+  "industry.retail.banner.metric1": "SAYIM DOĞRULUĞU 98%",
+  "industry.retail.banner.metric2": "BÖLGELER GERÇEK ZAMANLI",
+  "industry.airports.banner.tag": "eGATE · AI",
+  "industry.airports.banner.status": "BİYOMETRİK eGATE · YOLCU AKIŞI",
+  "industry.airports.banner.metric1": "KAPIDAN GEÇİŞ < 8s",
+  "industry.airports.banner.metric2": "1:N ARAMA < 0.5s",
+  "industry.border.banner.tag": "ANPR · 1:N",
+  "industry.border.banner.status": "ÇOK ALFABELİ ANPR · SINIR KAPISI",
+  "industry.border.banner.metric1": "PLAKA OKUMA 99%",
+  "industry.border.banner.metric2": "ÇOKLU ŞERİT",
+  "industry.energy.banner.tag": "TERMAL · 3B",
+  "industry.energy.banner.status": "3B DİJİTAL İKİZ · TERMAL HSE",
+  "industry.energy.banner.metric1": "ÇEVRE GÜVENLİĞİ 24/7",
+  "industry.energy.banner.metric2": "UYARI < 2s",
+  "industry.manufacturing.banner.tag": "HSE · PPE",
+  "industry.manufacturing.banner.status": "PPE UYGUNLUĞU · GÜVENLİK BÖLGELERİ",
+  "industry.manufacturing.banner.metric1": "PPE SINIFLARI 12",
+  "industry.manufacturing.banner.metric2": "UYARI < 1s",
+  "industry.hospitality.banner.tag": "ERİŞİM · LPR",
+  "industry.hospitality.banner.status": "TEMASSIZ ERİŞİM · DOLULUK",
+  "industry.hospitality.banner.metric1": "GİRİŞ < 1s",
+  "industry.hospitality.banner.metric2": "ISO 30107-3",
+  "industry.infrastructure.banner.tag": "ÇEVRE GÜVENLİĞİ",
+  "industry.infrastructure.banner.status": "ÇOK KATMANLI ÇEVRE GÜVENLİĞİ · LiDAR",
+  "industry.infrastructure.banner.metric1": "TESPİT < 1s",
+  "industry.infrastructure.banner.metric2": "ÇALIŞIRLIK ORANI 99.9%",
 };
