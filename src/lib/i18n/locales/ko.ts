@@ -1,4 +1,4 @@
-import type { LocaleMessages } from './en';
+import type { LocaleMessages } from "./en";
 
 export const ko: LocaleMessages = {
   "language.select": "언어 선택",
@@ -21,7 +21,8 @@ export const ko: LocaleMessages = {
   "footer.copyright": "© {year} Astelytics LLC. 모든 권리 보유. 조지아 트빌리시에 등록된 기업입니다.",
   "hero.pill": "통합 시각 플랫폼 · AI 분석 · 생체 인식 · Digital Twin",
   "hero.title": "통합 시각 지능 플랫폼",
-  "hero.subtitle": "실시간 AI 영상 분석, NIST 평가 최상위권 얼굴 생체 인식, Visual LLM, Digital Twin, 차세대 VMS를 결합하여 북미와 남미, 유럽, 중동 및 북아프리카, 아시아, 아프리카 전역에 제공합니다.",
+  "hero.subtitle":
+    "실시간 AI 영상 분석, NIST 평가 최상위권 얼굴 생체 인식, Visual LLM, Digital Twin, 차세대 VMS를 결합하여 북미와 남미, 유럽, 중동 및 북아프리카, 아시아, 아프리카 전역에 제공합니다.",
   "hero.request": "기업용 데모 요청",
   "hero.explore": "솔루션 살펴보기",
   "hero.demo": "플랫폼 시연",
@@ -42,7 +43,8 @@ export const ko: LocaleMessages = {
   "section.contact.title": "기업용 데모를 요청해 주세요.",
   "solution.uvp.label": "통합 플랫폼",
   "solution.uvp.heading": "통합 시각 플랫폼",
-  "solution.uvp.desc": "차세대 VMS, 실시간 AI 분석, Visual LLM, Digital Twin, PSIM / SCADA를 하나로 통합한 올인원 시각 지능 솔루션입니다.",
+  "solution.uvp.desc":
+    "차세대 VMS, 실시간 AI 분석, Visual LLM, Digital Twin, PSIM / SCADA를 하나로 통합한 올인원 시각 지능 솔루션입니다.",
   "solution.uvp.item1": "다중 카메라 모니터링 및 VMS 동기화 재생",
   "solution.uvp.item2": "실시간 AI 분석, 관심 대상 목록 및 LPR/ANPR",
   "solution.uvp.item3": "Visual LLM을 활용한 자연어 영상 검색",
@@ -50,7 +52,8 @@ export const ko: LocaleMessages = {
   "solution.uvp.item5": "PSIM / SCADA 시스템 간 자동화",
   "solution.city.label": "도시 안전",
   "solution.city.heading": "도시 및 공공 안전",
-  "solution.city.desc": "지자체와 주요 시설을 위한 실시간 얼굴 인식, 다중 문자 체계 LPR/ANPR, 행동 기반 안전 분석을 제공합니다.",
+  "solution.city.desc":
+    "지자체와 주요 시설을 위한 실시간 얼굴 인식, 다중 문자 체계 LPR/ANPR, 행동 기반 안전 분석을 제공합니다.",
   "solution.city.item1": "실시간 관심 대상 목록 대조 및 카메라 간 재식별",
   "solution.city.item2": "다중 문자 체계 LPR/ANPR 및 차량 분류",
   "solution.city.item3": "안전 경보: 싸움, 쓰러진 사람, 제한 구역",
@@ -66,7 +69,8 @@ export const ko: LocaleMessages = {
   "solution.bank.item5": "1초 미만의 인증 시간(< 1초)",
   "solution.retail.label": "유통 및 기업",
   "solution.retail.heading": "유통 및 기업",
-  "solution.retail.desc": "방문객 수, 열지도, 대기열, 인구 통계 및 작업장 안전을 위한 실시간 AI 영상 분석을 제공합니다.",
+  "solution.retail.desc":
+    "방문객 수, 열지도, 대기열, 인구 통계 및 작업장 안전을 위한 실시간 AI 영상 분석을 제공합니다.",
   "solution.retail.item1": "열지도 및 체류 시간",
   "solution.retail.item2": "인원 계수 및 혼잡 시간대 예측",
   "solution.retail.item3": "대기열 모니터링 및 알림",
@@ -74,7 +78,8 @@ export const ko: LocaleMessages = {
   "solution.retail.item5": "다지점 매장 및 안전 분석",
   "solution.traffic.label": "교통 관제",
   "solution.traffic.heading": "교통 관제 및 지능형 교통 시스템 분석",
-  "solution.traffic.desc": "자동화된 도로 안전 단속, 다중 문자 체계 LPR/ANPR, 차량 분류, 실시간 혼잡도 분석을 제공합니다.",
+  "solution.traffic.desc":
+    "자동화된 도로 안전 단속, 다중 문자 체계 LPR/ANPR, 차량 분류, 실시간 혼잡도 분석을 제공합니다.",
   "solution.traffic.item1": "과속 및 고속 주행 위반 탐지",
   "solution.traffic.item2": "역주행 및 차로 위반 경보",
   "solution.traffic.item3": "불법 주정차 및 정차 차량 모니터링",
@@ -88,11 +93,14 @@ export const ko: LocaleMessages = {
   "technology.ingestion.title": "범용 영상 및 카메라 입력",
   "technology.ingestion.text": "기존 IP 카메라, RTSP/ONVIF 스트림 및 기업용 VMS 플랫폼과 원활하게 통합됩니다.",
   "technology.deployment.title": "유연한 배포: 온프레미스 및 클라우드",
-  "technology.deployment.text": "완전한 데이터 주권을 유지하면서 로컬 GPU 서버, 엣지 장비 또는 프라이빗 클라우드 환경에서 실행할 수 있습니다.",
+  "technology.deployment.text":
+    "완전한 데이터 주권을 유지하면서 로컬 GPU 서버, 엣지 장비 또는 프라이빗 클라우드 환경에서 실행할 수 있습니다.",
   "technology.developer.title": "개발자를 위한 API 및 모바일 SDK",
-  "technology.developer.text": "REST/gRPC API, 웹훅, 네이티브 Android/iOS 생체 인식 SDK를 통해 금융 및 기업 애플리케이션에 신속하게 통합할 수 있습니다.",
+  "technology.developer.text":
+    "REST/gRPC API, 웹훅, 네이티브 Android/iOS 생체 인식 SDK를 통해 금융 및 기업 애플리케이션에 신속하게 통합할 수 있습니다.",
   "technology.security.title": "기업용 보안 및 확장성",
-  "technology.security.text": "GDPR 원칙에 부합하는 아키텍처로 역할 기반 접근 제어, 암호화된 생체 인식 템플릿, 단일 시설부터 도시 전체까지 수평 확장을 지원합니다.",
+  "technology.security.text":
+    "GDPR 원칙에 부합하는 아키텍처로 역할 기반 접근 제어, 암호화된 생체 인식 템플릿, 단일 시설부터 도시 전체까지 수평 확장을 지원합니다.",
   "industry.cities": "도시 안전 및 지자체",
   "industry.banking": "금융 및 핀테크",
   "industry.telecom": "통신 및 디지털 신원",
@@ -104,13 +112,17 @@ export const ko: LocaleMessages = {
   "industry.hospitality": "스마트 숙박 서비스 및 상업용 부동산",
   "industry.infrastructure": "핵심 인프라",
   "useCase.safety.title": "공공 안전, VMS 및 사고 탐지",
-  "useCase.safety.text": "중앙 집중식 VMS 모니터링에 실시간 얼굴 인식, 주요 인물·관심 대상 목록 경보, 싸움 및 공격 행동 탐지, 쓰러진 사람 경보, 카메라 간 재식별을 결합합니다.",
+  "useCase.safety.text":
+    "중앙 집중식 VMS 모니터링에 실시간 얼굴 인식, 주요 인물·관심 대상 목록 경보, 싸움 및 공격 행동 탐지, 쓰러진 사람 경보, 카메라 간 재식별을 결합합니다.",
   "useCase.traffic.title": "지능형 교통 및 LPR/ANPR 분석",
-  "useCase.traffic.text": "다중 문자 체계 번호판 인식(라틴·아랍·키릴·아시아 문자), 차량 제조사·모델·색상 분류, 속도·차로 분석, 자동 출입 통제를 제공합니다.",
+  "useCase.traffic.text":
+    "다중 문자 체계 번호판 인식(라틴·아랍·키릴·아시아 문자), 차량 제조사·모델·색상 분류, 속도·차로 분석, 자동 출입 통제를 제공합니다.",
   "useCase.ekyc.title": "디지털 고객 등록, eKYC 및 딥페이크 방어",
-  "useCase.ekyc.text": "수동형·능동형 생체 진위 확인, 1초 미만의 1:1 및 1:N 얼굴 대조, 문서 광학 문자 인식, 딥페이크와 재생 공격에 대한 위조 방어를 제공합니다.",
+  "useCase.ekyc.text":
+    "수동형·능동형 생체 진위 확인, 1초 미만의 1:1 및 1:N 얼굴 대조, 문서 광학 문자 인식, 딥페이크와 재생 공격에 대한 위조 방어를 제공합니다.",
   "useCase.retail.title": "유통, 산업 보건·안전·환경 및 공간 분석",
-  "useCase.retail.text": "방문객 계수, 대기열 모니터링, 열지도, 혼잡 시간대 예측, 익명화된 성별·연령 통계 및 휴대전화 사용·안전 준수 등 작업장 규정 준수 관리를 지원합니다.",
+  "useCase.retail.text":
+    "방문객 계수, 대기열 모니터링, 열지도, 혼잡 시간대 예측, 익명화된 성별·연령 통계 및 휴대전화 사용·안전 준수 등 작업장 규정 준수 관리를 지원합니다.",
   "form.aria": "기업용 데모 요청",
   "form.fullName": "성명",
   "form.fullNamePlaceholder": "예: 김민수",
@@ -128,7 +140,8 @@ export const ko: LocaleMessages = {
   "form.consentAfter": "또한 본 요청에 응답하기 위해 Astelytics LLC가 문의 정보를 처리하는 데 동의합니다.",
   "form.consentRequired": "개인정보 처리방침 및 GDPR 고지에 동의해 주세요.",
   "form.turnstileRequired": "스팸 방지 인증을 완료해 주세요.",
-  "form.turnstileFailed": "스팸 방지 인증을 불러오지 못했습니다. 새로고침하여 다시 시도하거나 info@astelytics.com으로 이메일을 보내 주세요.",
+  "form.turnstileFailed":
+    "스팸 방지 인증을 불러오지 못했습니다. 새로고침하여 다시 시도하거나 info@astelytics.com으로 이메일을 보내 주세요.",
   "form.send": "보내기",
   "form.sending": "보내는 중…",
   "form.failure": "요청을 저장하지 못했습니다. 다시 시도하거나 다음 주소로 이메일을 보내 주세요:",
@@ -144,7 +157,8 @@ export const ko: LocaleMessages = {
   "trust.privacy": "개인정보 보호 및 GDPR",
   "face.kicker": "생체 인식 엔진 · 대화형 테스트 환경",
   "face.title": "Astelytics 얼굴 인식을 실시간으로 체험해 보세요.",
-  "face.subtitle": "인물 사진을 업로드하거나 카메라를 사용하여 실시간 탐지, 1:1/1:N 대조, 생체 진위 확인 및 얼굴 속성을 평가해 보세요.",
+  "face.subtitle":
+    "인물 사진을 업로드하거나 카메라를 사용하여 실시간 탐지, 1:1/1:N 대조, 생체 진위 확인 및 얼굴 속성을 평가해 보세요.",
   "face.subtitle.detection": "인물 사진이나 군중 장면을 업로드하거나 카메라로 실시간 얼굴 탐지를 실행하세요.",
   "face.subtitle.verification": "셀카와 여권 사진처럼 두 사진을 비교(1:1)하여 신원을 확인하세요.",
   "face.subtitle.recognition": "참조 인물 사진을 업로드하고 웹캠을 켜서 실시간 얼굴 인식을 실행하세요.",
@@ -162,7 +176,8 @@ export const ko: LocaleMessages = {
   "mobile.subtitle": "Android 스마트폰에서 직접 기업용 얼굴 인식, 1:1/1:N 대조, 수동형 생체 진위 확인을 체험해 보세요.",
   "mobile.scenariosAria": "모바일 SDK 시연 시나리오",
   "mobile.testLabel": "테스트 가능한 기능",
-  "mobile.included": "SDK 실험실도 포함되어 얼굴 탐지, 인증(1:1), 인식(1:N), 얼굴 속성 및 생체 진위 확인을 직접 테스트할 수 있습니다.",
+  "mobile.included":
+    "SDK 실험실도 포함되어 얼굴 탐지, 인증(1:1), 인식(1:N), 얼굴 속성 및 생체 진위 확인을 직접 테스트할 수 있습니다.",
   "mobile.bank.title": "금융 — 안전한 생체 인식 경험",
   "mobile.bank.subtitle": "얼굴 인식이 금융 고객 등록, 신원 확인 및 안전한 거래 승인을 어떻게 지원하는지 살펴보세요.",
   "mobile.bank.registration.title": "고객 등록",
@@ -174,7 +189,8 @@ export const ko: LocaleMessages = {
   "mobile.bank.transaction.title": "거래 승인",
   "mobile.bank.transaction.text": "생체 인증을 통한 시연용 은행 이체 승인을 테스트해 보세요.",
   "mobile.government.title": "전자정부 — 디지털 신원 확인",
-  "mobile.government.subtitle": "생체 인식 기반 신원 식별이 정부 포털 접근을 간소화하고 안전한 디지털 공공 서비스를 어떻게 지원하는지 체험해 보세요.",
+  "mobile.government.subtitle":
+    "생체 인식 기반 신원 식별이 정부 포털 접근을 간소화하고 안전한 디지털 공공 서비스를 어떻게 지원하는지 체험해 보세요.",
   "mobile.government.identification.title": "시민 신원 식별(1:N)",
   "mobile.government.identification.text": "등록된 시연용 데이터베이스와 대조하여 시민의 신원을 식별해 보세요.",
   "mobile.government.login.title": "생체 인증 로그인",
@@ -184,15 +200,19 @@ export const ko: LocaleMessages = {
   "mobile.government.approval.title": "신청 승인",
   "mobile.government.approval.text": "시연용 공공 서비스 승인 절차에서 신원을 확인해 보세요.",
   "mobile.investigation.title": "법 집행 — 지능형 수사 도구",
-  "mobile.investigation.subtitle": "Astelytics 얼굴 인식 기술을 기반으로 하는 통제된 법 집행 시연 시나리오를 통해 생체 인식 수사 기능을 살펴보세요.",
+  "mobile.investigation.subtitle":
+    "Astelytics 얼굴 인식 기술을 기반으로 하는 통제된 법 집행 시연 시나리오를 통해 생체 인식 수사 기능을 살펴보세요.",
   "mobile.investigation.wanted.title": "실시간 수배자 목록",
-  "mobile.investigation.wanted.text": "스마트폰 카메라와 1:N 얼굴 인식을 사용하여 얼굴을 등록된 시연용 수배자 목록과 비교해 보세요.",
+  "mobile.investigation.wanted.text":
+    "스마트폰 카메라와 1:N 얼굴 인식을 사용하여 얼굴을 등록된 시연용 수배자 목록과 비교해 보세요.",
   "mobile.investigation.history.title": "과거 기록 얼굴 검색",
   "mobile.investigation.history.text": "이동 경로 지도에 표시되는 시연용 과거 카메라 포착 기록을 살펴보세요.",
   "mobile.investigation.attributes.title": "속성 기반 검색",
-  "mobile.investigation.attributes.text": "나이, 외관상 성별, 수염, 안경, 머리카락 특성, 모자 등 SDK가 추정한 속성으로 등록된 얼굴 기록을 필터링해 보세요.",
+  "mobile.investigation.attributes.text":
+    "나이, 외관상 성별, 수염, 안경, 머리카락 특성, 모자 등 SDK가 추정한 속성으로 등록된 얼굴 기록을 필터링해 보세요.",
   "mobile.tryTitle": "Android에서 Astelytics ID v1.1.0 체험하기",
-  "mobile.tryText": "Astelytics 모바일 데모 애플리케이션을 다운로드하여 Android 스마트폰에서 직접 생체 인식을 체험해 보세요.",
+  "mobile.tryText":
+    "Astelytics 모바일 데모 애플리케이션을 다운로드하여 Android 스마트폰에서 직접 생체 인식을 체험해 보세요.",
   "mobile.android": "Android 8.0 이상",
   "mobile.release": "직접 배포(APK)",
   "mobile.onDevice": "기기 내 생체 정보 처리",
@@ -201,24 +221,36 @@ export const ko: LocaleMessages = {
   "privacy.back": "Astelytics로 돌아가기",
   "privacy.title": "개인정보 처리방침 및 GDPR 고지",
   "privacy.updated": "Astelytics LLC · 조지아 트빌리시 · 업데이트: 2026년 11월 21일",
-  "privacy.intro": "본 고지는 현재의 시연용 웹사이트에 대해 설명합니다. 기업의 개인정보 보호 의무는 배포 방식, 처리 목적 및 관련 법률에 따라 달라집니다. 본 고지는 법적 준수 인증이 아닙니다.",
+  "privacy.intro":
+    "본 고지는 현재의 시연용 웹사이트에 대해 설명합니다. 기업의 개인정보 보호 의무는 배포 방식, 처리 목적 및 관련 법률에 따라 달라집니다. 본 고지는 법적 준수 인증이 아닙니다.",
   "privacy.1.title": "1. 웹 인물 사진 및 생체 인식 평가",
-  "privacy.1.text1": "외부 서비스에 연결되지 않은 웹 인터페이스 데모는 실제 생체 인식 추론이 아닌 예시용 검사를 로컬에서 실행합니다. 인물 사진, 웹캠 촬영 프레임 및 결과는 사용자가 삭제하거나 페이지를 떠날 때까지 브라우저 메모리에 유지됩니다. 브라우저 영구 저장소나 애플리케이션 데이터베이스에 기록되거나, 갤러리에 등록되거나, 본 웹 데모의 모델 학습에 사용되지 않습니다. 웹캠 스트림은 촬영, 닫기 또는 작업 공간 이탈 시 중지됩니다.",
-  "privacy.1.text2": "외부 얼굴 인식 서비스를 연결한 경우, 분석 실행을 선택하면 선택한 인물 사진이 당사의 HTTPS 서버 프록시를 통해 해당 서비스로 전송됩니다. 프록시는 Cache-Control: no-store를 사용하며 이미지 데이터의 영구 저장이나 로그 기록을 의도적으로 수행하지 않습니다. 이미지와 결과는 지울 때까지 작업 공간에 표시되며 검사 직후 폐기되지 않습니다. 연결된 제공업체가 해당 이미지를 받으므로 실제 개인정보를 사용하기 전에 업체의 신원, 처리 위치, 보관 및 학습 조건을 확인해야 합니다. 아직 구성되지 않은 서비스의 무보관을 보장할 수는 없습니다.",
+  "privacy.1.text1":
+    "외부 서비스에 연결되지 않은 웹 인터페이스 데모는 실제 생체 인식 추론이 아닌 예시용 검사를 로컬에서 실행합니다. 인물 사진, 웹캠 촬영 프레임 및 결과는 사용자가 삭제하거나 페이지를 떠날 때까지 브라우저 메모리에 유지됩니다. 브라우저 영구 저장소나 애플리케이션 데이터베이스에 기록되거나, 갤러리에 등록되거나, 본 웹 데모의 모델 학습에 사용되지 않습니다. 웹캠 스트림은 촬영, 닫기 또는 작업 공간 이탈 시 중지됩니다.",
+  "privacy.1.text2":
+    "외부 얼굴 인식 서비스를 연결한 경우, 분석 실행을 선택하면 선택한 인물 사진이 당사의 HTTPS 서버 프록시를 통해 해당 서비스로 전송됩니다. 프록시는 Cache-Control: no-store를 사용하며 이미지 데이터의 영구 저장이나 로그 기록을 의도적으로 수행하지 않습니다. 이미지와 결과는 지울 때까지 작업 공간에 표시되며 검사 직후 폐기되지 않습니다. 연결된 제공업체가 해당 이미지를 받으므로 실제 개인정보를 사용하기 전에 업체의 신원, 처리 위치, 보관 및 학습 조건을 확인해야 합니다. 아직 구성되지 않은 서비스의 무보관을 보장할 수는 없습니다.",
   "privacy.2.title": "2. 모바일 SDK 및 기업 데이터 주권",
-  "privacy.2.text1": "Android SDK는 기기 내 생체 인식 평가를 위해 제공됩니다. 본 웹사이트는 APK로부터 인물 사진을 수신하지 않습니다. 애플리케이션 자체의 권한, 네트워크 동작 및 보관 방식은 배포 버전을 기준으로 검토해야 하며, 본 웹사이트만으로 해당 관행이 확정되는 것은 아닙니다. APK 다운로드는 GitHub에서 호스팅되며, GitHub는 자체 개인정보 보호 조건에 따라 다운로드 요청을 수신합니다.",
-  "privacy.2.text2": "온프레미스, 프라이빗 클라우드 및 망 분리형 기업 배포 옵션은 고객이 영상 스트림과 생체 인식 템플릿을 통제하도록 지원합니다. 아키텍처는 EU GDPR의 적법성, 데이터 최소화, 목적 제한 및 보관 기간 제한 원칙과 중동·북아프리카 지역에서 적용되는 PDPL 법률 등 지역별 체계를 지원할 수 있습니다. 규정 준수를 위해서는 배포별 법적 근거, 보호 조치, 계약 및 보관 결정이 필요하며 생체 정보 처리에는 추가 보호 조치가 필요할 수 있습니다.",
+  "privacy.2.text1":
+    "Android SDK는 기기 내 생체 인식 평가를 위해 제공됩니다. 본 웹사이트는 APK로부터 인물 사진을 수신하지 않습니다. 애플리케이션 자체의 권한, 네트워크 동작 및 보관 방식은 배포 버전을 기준으로 검토해야 하며, 본 웹사이트만으로 해당 관행이 확정되는 것은 아닙니다. APK 다운로드는 GitHub에서 호스팅되며, GitHub는 자체 개인정보 보호 조건에 따라 다운로드 요청을 수신합니다.",
+  "privacy.2.text2":
+    "온프레미스, 프라이빗 클라우드 및 망 분리형 기업 배포 옵션은 고객이 영상 스트림과 생체 인식 템플릿을 통제하도록 지원합니다. 아키텍처는 EU GDPR의 적법성, 데이터 최소화, 목적 제한 및 보관 기간 제한 원칙과 중동·북아프리카 지역에서 적용되는 PDPL 법률 등 지역별 체계를 지원할 수 있습니다. 규정 준수를 위해서는 배포별 법적 근거, 보호 조치, 계약 및 보관 결정이 필요하며 생체 정보 처리에는 추가 보호 조치가 필요할 수 있습니다.",
   "privacy.3.title": "3. 문의 및 동의",
-  "privacy.3.text1": "조지아 트빌리시 소재 Astelytics LLC는 성명, 이메일, 회사, 지역 및 선택적 메시지로 구성된 문의 정보의 개인정보처리자입니다. 동의 후 제출하시면 기업 간 거래 문의에 응답하기 위해 문의 내용과 날짜가 포함된 동의 기록을 저장합니다. 문의 데이터는 판매하거나 관련 없는 마케팅에 사용하지 않습니다. 당사의 관리형 호스팅 제공업체인 Lovable Cloud가 당사를 대신하여 이를 처리하고 저장합니다. 긴급 이메일을 보내는 경우 귀하와 당사의 이메일 제공업체도 관여합니다.",
-  "privacy.3.text2": "문의 처리 및 관련 법적 의무 이행에 필요한 기간 동안만 문의를 보관합니다. 해당하는 경우 열람, 정정, 삭제, 처리 제한 또는 이동권을 요청하거나, 처리에 이의를 제기하거나, 동의를 철회하려면 info@astelytics.com으로 연락해 주세요. 동의 철회는 이전의 적법한 처리에 영향을 미치지 않습니다. 관련 감독 기관에 민원을 제기할 수 있습니다. 문의 메시지에 민감한 생체 정보를 보내지 마세요.",
+  "privacy.3.text1":
+    "조지아 트빌리시 소재 Astelytics LLC는 성명, 이메일, 회사, 지역 및 선택적 메시지로 구성된 문의 정보의 개인정보처리자입니다. 동의 후 제출하시면 기업 간 거래 문의에 응답하기 위해 문의 내용과 날짜가 포함된 동의 기록을 저장합니다. 문의 데이터는 판매하거나 관련 없는 마케팅에 사용하지 않습니다. 당사의 관리형 호스팅 제공업체인 Lovable Cloud가 당사를 대신하여 이를 처리하고 저장합니다. 긴급 이메일을 보내는 경우 귀하와 당사의 이메일 제공업체도 관여합니다.",
+  "privacy.3.text2":
+    "문의 처리 및 관련 법적 의무 이행에 필요한 기간 동안만 문의를 보관합니다. 해당하는 경우 열람, 정정, 삭제, 처리 제한 또는 이동권을 요청하거나, 처리에 이의를 제기하거나, 동의를 철회하려면 info@astelytics.com으로 연락해 주세요. 동의 철회는 이전의 적법한 처리에 영향을 미치지 않습니다. 관련 감독 기관에 민원을 제기할 수 있습니다. 문의 메시지에 민감한 생체 정보를 보내지 마세요.",
   "privacy.4.title": "4. 보안 및 악용 방지",
-  "privacy.4.text1": "공개된 사이트의 요청은 HTTPS를 사용합니다. 입력값 검증, 숨겨진 스팸 탐지 장치, 최소 작성 시간 검사를 사용하며, 문의 양식에는 네트워크 주소당 10분에 3회 제출 제한을, 얼굴 인식 프록시에도 서버별 요청 제한을 가능한 범위에서 적용합니다. 임시 카운터는 초기화될 수 있으며 서버 간 공유되지 않습니다. 선택 사항인 Cloudflare Turnstile이 구성된 경우, Cloudflare의 개인정보 처리방침에 따라 악용 여부를 평가하기 위해 인증 토큰, 네트워크 주소 및 브라우저·기기 신호를 수신합니다. 구성되지 않으면 Turnstile 스크립트는 로드되지 않습니다. 악용 방지용 네트워크 식별자는 검증과 메모리 내 임시 카운터에 사용되며 문의와 함께 저장되지 않습니다. 어떤 보호 조치도 절대적인 보안을 보장하지는 않습니다.",
+  "privacy.4.text1":
+    "공개된 사이트의 요청은 HTTPS를 사용합니다. 입력값 검증, 숨겨진 스팸 탐지 장치, 최소 작성 시간 검사를 사용하며, 문의 양식에는 네트워크 주소당 10분에 3회 제출 제한을, 얼굴 인식 프록시에도 서버별 요청 제한을 가능한 범위에서 적용합니다. 임시 카운터는 초기화될 수 있으며 서버 간 공유되지 않습니다. 선택 사항인 Cloudflare Turnstile이 구성된 경우, Cloudflare의 개인정보 처리방침에 따라 악용 여부를 평가하기 위해 인증 토큰, 네트워크 주소 및 브라우저·기기 신호를 수신합니다. 구성되지 않으면 Turnstile 스크립트는 로드되지 않습니다. 악용 방지용 네트워크 식별자는 검증과 메모리 내 임시 카운터에 사용되며 문의와 함께 저장되지 않습니다. 어떤 보호 조치도 절대적인 보안을 보장하지는 않습니다.",
   "privacy.5.title": "5. 방문자 분석",
-  "privacy.5.text1": "공개된 웹사이트에서는 모든 방문자의 페이지 방문, 페이지 체류 시간, 페이지 속도 및 오류를 기록합니다. 버튼과 링크 클릭도 기록합니다. 본 사이트에는 동의 배너가 없습니다. Lovable의 분석은 쿠키를 사용하지 않고, 기기에 아무것도 저장하지 않으며, IP 주소를 보관하거나 방문자를 식별하지 않습니다.",
-  "privacy.5.text2": "방문 페이지, 유입 경로, 국가, 브라우저, 운영체제 및 기기 유형, 체류 시간, 페이지 로딩 속도, 오류, 버튼과 링크 클릭을 기록합니다. 상세 데이터는 90일 동안, 일별 요약은 1년 동안 보관합니다. Lovable이 당사를 위해 이 데이터를 수집합니다. 처리 방식은 Lovable의 개인정보 처리방침에 설명되어 있습니다.",
+  "privacy.5.text1":
+    "공개된 웹사이트에서는 모든 방문자의 페이지 방문, 페이지 체류 시간, 페이지 속도 및 오류를 기록합니다. 버튼과 링크 클릭도 기록합니다. 본 사이트에는 동의 배너가 없습니다. Lovable의 분석은 쿠키를 사용하지 않고, 기기에 아무것도 저장하지 않으며, IP 주소를 보관하거나 방문자를 식별하지 않습니다.",
+  "privacy.5.text2":
+    "방문 페이지, 유입 경로, 국가, 브라우저, 운영체제 및 기기 유형, 체류 시간, 페이지 로딩 속도, 오류, 버튼과 링크 클릭을 기록합니다. 상세 데이터는 90일 동안, 일별 요약은 1년 동안 보관합니다. Lovable이 당사를 위해 이 데이터를 수집합니다. 처리 방식은 Lovable의 개인정보 처리방침에 설명되어 있습니다.",
   "privacy.6.title": "6. 기타 웹사이트 서비스 및 저장",
-  "privacy.6.text1": "Google Fonts는 글꼴을 제공하며, 당사의 미디어 전송 서비스는 녹화된 시연 영상과 자료에 대한 요청을 수신합니다. 이들 서비스는 콘텐츠 제공에 필요한 주소를 포함한 네트워크 요청을 수신하고 자체 조건에 따라 기술적 요청 정보를 처리할 수 있습니다. 글꼴과 미디어는 브라우저에 캐시될 수 있으며 이는 인물 사진 처리와 별개입니다. 공개 데모에는 로그인이 필요하지 않습니다. 관리형 인증 세션이 설정된 경우 인증 클라이언트가 브라우저 저장소에 세션 토큰을 저장할 수 있으며, 이는 생체 인식 템플릿이 아닙니다.",
-  "privacy.6.text2": "시연 기능을 사람을 식별하거나 실제 출입, 안전 또는 법 집행 결정을 내리는 데 사용하지 마세요. 개인정보 관련 질문이나 배포별 데이터 처리 조건은 info@astelytics.com으로 문의해 주세요.",
+  "privacy.6.text1":
+    "Google Fonts는 글꼴을 제공하며, 당사의 미디어 전송 서비스는 녹화된 시연 영상과 자료에 대한 요청을 수신합니다. 이들 서비스는 콘텐츠 제공에 필요한 주소를 포함한 네트워크 요청을 수신하고 자체 조건에 따라 기술적 요청 정보를 처리할 수 있습니다. 글꼴과 미디어는 브라우저에 캐시될 수 있으며 이는 인물 사진 처리와 별개입니다. 공개 데모에는 로그인이 필요하지 않습니다. 관리형 인증 세션이 설정된 경우 인증 클라이언트가 브라우저 저장소에 세션 토큰을 저장할 수 있으며, 이는 생체 인식 템플릿이 아닙니다.",
+  "privacy.6.text2":
+    "시연 기능을 사람을 식별하거나 실제 출입, 안전 또는 법 집행 결정을 내리는 데 사용하지 마세요. 개인정보 관련 질문이나 배포별 데이터 처리 조건은 info@astelytics.com으로 문의해 주세요.",
   "nist.kicker": "독립 평가 · NIST FRTE",
   "nist.title": "NIST FRTE 벤치마크 성능",
   "nist.subtitle": "대규모 1:N 신원 식별(160만 명 갤러리) 및 고보안 1:1 인증 부문의 보고된 평가 결과입니다.",
@@ -232,7 +264,8 @@ export const ko: LocaleMessages = {
   "nist.track": "평가 부문",
   "nist.gallery": "갤러리",
   "nist.oneInMillion": "(100만 건 중 1건)",
-  "nist.note": "NIST는 모든 공급업체를 아우르는 단일 종합 순위를 발표하지 않습니다. 결과는 특정 FRTE 평가 시나리오, 데이터 세트 및 운영 임계값을 반영합니다.",
+  "nist.note":
+    "NIST는 모든 공급업체를 아우르는 단일 종합 순위를 발표하지 않습니다. 결과는 특정 FRTE 평가 시나리오, 데이터 세트 및 운영 임계값을 반영합니다.",
   "contact.headquarters": "본사",
   "contact.sales": "일반 문의 및 영업",
   "contact.support": "기술 지원",
@@ -315,24 +348,128 @@ export const ko: LocaleMessages = {
   "industry.modal.deployment": "배포 및 아키텍처",
   "industry.modal.illustrative": "시각화 예시",
   "industry.modal.demoMessage": "{industry} 분야를 위한 Astelytics 데모를 신청합니다.",
-  "industry.cities.overview": "수천 대의 도시 카메라를 단일 관제 화면으로 통합하여 관제사가 사람, 차량 및 사고를 수 시간이 아닌 수초 만에 찾을 수 있도록 지원합니다.",
-  "industry.cities.deploy": "Astelytics VMS 및 분석 솔루션은 지자체 데이터 센터 또는 소버린 클라우드에서 구동되며, GIS 연계 관제실 및 구역별 엣지 처리를 지원합니다.",
-  "industry.banking.overview": "스푸핑, 딥페이크 및 중복 사기 계좌 생성을 차단하는 생체 신원 확인 기술을 통해 고객의 비대면 온보딩을 지원합니다.",
-  "industry.banking.deploy": "암호화된 템플릿과 완전한 감사 로깅을 지원하며, 은행 자체 보안 영역 내에서 Astelytics API 및 모바일 SDK 형태로 제공됩니다.",
-  "industry.telecom.overview": "합성 신원 및 도용 신원을 차단하는 신분증 및 안면 인증을 통해 SIM 및 디지털 계정 등록을 안전하게 처리합니다.",
-  "industry.telecom.deploy": "Astelytics SDK는 에이전트 기기에서 오프라인 매칭을 수행하며, 네트워크 연결 시 온프레미스 인증 코어와 동기화됩니다.",
-  "industry.retail.overview": "매장 카메라를 익명화된 유동 인구, 대기열, 체류 시간 인텔리전스로 전환하여 인력 배치, 매장 레이아웃 및 도난 손실 방지를 개선합니다.",
-  "industry.retail.deploy": "각 매장의 엣지 분석을 통해 집계 및 익명화된 지표를 중앙 Astelytics 대시보드로 전송하며, 원본 비디오는 외부로 유출되지 않습니다.",
-  "industry.airports.overview": "생체 인증 탑승을 통해 승객의 보안 검색 절차를 가속화하는 동시에 터미널, 계류장, 탑승 게이트를 24시간 안전하게 보호합니다.",
-  "industry.airports.deploy": "이중화 녹화 서버와 자동 페일오버를 갖춘 다중 터미널 Astelytics VMS가 기존 출입 통제 시스템과 원활하게 통합됩니다.",
-  "industry.border.overview": "모든 국경 통과 지점에서 차량 번호판과 컨테이너를 인식하는 동시에, 대규모 통행량을 신속하게 처리하여 여행자와 서류 및 감시 대상 목록을 대조합니다.",
-  "industry.border.deploy": "국가 인프라에 맞춘 완벽한 망 분리(Air-gapped) Astelytics 배포를 지원하며, 신원 대조 시 외부 네트워크 연결이 필요하지 않습니다.",
-  "industry.energy.overview": "3D 디지털 트윈으로 시각화된 원격 위험 현장 전반에서 화재, 연기, 누출 및 불안전한 행동을 조기에 감지합니다.",
-  "industry.energy.deploy": "견고화된(Ruggedized) 엣지 노드가 현장에서 비디오를 직접 처리하고 중앙 Astelytics 운영 센터로 경보 및 텔레메트리 데이터를 스트리밍합니다.",
-  "industry.manufacturing.overview": "공장 전반의 근태 현황과 자재 흐름을 측정하는 동시에 기계 및 차량 주변 작업자의 안전을 확보합니다.",
-  "industry.manufacturing.deploy": "온프레미스 Astelytics 서버가 기존 공장 카메라에 연결되며, 표준 연동 인터페이스를 통해 경보나 신호를 작동시킬 수 있습니다.",
-  "industry.hospitality.overview": "각 건물의 재실 현황과 서비스 수준을 파악하는 동시에 투숙객과 입주자에게 비접촉 출입 경험을 제공합니다.",
-  "industry.hospitality.deploy": "Astelytics는 턴스틸, 엘리베이터, 주차 차단기와 연동되며, 포트폴리오별로 클라우드 또는 온사이트 관리 콘솔을 제공합니다.",
-  "industry.infrastructure.overview": "다층 감지 체계와 위변조 방지 증거 추적 기능을 통해 외곽 경계, 출입구, 물류 허브를 안전하게 보호합니다.",
-  "industry.infrastructure.deploy": "엣지 녹화 복구 기능 및 수사용으로 암호화되어 내보내기 가능한 감사 추적 로그를 지원하는 이중화 Astelytics 아키텍처를 제공합니다.",
+  "industry.cities.overview":
+    "수천 대의 도시 카메라를 단일 관제 화면으로 통합하여 관제사가 사람, 차량 및 사고를 수 시간이 아닌 수초 만에 찾을 수 있도록 지원합니다.",
+  "industry.cities.deploy":
+    "Astelytics VMS 및 분석 솔루션은 지자체 데이터 센터 또는 소버린 클라우드에서 구동되며, GIS 연계 관제실 및 구역별 엣지 처리를 지원합니다.",
+  "industry.banking.overview":
+    "스푸핑, 딥페이크 및 중복 사기 계좌 생성을 차단하는 생체 신원 확인 기술을 통해 고객의 비대면 온보딩을 지원합니다.",
+  "industry.banking.deploy":
+    "암호화된 템플릿과 완전한 감사 로깅을 지원하며, 은행 자체 보안 영역 내에서 Astelytics API 및 모바일 SDK 형태로 제공됩니다.",
+  "industry.telecom.overview":
+    "합성 신원 및 도용 신원을 차단하는 신분증 및 안면 인증을 통해 SIM 및 디지털 계정 등록을 안전하게 처리합니다.",
+  "industry.telecom.deploy":
+    "Astelytics SDK는 에이전트 기기에서 오프라인 매칭을 수행하며, 네트워크 연결 시 온프레미스 인증 코어와 동기화됩니다.",
+  "industry.retail.overview":
+    "매장 카메라를 익명화된 유동 인구, 대기열, 체류 시간 인텔리전스로 전환하여 인력 배치, 매장 레이아웃 및 도난 손실 방지를 개선합니다.",
+  "industry.retail.deploy":
+    "각 매장의 엣지 분석을 통해 집계 및 익명화된 지표를 중앙 Astelytics 대시보드로 전송하며, 원본 비디오는 외부로 유출되지 않습니다.",
+  "industry.airports.overview":
+    "생체 인증 탑승을 통해 승객의 보안 검색 절차를 가속화하는 동시에 터미널, 계류장, 탑승 게이트를 24시간 안전하게 보호합니다.",
+  "industry.airports.deploy":
+    "이중화 녹화 서버와 자동 페일오버를 갖춘 다중 터미널 Astelytics VMS가 기존 출입 통제 시스템과 원활하게 통합됩니다.",
+  "industry.border.overview":
+    "모든 국경 통과 지점에서 차량 번호판과 컨테이너를 인식하는 동시에, 대규모 통행량을 신속하게 처리하여 여행자와 서류 및 감시 대상 목록을 대조합니다.",
+  "industry.border.deploy":
+    "국가 인프라에 맞춘 완벽한 망 분리(Air-gapped) Astelytics 배포를 지원하며, 신원 대조 시 외부 네트워크 연결이 필요하지 않습니다.",
+  "industry.energy.overview":
+    "3D 디지털 트윈으로 시각화된 원격 위험 현장 전반에서 화재, 연기, 누출 및 불안전한 행동을 조기에 감지합니다.",
+  "industry.energy.deploy":
+    "견고화된(Ruggedized) 엣지 노드가 현장에서 비디오를 직접 처리하고 중앙 Astelytics 운영 센터로 경보 및 텔레메트리 데이터를 스트리밍합니다.",
+  "industry.manufacturing.overview":
+    "공장 전반의 근태 현황과 자재 흐름을 측정하는 동시에 기계 및 차량 주변 작업자의 안전을 확보합니다.",
+  "industry.manufacturing.deploy":
+    "온프레미스 Astelytics 서버가 기존 공장 카메라에 연결되며, 표준 연동 인터페이스를 통해 경보나 신호를 작동시킬 수 있습니다.",
+  "industry.hospitality.overview":
+    "각 건물의 재실 현황과 서비스 수준을 파악하는 동시에 투숙객과 입주자에게 비접촉 출입 경험을 제공합니다.",
+  "industry.hospitality.deploy":
+    "Astelytics는 턴스틸, 엘리베이터, 주차 차단기와 연동되며, 포트폴리오별로 클라우드 또는 온사이트 관리 콘솔을 제공합니다.",
+  "industry.infrastructure.overview":
+    "다층 감지 체계와 위변조 방지 증거 추적 기능을 통해 외곽 경계, 출입구, 물류 허브를 안전하게 보호합니다.",
+  "industry.infrastructure.deploy":
+    "엣지 녹화 복구 기능 및 수사용으로 암호화되어 내보내기 가능한 감사 추적 로그를 지원하는 이중화 Astelytics 아키텍처를 제공합니다.",
+  "technology.pillar.vms.title": "확장형 VMS 및 고가용성",
+  "technology.pillar.vms.text":
+    "단일 인터페이스에서 카메라와 서버를 수량 제한 없이 관리합니다. 자동 장애 조치, 장애 후 카메라 SD 카드 영상 복구, 폐쇄망을 위한 오프라인 배포를 지원합니다.",
+  "technology.pillar.vms.tag1": "온프레미스 및 하이브리드",
+  "technology.pillar.vms.tag2": "자동 장애 조치",
+  "technology.pillar.vms.tag3": "망 분리 환경 지원",
+  "technology.pillar.streams.title": "폭넓은 카메라 및 영상 스트림 지원",
+  "technology.pillar.streams.text":
+    "거의 모든 IP 카메라 또는 NVR에 연결할 수 있으며, 다중 GPU 디코딩과 웹·데스크톱·모바일 앱에서의 초저지연 실시간 영상 보기를 지원합니다.",
+  "technology.pillar.streams.tag1": "ONVIF 및 RTSP",
+  "technology.pillar.streams.tag2": "H.264 / H.265 / AV1",
+  "technology.pillar.streams.tag3": "WebRTC",
+  "technology.pillar.ai.title": "온프레미스 AI 및 영상 검색",
+  "technology.pillar.ai.text":
+    "내장형 로컬 AI 도우미를 통해 사용자는 자연어로 맞춤형 탐지 규칙을 생성하고 저장된 영상을 검색할 수 있습니다. 완전한 오프라인 환경에서 작동하며 맞춤형 AI 모델도 지원합니다.",
+  "technology.pillar.ai.tag1": "로컬 AI 도우미",
+  "technology.pillar.ai.tag2": "맞춤형 모델",
+  "technology.pillar.ai.tag3": "증거 영상 검색",
+  "technology.pillar.biometrics.title": "생체 인식 및 다중 플랫폼 SDK",
+  "technology.pillar.biometrics.text":
+    "대규모 1:1 및 1:N 얼굴 인식, 수동형 및 능동형 생체 진위 확인, 오프라인 라이선스를 지원하는 서버용 Linux SDK, 네이티브 iOS/Android 모바일 SDK를 제공합니다.",
+  "technology.pillar.biometrics.tag1": "1:1 및 1:N 인식",
+  "technology.pillar.biometrics.tag2": "생체 진위 확인",
+  "technology.pillar.biometrics.tag3": "Linux 및 모바일 SDK",
+  "technology.pillar.automation.title": "코딩 없는 자동화 및 연동",
+  "technology.pillar.automation.text":
+    "끌어서 놓기 방식의 시각적 작업 흐름 구성 도구로 경보를 발생시키고 AI로 이벤트를 검증하며, 출입 통제, POS/ATM, 인터폰, 외부 API와 원활하게 연동할 수 있습니다.",
+  "technology.pillar.automation.tag1": "시각적 작업 흐름",
+  "technology.pillar.automation.tag2": "REST 및 웹훅",
+  "technology.pillar.automation.tag3": "출입 통제 및 POS",
+  "technology.pillar.security.title": "기업용 보안 및 규정 준수",
+  "technology.pillar.security.text":
+    "다중 테넌트 역할 기반 접근 제어, 디렉터리 로그인(LDAP) 및 2FA, 위변조 방지 워터마크가 적용된 영상 내보내기, 감사 로그를 제공하며, EU GDPR 및 사이버 복원력법(EU CRA)에 완전히 부합합니다.",
+  "technology.pillar.security.tag1": "RBAC 및 2FA",
+  "technology.pillar.security.tag2": "위변조 방지 내보내기",
+  "technology.pillar.security.tag3": "GDPR 및 EU CRA",
+  "technology.flow1.title": "카메라 및 모바일 기기",
+  "technology.flow1.text": "IP 카메라와 모바일 기기에서 영상을 수집합니다.",
+  "technology.flow2.title": "AI 및 VMS 핵심 엔진",
+  "technology.flow2.text": "로컬 AI와 중앙 집중식 VMS 관리로 영상 스트림을 처리합니다.",
+  "technology.flow3.title": "저장 및 장애 조치",
+  "technology.flow3.text": "자동 장애 조치 및 장애 복구 기능으로 영상을 녹화합니다.",
+  "technology.flow4.title": "경보, API 및 출입 통제",
+  "technology.flow4.text": "이벤트를 경보, API 및 출입 통제 시스템으로 전달합니다.",
+  "industry.cities.banner.tag": "VMS · GIS",
+  "industry.cities.banner.status": "UVP-01 · 도시 전역 GIS 및 재식별",
+  "industry.cities.banner.metric1": "지연 시간 < 120ms",
+  "industry.cities.banner.metric2": "영상 스트림 10K+",
+  "industry.banking.banner.tag": "eKYC · SDK",
+  "industry.banking.banner.status": "NIST 평가 최상위권 · eKYC 및 생체 진위 확인",
+  "industry.banking.banner.metric1": "1:1 대조 < 0.3s",
+  "industry.banking.banner.metric2": "ISO 30107-3",
+  "industry.telecom.banner.tag": "OCR · 생체 진위 확인",
+  "industry.telecom.banner.status": "디지털 신원 · SIM 가입 등록",
+  "industry.telecom.banner.metric1": "가입 등록 < 60s",
+  "industry.telecom.banner.metric2": "OCR 문서 200+",
+  "industry.retail.banner.tag": "열지도",
+  "industry.retail.banner.status": "방문객 수 · 대기열 분석",
+  "industry.retail.banner.metric1": "계수 정확도 98%",
+  "industry.retail.banner.metric2": "실시간 구역 현황",
+  "industry.airports.banner.tag": "eGATE · AI",
+  "industry.airports.banner.status": "생체 인식 eGATE · 여객 흐름",
+  "industry.airports.banner.metric1": "게이트 통과 < 8s",
+  "industry.airports.banner.metric2": "1:N 검색 < 0.5s",
+  "industry.border.banner.tag": "ANPR · 1:N",
+  "industry.border.banner.status": "다중 문자 체계 ANPR · 국경 검문소",
+  "industry.border.banner.metric1": "번호판 판독률 99%",
+  "industry.border.banner.metric2": "다중 차로",
+  "industry.energy.banner.tag": "열화상 · 3D",
+  "industry.energy.banner.status": "3D 디지털 트윈 · 열화상 HSE",
+  "industry.energy.banner.metric1": "외곽 경계 24/7",
+  "industry.energy.banner.metric2": "경보 < 2s",
+  "industry.manufacturing.banner.tag": "HSE · PPE",
+  "industry.manufacturing.banner.status": "PPE 착용 준수 · 안전 구역",
+  "industry.manufacturing.banner.metric1": "PPE 분류 12개",
+  "industry.manufacturing.banner.metric2": "경보 < 1s",
+  "industry.hospitality.banner.tag": "출입 · LPR",
+  "industry.hospitality.banner.status": "비접촉 출입 · 재실 현황",
+  "industry.hospitality.banner.metric1": "입장 < 1s",
+  "industry.hospitality.banner.metric2": "ISO 30107-3",
+  "industry.infrastructure.banner.tag": "외곽 경계",
+  "industry.infrastructure.banner.status": "다층 외곽 경계 · LiDAR",
+  "industry.infrastructure.banner.metric1": "탐지 < 1s",
+  "industry.infrastructure.banner.metric2": "가동률 99.9%",
 };
