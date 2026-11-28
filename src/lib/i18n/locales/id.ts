@@ -1,4 +1,4 @@
-import type { LocaleMessages } from './en';
+import type { LocaleMessages } from "./en";
 
 export const id: LocaleMessages = {
   "language.select": "Pilih bahasa",
@@ -21,7 +21,8 @@ export const id: LocaleMessages = {
   "footer.copyright": "© {year} Astelytics LLC. Seluruh hak cipta dilindungi. Terdaftar di Tbilisi, Georgia.",
   "hero.pill": "Platform Visual Terpadu · Analitik AI · Biometrik · Digital Twin",
   "hero.title": "Platform Intelijen Visual Terpadu",
-  "hero.subtitle": "Menggabungkan analitik video AI waktu nyata, biometrik wajah berperingkat teratas NIST, Visual LLM, Digital Twin, dan VMS generasi berikutnya di Amerika Utara dan Selatan, Eropa, Timur Tengah dan Afrika Utara, Asia, serta Afrika.",
+  "hero.subtitle":
+    "Menggabungkan analitik video AI waktu nyata, biometrik wajah berperingkat teratas NIST, Visual LLM, Digital Twin, dan VMS generasi berikutnya di Amerika Utara dan Selatan, Eropa, Timur Tengah dan Afrika Utara, Asia, serta Afrika.",
   "hero.request": "Minta Demo Perusahaan",
   "hero.explore": "Jelajahi Solusi",
   "hero.demo": "DEMONSTRASI PLATFORM",
@@ -42,7 +43,8 @@ export const id: LocaleMessages = {
   "section.contact.title": "Minta demo untuk perusahaan Anda.",
   "solution.uvp.label": "Platform Terpadu",
   "solution.uvp.heading": "Platform Visual Terpadu",
-  "solution.uvp.desc": "Intelijen visual menyeluruh yang menyatukan VMS generasi berikutnya, analitik AI waktu nyata, Visual LLM, Digital Twin, dan PSIM / SCADA.",
+  "solution.uvp.desc":
+    "Intelijen visual menyeluruh yang menyatukan VMS generasi berikutnya, analitik AI waktu nyata, Visual LLM, Digital Twin, dan PSIM / SCADA.",
   "solution.uvp.item1": "Pemantauan multikamera dan pemutaran ulang VMS tersinkronisasi",
   "solution.uvp.item2": "Analitik AI waktu nyata, daftar pantauan, dan LPR/ANPR",
   "solution.uvp.item3": "Pencarian rekaman dengan bahasa alami melalui Visual LLM",
@@ -50,7 +52,8 @@ export const id: LocaleMessages = {
   "solution.uvp.item5": "Otomatisasi lintas sistem PSIM / SCADA",
   "solution.city.label": "Kota Aman",
   "solution.city.heading": "Kota Aman dan Keselamatan Publik",
-  "solution.city.desc": "Pengenalan wajah waktu nyata, LPR/ANPR lintas aksara, dan analitik perilaku untuk keselamatan di wilayah perkotaan dan lokasi kritis.",
+  "solution.city.desc":
+    "Pengenalan wajah waktu nyata, LPR/ANPR lintas aksara, dan analitik perilaku untuk keselamatan di wilayah perkotaan dan lokasi kritis.",
   "solution.city.item1": "Pencocokan daftar pantauan waktu nyata dan identifikasi ulang lintas kamera",
   "solution.city.item2": "LPR/ANPR lintas aksara dan klasifikasi kendaraan",
   "solution.city.item3": "Peringatan keselamatan (perkelahian, orang terjatuh, zona terlarang)",
@@ -58,7 +61,8 @@ export const id: LocaleMessages = {
   "solution.city.item5": "Penerapan pada infrastruktur lokal dan GPU di perangkat tepi",
   "solution.bank.label": "Perbankan dan eKYC",
   "solution.bank.heading": "Perbankan dan eKYC",
-  "solution.bank.desc": "Pendaftaran digital yang aman dengan deteksi keaslian biometrik, pencocokan wajah 1:1/1:N, dan verifikasi dokumen identitas.",
+  "solution.bank.desc":
+    "Pendaftaran digital yang aman dengan deteksi keaslian biometrik, pencocokan wajah 1:1/1:N, dan verifikasi dokumen identitas.",
   "solution.bank.item1": "Deteksi keaslian subjek dari satu pengambilan gambar dan secara aktif",
   "solution.bank.item2": "Verifikasi wajah 1:1 dan identifikasi 1:N",
   "solution.bank.item3": "Perlindungan terhadap deepfake dan pemalsuan biometrik",
@@ -66,7 +70,8 @@ export const id: LocaleMessages = {
   "solution.bank.item5": "Verifikasi dalam waktu kurang dari 1 detik (< 1 dtk)",
   "solution.retail.label": "Ritel dan Perusahaan",
   "solution.retail.heading": "Ritel dan Perusahaan",
-  "solution.retail.desc": "Analitik video AI waktu nyata untuk jumlah pengunjung, peta panas termal, pemantauan antrean, demografi, dan keselamatan kerja.",
+  "solution.retail.desc":
+    "Analitik video AI waktu nyata untuk jumlah pengunjung, peta panas termal, pemantauan antrean, demografi, dan keselamatan kerja.",
   "solution.retail.item1": "Peta panas dan durasi kunjungan",
   "solution.retail.item2": "Penghitungan orang dan prediksi jam sibuk",
   "solution.retail.item3": "Pemantauan dan peringatan antrean",
@@ -74,7 +79,8 @@ export const id: LocaleMessages = {
   "solution.retail.item5": "Intelijen ritel dan keselamatan untuk banyak lokasi",
   "solution.traffic.label": "Pengendalian Lalu Lintas",
   "solution.traffic.heading": "Pengendalian Lalu Lintas dan Analitik Sistem Transportasi Cerdas",
-  "solution.traffic.desc": "Penegakan keselamatan jalan otomatis, LPR/ANPR lintas aksara, klasifikasi kendaraan, dan intelijen kemacetan waktu nyata.",
+  "solution.traffic.desc":
+    "Penegakan keselamatan jalan otomatis, LPR/ANPR lintas aksara, klasifikasi kendaraan, dan intelijen kemacetan waktu nyata.",
   "solution.traffic.item1": "Deteksi pelanggaran batas kecepatan, termasuk pada laju tinggi",
   "solution.traffic.item2": "Peringatan kendaraan melawan arah dan pelanggaran lajur",
   "solution.traffic.item3": "Pemantauan parkir ilegal dan kendaraan berhenti",
@@ -86,13 +92,17 @@ export const id: LocaleMessages = {
   "cta.traffic": "Buka Laporan Pengendalian Lalu Lintas",
   "cta.nist": "Akurasi Berperingkat Teratas NIST FRTE",
   "technology.ingestion.title": "Penerimaan Video dan Kamera Universal",
-  "technology.ingestion.text": "Integrasi lancar dengan kamera IP yang sudah ada, aliran RTSP/ONVIF, dan platform VMS perusahaan.",
+  "technology.ingestion.text":
+    "Integrasi lancar dengan kamera IP yang sudah ada, aliran RTSP/ONVIF, dan platform VMS perusahaan.",
   "technology.deployment.title": "Penerapan Fleksibel (Lokal dan Komputasi Awan)",
-  "technology.deployment.text": "Jalankan pada server GPU lokal, perangkat komputasi tepi, atau lingkungan komputasi awan privat dengan kedaulatan data penuh.",
+  "technology.deployment.text":
+    "Jalankan pada server GPU lokal, perangkat komputasi tepi, atau lingkungan komputasi awan privat dengan kedaulatan data penuh.",
   "technology.developer.title": "API dan SDK Seluler Siap Pakai untuk Pengembang",
-  "technology.developer.text": "API REST/gRPC, webhook, serta SDK biometrik native Android/iOS untuk integrasi cepat ke aplikasi perbankan dan perusahaan.",
+  "technology.developer.text":
+    "API REST/gRPC, webhook, serta SDK biometrik native Android/iOS untuk integrasi cepat ke aplikasi perbankan dan perusahaan.",
   "technology.security.title": "Keamanan dan Skalabilitas Kelas Perusahaan",
-  "technology.security.text": "Arsitektur yang selaras dengan GDPR dengan kontrol akses berbasis peran, templat biometrik terenkripsi, dan penskalaan horizontal dari satu lokasi hingga seluruh kota.",
+  "technology.security.text":
+    "Arsitektur yang selaras dengan GDPR dengan kontrol akses berbasis peran, templat biometrik terenkripsi, dan penskalaan horizontal dari satu lokasi hingga seluruh kota.",
   "industry.cities": "Kota Aman dan Pemerintah Daerah",
   "industry.banking": "Perbankan dan Teknologi Finansial",
   "industry.telecom": "Telekomunikasi dan Identitas Digital",
@@ -104,13 +114,17 @@ export const id: LocaleMessages = {
   "industry.hospitality": "Hospitalitas Cerdas dan Properti Komersial",
   "industry.infrastructure": "Infrastruktur Kritis",
   "useCase.safety.title": "Keselamatan Publik, VMS, dan Deteksi Insiden",
-  "useCase.safety.text": "Pemantauan VMS terpusat dengan pengenalan wajah waktu nyata, peringatan VIP/daftar pantauan, deteksi perkelahian dan agresi, peringatan orang terjatuh, serta identifikasi ulang lintas kamera.",
+  "useCase.safety.text":
+    "Pemantauan VMS terpusat dengan pengenalan wajah waktu nyata, peringatan VIP/daftar pantauan, deteksi perkelahian dan agresi, peringatan orang terjatuh, serta identifikasi ulang lintas kamera.",
   "useCase.traffic.title": "Lalu Lintas Cerdas dan Analitik LPR/ANPR",
-  "useCase.traffic.text": "Pengenalan pelat nomor lintas aksara (Latin, Arab, Kiril, dan aksara Asia), klasifikasi merek/model/warna kendaraan, analitik kecepatan/lajur, dan kontrol akses otomatis.",
+  "useCase.traffic.text":
+    "Pengenalan pelat nomor lintas aksara (Latin, Arab, Kiril, dan aksara Asia), klasifikasi merek/model/warna kendaraan, analitik kecepatan/lajur, dan kontrol akses otomatis.",
   "useCase.ekyc.title": "Pendaftaran Digital, eKYC, dan Perlindungan dari Deepfake",
-  "useCase.ekyc.text": "Deteksi keaslian subjek pasif/aktif, pencocokan wajah 1:1 dan 1:N dalam waktu kurang dari 1 detik, OCR dokumen, serta perlindungan antipemalsuan terhadap deepfake dan serangan pemutaran ulang.",
+  "useCase.ekyc.text":
+    "Deteksi keaslian subjek pasif/aktif, pencocokan wajah 1:1 dan 1:N dalam waktu kurang dari 1 detik, OCR dokumen, serta perlindungan antipemalsuan terhadap deepfake dan serangan pemutaran ulang.",
   "useCase.retail.title": "Ritel, Kesehatan dan Keselamatan Kerja serta Lingkungan Industri, dan Analitik Ruang",
-  "useCase.retail.text": "Penghitungan pengunjung, pemantauan antrean, peta panas termal, prediksi jam sibuk, demografi jenis kelamin/usia anonim, serta penegakan kebijakan tempat kerja (penggunaan ponsel dan kepatuhan keselamatan).",
+  "useCase.retail.text":
+    "Penghitungan pengunjung, pemantauan antrean, peta panas termal, prediksi jam sibuk, demografi jenis kelamin/usia anonim, serta penegakan kebijakan tempat kerja (penggunaan ponsel dan kepatuhan keselamatan).",
   "form.aria": "Permintaan demo perusahaan",
   "form.fullName": "Nama Lengkap",
   "form.fullNamePlaceholder": "misalnya, Budi Santoso",
@@ -125,17 +139,20 @@ export const id: LocaleMessages = {
   "form.invalidEmail": "Email tidak valid",
   "form.consentBefore": "Saya menyetujui",
   "form.consentLink": "Kebijakan Privasi dan Pemberitahuan GDPR",
-  "form.consentAfter": "dan memberikan persetujuan kepada Astelytics LLC untuk memproses detail pertanyaan saya guna menanggapi permintaan ini.",
+  "form.consentAfter":
+    "dan memberikan persetujuan kepada Astelytics LLC untuk memproses detail pertanyaan saya guna menanggapi permintaan ini.",
   "form.consentRequired": "Harap setujui Kebijakan Privasi dan Pemberitahuan GDPR.",
   "form.turnstileRequired": "Harap selesaikan verifikasi antispam.",
-  "form.turnstileFailed": "Verifikasi antispam tidak dapat dimuat. Muat ulang untuk mencoba lagi atau kirim email ke info@astelytics.com.",
+  "form.turnstileFailed":
+    "Verifikasi antispam tidak dapat dimuat. Muat ulang untuk mencoba lagi atau kirim email ke info@astelytics.com.",
   "form.send": "Kirim",
   "form.sending": "Mengirim…",
   "form.failure": "Kami tidak dapat menyimpan permintaan Anda. Coba lagi atau kirim email ke",
   "form.toastTitle": "Permintaan demo diterima",
   "form.toastBody": "Permintaan Anda telah dicatat untuk tim solusi perusahaan kami.",
   "form.doneTitle": "Permintaan demo diterima",
-  "form.doneBody": "Terima kasih. Tim solusi perusahaan kami telah mencatat permintaan Anda dan akan menghubungi Anda dalam 24 jam.",
+  "form.doneBody":
+    "Terima kasih. Tim solusi perusahaan kami telah mencatat permintaan Anda dan akan menghubungi Anda dalam 24 jam.",
   "form.urgent": "Kirim email mendesak ke",
   "form.another": "Kirim permintaan lain",
   "trust.gdpr": "Prinsip yang selaras dengan GDPR",
@@ -144,29 +161,40 @@ export const id: LocaleMessages = {
   "trust.privacy": "Privasi dan GDPR",
   "face.kicker": "MESIN BIOMETRIK · LINGKUNGAN UJI INTERAKTIF",
   "face.title": "Uji Pengenalan Wajah Astelytics secara langsung.",
-  "face.subtitle": "Unggah potret atau gunakan kamera untuk mengevaluasi deteksi waktu nyata, pencocokan 1:1/1:N, keaslian subjek, dan atribut wajah.",
-  "face.subtitle.detection": "Unggah potret, adegan kerumunan, atau gunakan kamera untuk mendeteksi wajah secara real-time.",
-  "face.subtitle.verification": "Bandingkan dua foto (1:1) — seperti selfie dengan paspor — untuk memverifikasi identitas.",
-  "face.subtitle.recognition": "Unggah potret referensi dan nyalakan webcam untuk menjalankan pengenalan langsung secara real-time.",
+  "face.subtitle":
+    "Unggah potret atau gunakan kamera untuk mengevaluasi deteksi waktu nyata, pencocokan 1:1/1:N, keaslian subjek, dan atribut wajah.",
+  "face.subtitle.detection":
+    "Unggah potret, adegan kerumunan, atau gunakan kamera untuk mendeteksi wajah secara real-time.",
+  "face.subtitle.verification":
+    "Bandingkan dua foto (1:1) — seperti selfie dengan paspor — untuk memverifikasi identitas.",
+  "face.subtitle.recognition":
+    "Unggah potret referensi dan nyalakan webcam untuk menjalankan pengenalan langsung secara real-time.",
   "face.subtitle.search": "Unggah wajah kueri atau gunakan kamera untuk mencari kecocokan 1:N dalam database galeri.",
-  "face.subtitle.liveness": "Gunakan webcam untuk deteksi keaslian subjek pasif dan uji pemalsuan dengan foto atau layar.",
-  "face.subtitle.attributes": "Unggah potret atau gunakan kamera untuk menganalisis usia, gender, emosi, dan atribut wajah.",
+  "face.subtitle.liveness":
+    "Gunakan webcam untuk deteksi keaslian subjek pasif dan uji pemalsuan dengan foto atau layar.",
+  "face.subtitle.attributes":
+    "Unggah potret atau gunakan kamera untuk menganalisis usia, gender, emosi, dan atribut wajah.",
   "face.subtitle.dashboard": "Tinjau metrik sesi langsung, riwayat pengenalan, dan log kinerja API.",
-  "face.subtitle.mobile": "Jelajahi verifikasi biometrik pada perangkat, pendaftaran eKYC, dan keaslian subjek aktif di Android.",
+  "face.subtitle.mobile":
+    "Jelajahi verifikasi biometrik pada perangkat, pendaftaran eKYC, dan keaslian subjek aktif di Android.",
   "face.api": "LINGKUNGAN UJI API SIAP DIGUNAKAN",
   "face.maxUpload": "UNGGAHAN MAKSIMAL 10 MB",
   "face.ready": "LINGKUNGAN UJI INTERAKTIF · SIAP UNTUK INFRASTRUKTUR LOKAL DAN API",
   "face.mobileLink": "Perlu pengujian langsung di perangkat? Beralih ke Demo SDK Seluler (Android APK) →",
   "mobile.kicker": "SDK BIOMETRIK SELULER",
   "mobile.title": "Demo SDK Seluler Astelytics",
-  "mobile.subtitle": "Rasakan pengenalan wajah kelas perusahaan, pencocokan 1:1/1:N, dan deteksi keaslian subjek pasif langsung di ponsel Android Anda.",
+  "mobile.subtitle":
+    "Rasakan pengenalan wajah kelas perusahaan, pencocokan 1:1/1:N, dan deteksi keaslian subjek pasif langsung di ponsel Android Anda.",
   "mobile.scenariosAria": "Skenario demonstrasi SDK seluler",
   "mobile.testLabel": "YANG DAPAT ANDA UJI",
-  "mobile.included": "Juga tersedia: Laboratorium SDK untuk pengujian langsung deteksi wajah, verifikasi (1:1), pengenalan (1:N), atribut wajah, dan deteksi keaslian subjek.",
+  "mobile.included":
+    "Juga tersedia: Laboratorium SDK untuk pengujian langsung deteksi wajah, verifikasi (1:1), pengenalan (1:N), atribut wajah, dan deteksi keaslian subjek.",
   "mobile.bank.title": "Perbankan — Pengalaman Biometrik yang Aman",
-  "mobile.bank.subtitle": "Pelajari bagaimana pengenalan wajah dapat mendukung pendaftaran nasabah, verifikasi identitas, dan otorisasi transaksi yang aman.",
+  "mobile.bank.subtitle":
+    "Pelajari bagaimana pengenalan wajah dapat mendukung pendaftaran nasabah, verifikasi identitas, dan otorisasi transaksi yang aman.",
   "mobile.bank.registration.title": "Pendaftaran Nasabah",
-  "mobile.bank.registration.text": "Demonstrasikan proses pendaftaran nasabah bank dengan pengambilan gambar dokumen identitas dan swafoto.",
+  "mobile.bank.registration.text":
+    "Demonstrasikan proses pendaftaran nasabah bank dengan pengambilan gambar dokumen identitas dan swafoto.",
   "mobile.bank.verification.title": "Verifikasi Wajah (1:1)",
   "mobile.bank.verification.text": "Bandingkan swafoto langsung dengan wajah referensi.",
   "mobile.bank.liveness.title": "Deteksi Keaslian Subjek",
@@ -174,25 +202,33 @@ export const id: LocaleMessages = {
   "mobile.bank.transaction.title": "Persetujuan Transaksi",
   "mobile.bank.transaction.text": "Uji persetujuan transfer bank demonstrasi melalui autentikasi biometrik.",
   "mobile.government.title": "Pemerintahan Elektronik — Verifikasi Identitas Digital",
-  "mobile.government.subtitle": "Rasakan bagaimana identifikasi biometrik dapat mempermudah akses ke portal pemerintah dan mendukung layanan publik digital yang aman.",
+  "mobile.government.subtitle":
+    "Rasakan bagaimana identifikasi biometrik dapat mempermudah akses ke portal pemerintah dan mendukung layanan publik digital yang aman.",
   "mobile.government.identification.title": "Identifikasi Warga (1:N)",
-  "mobile.government.identification.text": "Identifikasi warga dengan membandingkan wajahnya terhadap basis data demonstrasi yang telah terdaftar.",
+  "mobile.government.identification.text":
+    "Identifikasi warga dengan membandingkan wajahnya terhadap basis data demonstrasi yang telah terdaftar.",
   "mobile.government.login.title": "Masuk dengan Biometrik",
   "mobile.government.login.text": "Uji akses biometrik ke akun demonstrasi pemerintahan digital.",
   "mobile.government.liveness.title": "Deteksi Keaslian Subjek",
   "mobile.government.liveness.text": "Validasi swafoto langsung selama autentikasi.",
   "mobile.government.approval.title": "Persetujuan Permohonan",
-  "mobile.government.approval.text": "Verifikasi identitas dalam alur kerja demonstrasi persetujuan layanan pemerintah.",
+  "mobile.government.approval.text":
+    "Verifikasi identitas dalam alur kerja demonstrasi persetujuan layanan pemerintah.",
   "mobile.investigation.title": "Penegakan Hukum — Perangkat Investigasi Cerdas",
-  "mobile.investigation.subtitle": "Jelajahi kemampuan investigasi biometrik melalui skenario demonstrasi penegakan hukum yang terkendali, didukung teknologi pengenalan wajah Astelytics.",
+  "mobile.investigation.subtitle":
+    "Jelajahi kemampuan investigasi biometrik melalui skenario demonstrasi penegakan hukum yang terkendali, didukung teknologi pengenalan wajah Astelytics.",
   "mobile.investigation.wanted.title": "Daftar Buronan Waktu Nyata",
-  "mobile.investigation.wanted.text": "Gunakan kamera ponsel untuk membandingkan wajah dengan daftar buronan demonstrasi yang telah terdaftar menggunakan pengenalan wajah 1:N.",
+  "mobile.investigation.wanted.text":
+    "Gunakan kamera ponsel untuk membandingkan wajah dengan daftar buronan demonstrasi yang telah terdaftar menggunakan pengenalan wajah 1:N.",
   "mobile.investigation.history.title": "Pencarian Riwayat Wajah",
-  "mobile.investigation.history.text": "Jelajahi riwayat demonstrasi kemunculan di kamera yang ditampilkan pada peta rute.",
+  "mobile.investigation.history.text":
+    "Jelajahi riwayat demonstrasi kemunculan di kamera yang ditampilkan pada peta rute.",
   "mobile.investigation.attributes.title": "Pencarian Berdasarkan Atribut",
-  "mobile.investigation.attributes.text": "Filter rekaman wajah terdaftar menggunakan atribut yang diperkirakan SDK, seperti usia, persepsi jenis kelamin, rambut wajah, kacamata, karakteristik rambut, dan penutup kepala.",
+  "mobile.investigation.attributes.text":
+    "Filter rekaman wajah terdaftar menggunakan atribut yang diperkirakan SDK, seperti usia, persepsi jenis kelamin, rambut wajah, kacamata, karakteristik rambut, dan penutup kepala.",
   "mobile.tryTitle": "Coba Astelytics ID v1.1.0 di Android",
-  "mobile.tryText": "Unduh aplikasi Demo Seluler Astelytics dan rasakan pengenalan biometrik langsung di ponsel Android Anda.",
+  "mobile.tryText":
+    "Unduh aplikasi Demo Seluler Astelytics dan rasakan pengenalan biometrik langsung di ponsel Android Anda.",
   "mobile.android": "Android 8.0 atau lebih baru",
   "mobile.release": "Rilis Langsung (APK)",
   "mobile.onDevice": "Pemrosesan biometrik di perangkat",
@@ -201,29 +237,43 @@ export const id: LocaleMessages = {
   "privacy.back": "Kembali ke Astelytics",
   "privacy.title": "Kebijakan Privasi dan Pemberitahuan GDPR",
   "privacy.updated": "Astelytics LLC · Tbilisi, Georgia · Diperbarui 21 November 2026",
-  "privacy.intro": "Pemberitahuan ini menjelaskan situs web demonstrasi saat ini. Kewajiban privasi perusahaan bergantung pada penerapan, tujuan pemrosesan, dan hukum yang berlaku; pemberitahuan ini bukan sertifikasi kepatuhan hukum.",
+  "privacy.intro":
+    "Pemberitahuan ini menjelaskan situs web demonstrasi saat ini. Kewajiban privasi perusahaan bergantung pada penerapan, tujuan pemrosesan, dan hukum yang berlaku; pemberitahuan ini bukan sertifikasi kepatuhan hukum.",
   "privacy.1.title": "1. Potret web dan evaluasi biometrik",
-  "privacy.1.text1": "Demo Antarmuka Web yang tidak terhubung ke layanan menjalankan pemeriksaan ilustratif secara lokal, bukan inferensi biometrik yang sesungguhnya. Potret, bingkai kamera web yang diambil, dan hasil tetap berada dalam memori peramban hingga Anda menghapusnya atau meninggalkan halaman. Data tersebut tidak ditulis ke penyimpanan persisten peramban atau basis data aplikasi, tidak didaftarkan ke galeri, dan tidak digunakan oleh demo web ini untuk melatih model. Aliran kamera web berhenti saat gambar diambil, kamera ditutup, atau ruang kerja ditinggalkan.",
-  "privacy.1.text2": "Jika layanan wajah eksternal dihubungkan, memilih Jalankan Analisis akan mengirim potret pilihan Anda melalui proksi server HTTPS kami ke layanan tersebut. Proksi menggunakan Cache-Control: no-store dan tidak dengan sengaja menyimpan atau mencatat muatan gambar secara persisten. Gambar dan hasil tetap terlihat di ruang kerja hingga dihapus; keduanya tidak langsung dibuang setelah pemeriksaan. Penyedia yang terhubung menerima gambar tersebut, sehingga identitas penyedia, lokasi pemrosesan, ketentuan retensi, dan ketentuan pelatihan modelnya harus dikonfirmasi sebelum data pribadi nyata digunakan. Kami tidak dapat menjanjikan nihil retensi oleh layanan yang belum dikonfigurasi.",
+  "privacy.1.text1":
+    "Demo Antarmuka Web yang tidak terhubung ke layanan menjalankan pemeriksaan ilustratif secara lokal, bukan inferensi biometrik yang sesungguhnya. Potret, bingkai kamera web yang diambil, dan hasil tetap berada dalam memori peramban hingga Anda menghapusnya atau meninggalkan halaman. Data tersebut tidak ditulis ke penyimpanan persisten peramban atau basis data aplikasi, tidak didaftarkan ke galeri, dan tidak digunakan oleh demo web ini untuk melatih model. Aliran kamera web berhenti saat gambar diambil, kamera ditutup, atau ruang kerja ditinggalkan.",
+  "privacy.1.text2":
+    "Jika layanan wajah eksternal dihubungkan, memilih Jalankan Analisis akan mengirim potret pilihan Anda melalui proksi server HTTPS kami ke layanan tersebut. Proksi menggunakan Cache-Control: no-store dan tidak dengan sengaja menyimpan atau mencatat muatan gambar secara persisten. Gambar dan hasil tetap terlihat di ruang kerja hingga dihapus; keduanya tidak langsung dibuang setelah pemeriksaan. Penyedia yang terhubung menerima gambar tersebut, sehingga identitas penyedia, lokasi pemrosesan, ketentuan retensi, dan ketentuan pelatihan modelnya harus dikonfirmasi sebelum data pribadi nyata digunakan. Kami tidak dapat menjanjikan nihil retensi oleh layanan yang belum dikonfigurasi.",
   "privacy.2.title": "2. SDK seluler dan kedaulatan data perusahaan",
-  "privacy.2.text1": "SDK Android disediakan untuk evaluasi biometrik di perangkat. Situs web ini tidak menerima potret dari APK. Izin, perilaku jaringan, dan retensi aplikasi itu sendiri harus ditinjau berdasarkan versi yang dirilis; situs web ini saja tidak menetapkan praktik tersebut. Unduhan APK dihoskan di GitHub, yang menerima permintaan unduhan berdasarkan ketentuan privasinya sendiri.",
-  "privacy.2.text2": "Opsi penerapan perusahaan pada infrastruktur lokal, komputasi awan privat, dan lingkungan yang terisolasi dari jaringan eksternal mendukung kendali klien atas aliran video dan templat biometrik. Arsitektur dapat mendukung prinsip GDPR Uni Eropa mengenai keabsahan, minimalisasi data, pembatasan tujuan, dan pembatasan penyimpanan, serta kerangka regional seperti hukum perlindungan data pribadi yang berlaku di Timur Tengah dan Afrika Utara. Kepatuhan memerlukan dasar hukum, langkah perlindungan, kontrak, dan keputusan retensi yang spesifik untuk setiap penerapan; pemrosesan biometrik mungkin memerlukan perlindungan tambahan.",
+  "privacy.2.text1":
+    "SDK Android disediakan untuk evaluasi biometrik di perangkat. Situs web ini tidak menerima potret dari APK. Izin, perilaku jaringan, dan retensi aplikasi itu sendiri harus ditinjau berdasarkan versi yang dirilis; situs web ini saja tidak menetapkan praktik tersebut. Unduhan APK dihoskan di GitHub, yang menerima permintaan unduhan berdasarkan ketentuan privasinya sendiri.",
+  "privacy.2.text2":
+    "Opsi penerapan perusahaan pada infrastruktur lokal, komputasi awan privat, dan lingkungan yang terisolasi dari jaringan eksternal mendukung kendali klien atas aliran video dan templat biometrik. Arsitektur dapat mendukung prinsip GDPR Uni Eropa mengenai keabsahan, minimalisasi data, pembatasan tujuan, dan pembatasan penyimpanan, serta kerangka regional seperti hukum perlindungan data pribadi yang berlaku di Timur Tengah dan Afrika Utara. Kepatuhan memerlukan dasar hukum, langkah perlindungan, kontrak, dan keputusan retensi yang spesifik untuk setiap penerapan; pemrosesan biometrik mungkin memerlukan perlindungan tambahan.",
   "privacy.3.title": "3. Pertanyaan melalui kontak dan persetujuan",
-  "privacy.3.text1": "Astelytics LLC, Tbilisi, Georgia adalah pengendali detail pertanyaan: nama lengkap, email, perusahaan, wilayah, dan pesan opsional. Saat Anda memberikan persetujuan dan mengirimkan formulir, kami menyimpan pertanyaan beserta catatan persetujuan bertanggal untuk menanggapi permintaan B2B Anda. Data pertanyaan tidak dijual atau digunakan untuk pemasaran yang tidak terkait. Penyedia hosting terkelola kami, Lovable Cloud, memproses dan menyimpannya atas nama kami; pengiriman email mendesak juga melibatkan penyedia email Anda dan kami.",
-  "privacy.3.text2": "Kami menyimpan pertanyaan hanya selama diperlukan untuk menangani permintaan dan kewajiban hukum yang berlaku. Hubungi info@astelytics.com untuk meminta akses, perbaikan, penghapusan, pembatasan, atau portabilitas jika berlaku, mengajukan keberatan atas pemrosesan, atau menarik persetujuan. Penarikan persetujuan tidak memengaruhi pemrosesan sah sebelumnya. Anda dapat mengajukan pengaduan kepada otoritas pengawas yang relevan. Hindari mengirimkan informasi biometrik sensitif dalam pesan pertanyaan.",
+  "privacy.3.text1":
+    "Astelytics LLC, Tbilisi, Georgia adalah pengendali detail pertanyaan: nama lengkap, email, perusahaan, wilayah, dan pesan opsional. Saat Anda memberikan persetujuan dan mengirimkan formulir, kami menyimpan pertanyaan beserta catatan persetujuan bertanggal untuk menanggapi permintaan B2B Anda. Data pertanyaan tidak dijual atau digunakan untuk pemasaran yang tidak terkait. Penyedia hosting terkelola kami, Lovable Cloud, memproses dan menyimpannya atas nama kami; pengiriman email mendesak juga melibatkan penyedia email Anda dan kami.",
+  "privacy.3.text2":
+    "Kami menyimpan pertanyaan hanya selama diperlukan untuk menangani permintaan dan kewajiban hukum yang berlaku. Hubungi info@astelytics.com untuk meminta akses, perbaikan, penghapusan, pembatasan, atau portabilitas jika berlaku, mengajukan keberatan atas pemrosesan, atau menarik persetujuan. Penarikan persetujuan tidak memengaruhi pemrosesan sah sebelumnya. Anda dapat mengajukan pengaduan kepada otoritas pengawas yang relevan. Hindari mengirimkan informasi biometrik sensitif dalam pesan pertanyaan.",
   "privacy.4.title": "4. Keamanan dan pencegahan penyalahgunaan",
-  "privacy.4.text1": "Permintaan pada situs yang dipublikasikan menggunakan HTTPS. Kami memvalidasi masukan, menggunakan perangkap spam tersembunyi dan pemeriksaan waktu pengisian minimum, serta menerapkan pembatasan per server dengan upaya terbaik pada formulir kontak (tiga pengiriman per alamat jaringan setiap sepuluh menit) dan proksi wajah. Penghitung sementara dapat direset dan tidak dibagikan antarserver. Jika Cloudflare Turnstile opsional dikonfigurasi, layanan tersebut menerima token verifikasi, alamat jaringan, dan sinyal peramban/perangkat untuk menilai penyalahgunaan berdasarkan kebijakan privasi Cloudflare. Tanpanya, tidak ada skrip Turnstile yang dimuat. Pengenal jaringan untuk pencegahan penyalahgunaan digunakan untuk verifikasi dan penghitung sementara dalam memori, serta tidak disimpan bersama pertanyaan. Tidak ada langkah perlindungan yang menjamin keamanan mutlak.",
+  "privacy.4.text1":
+    "Permintaan pada situs yang dipublikasikan menggunakan HTTPS. Kami memvalidasi masukan, menggunakan perangkap spam tersembunyi dan pemeriksaan waktu pengisian minimum, serta menerapkan pembatasan per server dengan upaya terbaik pada formulir kontak (tiga pengiriman per alamat jaringan setiap sepuluh menit) dan proksi wajah. Penghitung sementara dapat direset dan tidak dibagikan antarserver. Jika Cloudflare Turnstile opsional dikonfigurasi, layanan tersebut menerima token verifikasi, alamat jaringan, dan sinyal peramban/perangkat untuk menilai penyalahgunaan berdasarkan kebijakan privasi Cloudflare. Tanpanya, tidak ada skrip Turnstile yang dimuat. Pengenal jaringan untuk pencegahan penyalahgunaan digunakan untuk verifikasi dan penghitung sementara dalam memori, serta tidak disimpan bersama pertanyaan. Tidak ada langkah perlindungan yang menjamin keamanan mutlak.",
   "privacy.5.title": "5. Analitik pengunjung",
-  "privacy.5.text1": "Pada situs web yang dipublikasikan, kunjungan halaman, waktu di halaman, kecepatan halaman, dan kesalahan dicatat untuk setiap pengunjung. Klik pada tombol dan tautan juga dicatat. Situs ini tidak memiliki spanduk persetujuan. Analitik Lovable tidak menggunakan kuki, tidak menyimpan apa pun di perangkat Anda, tidak menyimpan alamat IP, dan tidak mengidentifikasi pengunjung.",
-  "privacy.5.text2": "Analitik mencatat halaman yang dikunjungi, sumber kedatangan pengunjung, negara, peramban, sistem operasi dan jenis perangkat, waktu yang dihabiskan, kecepatan pemuatan halaman, kesalahan, serta klik tombol dan tautan. Data terperinci disimpan selama 90 hari dan ringkasan harian selama satu tahun. Lovable mengumpulkan data ini untuk kami. Kebijakan privasi Lovable menjelaskan cara penanganannya.",
+  "privacy.5.text1":
+    "Pada situs web yang dipublikasikan, kunjungan halaman, waktu di halaman, kecepatan halaman, dan kesalahan dicatat untuk setiap pengunjung. Klik pada tombol dan tautan juga dicatat. Situs ini tidak memiliki spanduk persetujuan. Analitik Lovable tidak menggunakan kuki, tidak menyimpan apa pun di perangkat Anda, tidak menyimpan alamat IP, dan tidak mengidentifikasi pengunjung.",
+  "privacy.5.text2":
+    "Analitik mencatat halaman yang dikunjungi, sumber kedatangan pengunjung, negara, peramban, sistem operasi dan jenis perangkat, waktu yang dihabiskan, kecepatan pemuatan halaman, kesalahan, serta klik tombol dan tautan. Data terperinci disimpan selama 90 hari dan ringkasan harian selama satu tahun. Lovable mengumpulkan data ini untuk kami. Kebijakan privasi Lovable menjelaskan cara penanganannya.",
   "privacy.6.title": "6. Layanan situs web lainnya dan penyimpanan",
-  "privacy.6.text1": "Google Fonts menyediakan jenis huruf kami, dan layanan pengiriman media kami menerima permintaan rekaman demonstrasi dan aset. Layanan tersebut menerima permintaan jaringan, termasuk alamat yang diperlukan untuk mengirimkan konten, dan dapat memproses informasi teknis permintaan berdasarkan ketentuannya sendiri. Huruf dan media dapat disimpan dalam tembolok oleh peramban Anda; hal ini terpisah dari pemrosesan potret. Demo publik tidak memerlukan proses masuk. Jika sesi terautentikasi terkelola dibuat, klien autentikasi dapat menyimpan token sesi dalam penyimpanan peramban; token tersebut bukan templat biometrik.",
-  "privacy.6.text2": "Jangan gunakan demonstrasi untuk mengidentifikasi orang atau membuat keputusan nyata terkait akses, keselamatan, atau penegakan hukum. Untuk pertanyaan privasi atau ketentuan pemrosesan data yang spesifik untuk penerapan, hubungi info@astelytics.com.",
+  "privacy.6.text1":
+    "Google Fonts menyediakan jenis huruf kami, dan layanan pengiriman media kami menerima permintaan rekaman demonstrasi dan aset. Layanan tersebut menerima permintaan jaringan, termasuk alamat yang diperlukan untuk mengirimkan konten, dan dapat memproses informasi teknis permintaan berdasarkan ketentuannya sendiri. Huruf dan media dapat disimpan dalam tembolok oleh peramban Anda; hal ini terpisah dari pemrosesan potret. Demo publik tidak memerlukan proses masuk. Jika sesi terautentikasi terkelola dibuat, klien autentikasi dapat menyimpan token sesi dalam penyimpanan peramban; token tersebut bukan templat biometrik.",
+  "privacy.6.text2":
+    "Jangan gunakan demonstrasi untuk mengidentifikasi orang atau membuat keputusan nyata terkait akses, keselamatan, atau penegakan hukum. Untuk pertanyaan privasi atau ketentuan pemrosesan data yang spesifik untuk penerapan, hubungi info@astelytics.com.",
   "nist.kicker": "EVALUASI INDEPENDEN · NIST FRTE",
   "nist.title": "Kinerja Tolok Ukur NIST FRTE",
-  "nist.subtitle": "Hasil evaluasi yang dilaporkan untuk identifikasi skala besar 1:N (galeri 1,6 juta identitas) dan jalur verifikasi 1:1 berkeamanan tinggi.",
+  "nist.subtitle":
+    "Hasil evaluasi yang dilaporkan untuk identifikasi skala besar 1:N (galeri 1,6 juta identitas) dan jalur verifikasi 1:1 berkeamanan tinggi.",
   "nist.modalSubtitle": "Hasil identifikasi 1:N dan verifikasi 1:1 berkeamanan tinggi yang dilaporkan.",
-  "nist.pending": "Angka disediakan oleh pemilik · Tanggal laporan NIST dan ID pengajuan algoritme menunggu verifikasi.",
+  "nist.pending":
+    "Angka disediakan oleh pemilik · Tanggal laporan NIST dan ID pengajuan algoritme menunggu verifikasi.",
   "nist.identification": "Identifikasi 1:N",
   "nist.verification": "Verifikasi 1:1",
   "nist.identificationCaption": "IDENTIFIKASI 1:N · GALERI: 1,6 JUTA IDENTITAS",
@@ -232,7 +282,8 @@ export const id: LocaleMessages = {
   "nist.track": "Jalur evaluasi",
   "nist.gallery": "Galeri",
   "nist.oneInMillion": "(1 dalam 1 juta)",
-  "nist.note": "NIST tidak menerbitkan satu peringkat vendor yang bersifat universal; hasil mencerminkan skenario evaluasi FRTE, kumpulan data, dan ambang operasional tertentu.",
+  "nist.note":
+    "NIST tidak menerbitkan satu peringkat vendor yang bersifat universal; hasil mencerminkan skenario evaluasi FRTE, kumpulan data, dan ambang operasional tertentu.",
   "contact.headquarters": "Kantor Pusat",
   "contact.sales": "Pertanyaan Umum & Penjualan",
   "contact.support": "Dukungan Teknis",
@@ -315,24 +366,128 @@ export const id: LocaleMessages = {
   "industry.modal.deployment": "Penerapan & arsitektur",
   "industry.modal.illustrative": "Visualisasi ilustratif",
   "industry.modal.demoMessage": "Kami ingin meminta demo Astelytics untuk {industry}.",
-  "industry.cities.overview": "Satukan ribuan kamera kota ke dalam satu gambaran komando terpadu, memungkinkan operator menemukan orang, kendaraan, dan insiden dalam hitungan detik, bukan jam.",
-  "industry.cities.deploy": "Astelytics VMS dan analitik berjalan di pusat data pemerintah kota atau sovereign cloud, dengan ruang kendali yang terhubung ke GIS serta pemrosesan edge di tingkat distrik.",
-  "industry.banking.overview": "Lakukan onboarding nasabah dari jarak jauh dengan verifikasi identitas biometrik yang mencegah spoofing, deepfake, dan pembuatan akun penipuan duplikat.",
-  "industry.banking.deploy": "Disediakan sebagai API Astelytics dan SDK seluler di dalam perimeter internal bank, dengan templat terenkripsi dan pencatatan audit lengkap.",
-  "industry.telecom.overview": "Daftarkan kartu SIM dan akun digital dengan verifikasi dokumen serta wajah yang memblokir identitas sintetis dan berulang.",
-  "industry.telecom.deploy": "Astelytics SDK berjalan di perangkat agen dengan pencocokan offline, yang disinkronkan ke inti verifikasi on-premise saat terhubung.",
-  "industry.retail.overview": "Ubah kamera toko menjadi wawasan anonim tentang arus pengunjung, antrean, dan waktu singgah guna mengoptimalkan staf, tata letak, serta pencegahan kerugian.",
-  "industry.retail.deploy": "Analitik edge di setiap toko mengirimkan metrik agregat yang dianonimkan ke dasbor pusat Astelytics; tidak ada video mentah yang meninggalkan lokasi.",
-  "industry.airports.overview": "Percepat pergerakan penumpang di titik pemeriksaan dengan boarding biometrik sekaligus melindungi terminal, apron, dan gerbang sepanjang waktu.",
-  "industry.airports.deploy": "Astelytics VMS multi-terminal dengan server perekaman redundan dan failover otomatis terintegrasi dengan sistem kontrol akses yang sudah ada.",
-  "industry.border.overview": "Cocokkan pelintas batas dengan dokumen dan daftar pantau mereka pada throughput tinggi, sekaligus membaca pelat nomor dan kontainer di setiap perlintasan.",
-  "industry.border.deploy": "Penerapan Astelytics yang sepenuhnya terisolasi (air-gapped) pada infrastruktur nasional, tanpa memerlukan konektivitas eksternal untuk pencocokan.",
-  "industry.energy.overview": "Deteksi dini api, asap, kebocoran, dan perilaku tidak aman di lokasi terpencil dan berbahaya yang divisualisasikan dalam digital twin 3D.",
-  "industry.energy.deploy": "Node edge berdaya tahan tinggi memproses video di lokasi dan mengalirkan peringatan serta telemetri ke pusat operasi Astelytics.",
-  "industry.manufacturing.overview": "Jaga keselamatan pekerja di sekitar mesin dan kendaraan sekaligus memantau kehadiran serta aliran material di seluruh pabrik.",
-  "industry.manufacturing.deploy": "Server Astelytics on-premise terhubung ke kamera pabrik yang ada dan dapat memicu alarm atau sinyal melalui integrasi standar.",
-  "industry.hospitality.overview": "Hadirkan akses nirsentuh bagi tamu dan penyewa sekaligus memantau tingkat okupansi dan standar layanan di setiap gedung.",
-  "industry.hospitality.deploy": "Astelytics terhubung ke turnstile, lift, dan palang parkir, dengan konsol manajemen berbasis cloud atau on-site untuk setiap portofolio.",
-  "industry.infrastructure.overview": "Lindungi perimeter, titik akses, dan pusat logistik dengan deteksi berlapis serta jejak bukti yang tahan manipulasi.",
-  "industry.infrastructure.deploy": "Arsitektur Astelytics redundan dengan pemulihan rekaman edge serta jejak audit terenkripsi yang dapat diekspor untuk investigasi.",
+  "industry.cities.overview":
+    "Satukan ribuan kamera kota ke dalam satu gambaran komando terpadu, memungkinkan operator menemukan orang, kendaraan, dan insiden dalam hitungan detik, bukan jam.",
+  "industry.cities.deploy":
+    "Astelytics VMS dan analitik berjalan di pusat data pemerintah kota atau sovereign cloud, dengan ruang kendali yang terhubung ke GIS serta pemrosesan edge di tingkat distrik.",
+  "industry.banking.overview":
+    "Lakukan onboarding nasabah dari jarak jauh dengan verifikasi identitas biometrik yang mencegah spoofing, deepfake, dan pembuatan akun penipuan duplikat.",
+  "industry.banking.deploy":
+    "Disediakan sebagai API Astelytics dan SDK seluler di dalam perimeter internal bank, dengan templat terenkripsi dan pencatatan audit lengkap.",
+  "industry.telecom.overview":
+    "Daftarkan kartu SIM dan akun digital dengan verifikasi dokumen serta wajah yang memblokir identitas sintetis dan berulang.",
+  "industry.telecom.deploy":
+    "Astelytics SDK berjalan di perangkat agen dengan pencocokan offline, yang disinkronkan ke inti verifikasi on-premise saat terhubung.",
+  "industry.retail.overview":
+    "Ubah kamera toko menjadi wawasan anonim tentang arus pengunjung, antrean, dan waktu singgah guna mengoptimalkan staf, tata letak, serta pencegahan kerugian.",
+  "industry.retail.deploy":
+    "Analitik edge di setiap toko mengirimkan metrik agregat yang dianonimkan ke dasbor pusat Astelytics; tidak ada video mentah yang meninggalkan lokasi.",
+  "industry.airports.overview":
+    "Percepat pergerakan penumpang di titik pemeriksaan dengan boarding biometrik sekaligus melindungi terminal, apron, dan gerbang sepanjang waktu.",
+  "industry.airports.deploy":
+    "Astelytics VMS multi-terminal dengan server perekaman redundan dan failover otomatis terintegrasi dengan sistem kontrol akses yang sudah ada.",
+  "industry.border.overview":
+    "Cocokkan pelintas batas dengan dokumen dan daftar pantau mereka pada throughput tinggi, sekaligus membaca pelat nomor dan kontainer di setiap perlintasan.",
+  "industry.border.deploy":
+    "Penerapan Astelytics yang sepenuhnya terisolasi (air-gapped) pada infrastruktur nasional, tanpa memerlukan konektivitas eksternal untuk pencocokan.",
+  "industry.energy.overview":
+    "Deteksi dini api, asap, kebocoran, dan perilaku tidak aman di lokasi terpencil dan berbahaya yang divisualisasikan dalam digital twin 3D.",
+  "industry.energy.deploy":
+    "Node edge berdaya tahan tinggi memproses video di lokasi dan mengalirkan peringatan serta telemetri ke pusat operasi Astelytics.",
+  "industry.manufacturing.overview":
+    "Jaga keselamatan pekerja di sekitar mesin dan kendaraan sekaligus memantau kehadiran serta aliran material di seluruh pabrik.",
+  "industry.manufacturing.deploy":
+    "Server Astelytics on-premise terhubung ke kamera pabrik yang ada dan dapat memicu alarm atau sinyal melalui integrasi standar.",
+  "industry.hospitality.overview":
+    "Hadirkan akses nirsentuh bagi tamu dan penyewa sekaligus memantau tingkat okupansi dan standar layanan di setiap gedung.",
+  "industry.hospitality.deploy":
+    "Astelytics terhubung ke turnstile, lift, dan palang parkir, dengan konsol manajemen berbasis cloud atau on-site untuk setiap portofolio.",
+  "industry.infrastructure.overview":
+    "Lindungi perimeter, titik akses, dan pusat logistik dengan deteksi berlapis serta jejak bukti yang tahan manipulasi.",
+  "industry.infrastructure.deploy":
+    "Arsitektur Astelytics redundan dengan pemulihan rekaman edge serta jejak audit terenkripsi yang dapat diekspor untuk investigasi.",
+  "technology.pillar.vms.title": "VMS yang Skalabel & Ketersediaan Tinggi",
+  "technology.pillar.vms.text":
+    "Kelola kamera dan server tanpa batas dari satu antarmuka dengan failover otomatis, pemulihan kartu SD kamera setelah pemadaman, dan penerapan offline untuk jaringan tertutup.",
+  "technology.pillar.vms.tag1": "Lokal & Hibrida",
+  "technology.pillar.vms.tag2": "Kegagalan Otomatis",
+  "technology.pillar.vms.tag3": "Siap dengan Celah Udara",
+  "technology.pillar.streams.title": "Dukungan Kamera & Streaming Universal",
+  "technology.pillar.streams.text":
+    "Terhubung ke hampir semua kamera IP atau NVR dengan decoding multi-GPU dan tayangan langsung berlatensi sangat rendah langsung di web, desktop, dan aplikasi seluler.",
+  "technology.pillar.streams.tag1": "ONVIF & RTSP",
+  "technology.pillar.streams.tag2": "H.264 / H.265 / AV1",
+  "technology.pillar.streams.tag3": "WebRTC",
+  "technology.pillar.ai.title": "AI & Pencarian Visual di Tempat",
+  "technology.pillar.ai.text":
+    "Asisten AI lokal bawaan memungkinkan tim membuat aturan deteksi khusus dan mencari arsip video menggunakan bahasa sederhana—sepenuhnya offline, dengan dukungan untuk model AI khusus.",
+  "technology.pillar.ai.tag1": "Asisten AI Lokal",
+  "technology.pillar.ai.tag2": "Model Khusus",
+  "technology.pillar.ai.tag3": "Pencarian Forensik",
+  "technology.pillar.biometrics.title": "SDK Biometrik & Lintas Platform",
+  "technology.pillar.biometrics.text":
+    "Pengenalan wajah 1:1 & 1:N skala tinggi, deteksi keaktifan pasif dan aktif, SDK Linux sisi server dengan lisensi offline, dan SDK Seluler iOS/Android asli.",
+  "technology.pillar.biometrics.tag1": "Pengakuan 1:1 & 1:N",
+  "technology.pillar.biometrics.tag2": "Deteksi Keaktifan",
+  "technology.pillar.biometrics.tag3": "Linux & SDK Seluler",
+  "technology.pillar.automation.title": "Otomatisasi & Integrasi Tanpa Kode",
+  "technology.pillar.automation.text":
+    "Pembuat alur kerja seret dan lepas visual untuk memicu peringatan, memverifikasi peristiwa dengan AI, dan terhubung secara lancar dengan kontrol akses, POS/ATM, interkom, dan API pihak ketiga.",
+  "technology.pillar.automation.tag1": "Alur Kerja Visual",
+  "technology.pillar.automation.tag2": "REST & Webhook",
+  "technology.pillar.automation.tag3": "Kontrol Akses & POS",
+  "technology.pillar.security.title": "Keamanan & Kepatuhan Perusahaan",
+  "technology.pillar.security.text":
+    "Akses berbasis peran multi-penyewa, login direktori (LDAP) & 2FA, ekspor video bertanda air anti-rusak, log audit, dan penyelarasan penuh GDPR UE & Undang-Undang Ketahanan Siber.",
+  "technology.pillar.security.tag1": "RBAC & 2FA",
+  "technology.pillar.security.tag2": "Ekspor Anti Rusak",
+  "technology.pillar.security.tag3": "GDPR & CRA UE",
+  "technology.flow1.title": "Kamera & Ponsel",
+  "technology.flow1.text": "Serap video dari kamera IP dan perangkat seluler.",
+  "technology.flow2.title": "Inti AI & VMS",
+  "technology.flow2.text": "Proses aliran dengan AI lokal dan manajemen VMS terpusat.",
+  "technology.flow3.title": "Penyimpanan & Kegagalan",
+  "technology.flow3.text": "Rekam video dengan failover otomatis dan pemulihan pemadaman.",
+  "technology.flow4.title": "Peringatan, API & Kontrol Akses",
+  "technology.flow4.text": "Rutekan peristiwa ke peringatan, API, dan sistem kontrol akses.",
+  "industry.cities.banner.tag": "VMS · GIS",
+  "industry.cities.banner.status": "UVP-01 · GIS & RE-ID SELURUH KOTA",
+  "industry.cities.banner.metric1": "LATENSI < 120 ms",
+  "industry.cities.banner.metric2": "STREAM 10K+",
+  "industry.banking.banner.tag": "eKYC · SDK",
+  "industry.banking.banner.status": "NIST PERINGKAT TERATAS · eKYC & KEHIDUPAN",
+  "industry.banking.banner.metric1": "PERTANDINGAN 1:1 < 0,3 detik",
+  "industry.banking.banner.metric2": "ISO 30107-3",
+  "industry.telecom.banner.tag": "OCR · KEHIDUPAN",
+  "industry.telecom.banner.status": "ID DIGITAL · SIM ONBOARDING",
+  "industry.telecom.banner.metric1": "ONBOARDING < 60 detik",
+  "industry.telecom.banner.metric2": "OCR 200+ DOKUMEN",
+  "industry.retail.banner.tag": "PETA PANAS",
+  "industry.retail.banner.status": "SEPAKBOLA · ANALISIS ANTRIAN",
+  "industry.retail.banner.metric1": "AKURASI HITUNG 98%",
+  "industry.retail.banner.metric2": "ZONA WAKTU NYATA",
+  "industry.airports.banner.tag": "eGATE · AI",
+  "industry.airports.banner.status": "eGATE BIOMETRIK · ALIRAN PENUMPANG",
+  "industry.airports.banner.metric1": "GERBANG < 8 detik",
+  "industry.airports.banner.metric2": "1:N PENCARIAN < 0,5 detik",
+  "industry.border.banner.tag": "ANPR · 1:N",
+  "industry.border.banner.status": "ANPR MULTI-SKRIP · GERBANG PERBATASAN",
+  "industry.border.banner.metric1": "PIRING BACA 99%",
+  "industry.border.banner.metric2": "JALUR MULTI",
+  "industry.energy.banner.tag": "TERMAL · 3D",
+  "industry.energy.banner.status": "KEMBAR DIGITAL 3D · HSE TERMAL",
+  "industry.energy.banner.metric1": "PERIMETER 24/7",
+  "industry.energy.banner.metric2": "PERINGATAN < 2 detik",
+  "industry.manufacturing.banner.tag": "HSE · APD",
+  "industry.manufacturing.banner.status": "KEPATUHAN APD · ZONA KESELAMATAN",
+  "industry.manufacturing.banner.metric1": "KELAS APD 12",
+  "industry.manufacturing.banner.metric2": "PERINGATAN < 1 detik",
+  "industry.hospitality.banner.tag": "AKSES · LPR",
+  "industry.hospitality.banner.status": "AKSES TANPA SENTUH · HUNIAN",
+  "industry.hospitality.banner.metric1": "MASUK < 1 detik",
+  "industry.hospitality.banner.metric2": "ISO 30107-3",
+  "industry.infrastructure.banner.tag": "PERIMETER",
+  "industry.infrastructure.banner.status": "PERIMETER MULTI-LAPISAN · LiDAR",
+  "industry.infrastructure.banner.metric1": "DETEKSI < 1 detik",
+  "industry.infrastructure.banner.metric2": "WAKTU AKTIF 99,9%",
 };
