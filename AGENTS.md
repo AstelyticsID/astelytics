@@ -66,3 +66,4 @@ use the editor.
 - Follow src/lib/AGENTS.md for gallery search.
 - Industry cards open one shared detail dialog; demo prefill uses a window event to keep the form decoupled.
 
+- Android demo links open one shared QR dialog (src/lib/android-demo.ts holds label, URL and eKYC badges); the brand label and badges stay English in every locale.

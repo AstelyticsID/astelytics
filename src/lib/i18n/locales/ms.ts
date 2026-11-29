@@ -490,4 +490,13 @@ export const ms: LocaleMessages = {
   "industry.infrastructure.banner.status": "PERIMETER BERBILANG LAPISAN · LiDAR",
   "industry.infrastructure.banner.metric1": "PENGESANAN < 1s",
   "industry.infrastructure.banner.metric2": "MASA UPAYA 99.9%",
+  "android.subtitle": "Imbas dengan kamera telefon pintar anda untuk memasang atau melancarkan demo biometrik & eKYC pada peranti.",
+  "android.testHeading": "Perkara yang boleh anda uji pada peranti:",
+  "android.f1": "Pengesahan anti-penipuan segera",
+  "android.f2": "Perlindungan terhadap serangan suntikan & ulang tayang skrin",
+  "android.f3": "Perbandingan selfie-ke-ID & carian subsaat",
+  "android.f4": "Pengekstrakan potret ID dan pasport",
+  "android.copy": "Salin Pautan",
+  "android.copied": "disalin!",
+  "android.open": "Buka / Muat Turun Terus ↗",
 };

@@ -15,7 +15,7 @@ import { DemoFeed } from "@/components/demo-feed";
 import { HERO_SCENES, nextHeroScene } from "@/lib/hero-scenes";
 import { UvpShowcase } from "@/components/uvp-showcase";
 import { UvpCommandConsole } from "@/components/uvp-command-console";
-import { FaceDemoLinks } from "@/components/face-demo-links";
+import { EkycBadges, FaceDemoLinks } from "@/components/face-demo-links";
 import { NistBenchmarkModal } from "@/components/nist-benchmarks";
 import { RETAIL_CAMERAS, RETAIL_ROTATION_MS, rotatedRetailCamera, type RetailCamera } from "@/lib/retail-cameras";
 import { TrafficShowcase } from "@/components/traffic-showcase";
@@ -105,6 +105,7 @@ function Index() {
                 <ul className="mt-5 grid gap-2">
                   {s.items.map(item => <li key={item} className="flex items-start gap-2 text-muted-foreground"><CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-primary" />{t(item)}</li>)}
                 </ul>
+                {s.key === "bank" && <EkycBadges />}
                 {s.key === "bank" && <div className="mt-4 grid gap-2 sm:grid-cols-3"><FaceDemoLinks compact /><NistBenchmarkModal compact /></div>}
                 {s.key === "uvp" ? <UvpCommandConsole /> : s.key === "city" ? <VmsVideoWall /> : s.key === "retail" ? <RetailDashboard /> : s.key === "traffic" ? <TrafficDashboard /> : null}
               </div>

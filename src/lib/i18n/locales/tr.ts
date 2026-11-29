@@ -490,4 +490,13 @@ export const tr: LocaleMessages = {
   "industry.infrastructure.banner.status": "ÇOK KATMANLI ÇEVRE GÜVENLİĞİ · LiDAR",
   "industry.infrastructure.banner.metric1": "TESPİT < 1s",
   "industry.infrastructure.banner.metric2": "ÇALIŞIRLIK ORANI 99.9%",
+  "android.subtitle": "Cihazdaki biyometrik ve eKYC demosunu yüklemek veya başlatmak için akıllı telefonunuzun kamerasıyla tarayın.",
+  "android.testHeading": "Cihazda neler test edebilirsiniz:",
+  "android.f1": "Anında sahteciliğe karşı doğrulama",
+  "android.f2": "Enjeksiyon ve ekran tekrarı saldırılarına karşı koruma",
+  "android.f3": "Selfie ile kimlik karşılaştırması ve saniyeden kısa sürede arama",
+  "android.f4": "Kimlik ve pasaport portre çıkarma",
+  "android.copy": "Bağlantıyı Kopyala",
+  "android.copied": "Kopyalandı!",
+  "android.open": "Doğrudan Aç / İndir ↗",
 };

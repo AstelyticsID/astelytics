@@ -483,4 +483,13 @@ export const hi: LocaleMessages = {
   "industry.infrastructure.banner.status": "मल्टी-लेयर परिधि · लिडार",
   "industry.infrastructure.banner.metric1": "डिटेक्शन < 1s",
   "industry.infrastructure.banner.metric2": "अपटाइम 99.9%",
+  "android.subtitle": "ऑन-डिवाइस बायोमेट्रिक और ईकेवाईसी डेमो इंस्टॉल या लॉन्च करने के लिए अपने स्मार्टफोन कैमरे से स्कैन करें।",
+  "android.testHeading": "आप डिवाइस पर क्या परीक्षण कर सकते हैं:",
+  "android.f1": "तुरंत एंटी-स्पूफिंग सत्यापन",
+  "android.f2": "इंजेक्शन और स्क्रीन-रीप्ले हमलों से सुरक्षा",
+  "android.f3": "सेल्फी-टू-आईडी तुलना और उप-सेकंड खोज",
+  "android.f4": "आईडी और पासपोर्ट पोर्ट्रेट निष्कर्षण",
+  "android.copy": "लिंक की प्रतिलिपि करें",
+  "android.copied": "नकल की गई!",
+  "android.open": "सीधे खोलें/डाउनलोड करें ↗",
 };

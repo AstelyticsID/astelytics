@@ -455,4 +455,13 @@ export const zh: LocaleMessages = {
   "industry.infrastructure.banner.status": "多层周界防护 · LiDAR",
   "industry.infrastructure.banner.metric1": "检测 < 1s",
   "industry.infrastructure.banner.metric2": "运行可用率 99.9%",
+  "android.subtitle": "使用智能手机摄像头进行扫描，以安装或启动设备上的生物识别和 eKYC 演示。",
+  "android.testHeading": "您可以在设备上测试什么：",
+  "android.f1": "即时反欺骗验证",
+  "android.f2": "防止注入和屏幕重放攻击",
+  "android.f3": "自拍照与 ID 比较和亚秒级搜索",
+  "android.f4": "身份证、护照肖像提取",
+  "android.copy": "复制链接",
+  "android.copied": "复制了！",
+  "android.open": "直接打开/下载 ↗",
 };

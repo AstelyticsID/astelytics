@@ -12,7 +12,7 @@ export const en = {
   "demo.mobile": "Mobile SDK",
   "demo.mobileDescription": "Native Android APK (v1.1.0) on-device demo",
   "footer.web": "Face Web UI Demo",
-  "footer.mobile": "Face Mobile SDK Demo",
+  "footer.mobile": "Astelytics ID (Android Demo)",
   "footer.privacy": "Privacy & GDPR",
   "footer.cra": "CRA & Standards",
   "technology.craLink": "View full technical standards & EU CRA compliance",
@@ -425,6 +425,15 @@ export const en = {
   "industry.infrastructure.banner.status": "MULTI-LAYER PERIMETER · LiDAR",
   "industry.infrastructure.banner.metric1": "DETECTION < 1s",
   "industry.infrastructure.banner.metric2": "UPTIME 99.9%",
+  "android.subtitle": "Scan with your smartphone camera to install or launch the on-device biometric & eKYC demo.",
+  "android.testHeading": "What you can test on device:",
+  "android.f1": "Instant anti-spoofing verification",
+  "android.f2": "Protection against injection & screen-replay attacks",
+  "android.f3": "Selfie-to-ID comparison & sub-second search",
+  "android.f4": "ID and passport portrait extraction",
+  "android.copy": "Copy Link",
+  "android.copied": "Copied!",
+  "android.open": "Open / Download Directly ↗",
 } as const;
 
 export type MessageKey = keyof typeof en;

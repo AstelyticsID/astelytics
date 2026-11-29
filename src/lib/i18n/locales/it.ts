@@ -495,4 +495,13 @@ export const it: LocaleMessages = {
   "industry.infrastructure.banner.status": "PERIMETRO MULTILIVELLO · LiDAR",
   "industry.infrastructure.banner.metric1": "RILEVAMENTO < 1s",
   "industry.infrastructure.banner.metric2": "UPTIME 99.9%",
+  "android.subtitle": "Esegui la scansione con la fotocamera del tuo smartphone per installare o avviare la demo biometrica ed eKYC sul dispositivo.",
+  "android.testHeading": "Cosa puoi testare sul dispositivo:",
+  "android.f1": "Verifica anti-spoofing istantanea",
+  "android.f2": "Protezione contro attacchi injection e screen-replay",
+  "android.f3": "Confronto selfie-ID e ricerca in meno di un secondo",
+  "android.f4": "Estrazione ritratto carta d'identità e passaporto",
+  "android.copy": "Copia collegamento",
+  "android.copied": "Copiato!",
+  "android.open": "Apri/Scarica direttamente ↗",
 };

@@ -491,4 +491,13 @@ export const pt: LocaleMessages = {
   "industry.infrastructure.banner.status": "PERÍMETRO MULTICAMADA · LiDAR",
   "industry.infrastructure.banner.metric1": "DETEÇÃO < 1s",
   "industry.infrastructure.banner.metric2": "DISPONIBILIDADE 99.9%",
+  "android.subtitle": "Digitalize com a câmera do seu smartphone para instalar ou iniciar a demonstração biométrica e eKYC no dispositivo.",
+  "android.testHeading": "O que você pode testar no dispositivo:",
+  "android.f1": "Verificação anti-spoofing instantânea",
+  "android.f2": "Proteção contra ataques de injeção e repetição de tela",
+  "android.f3": "Comparação de selfie para ID e pesquisa em menos de um segundo",
+  "android.f4": "Extração de retrato de identidade e passaporte",
+  "android.copy": "Copiar Link",
+  "android.copied": "Copiado!",
+  "android.open": "Abrir/Baixar Diretamente ↗",
 };

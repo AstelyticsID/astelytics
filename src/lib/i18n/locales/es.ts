@@ -496,4 +496,13 @@ export const es: LocaleMessages = {
   "industry.infrastructure.banner.status": "PROTECCIÓN PERIMETRAL MULTICAPA · LiDAR",
   "industry.infrastructure.banner.metric1": "DETECCIÓN < 1s",
   "industry.infrastructure.banner.metric2": "DISPONIBILIDAD 99.9%",
+  "android.subtitle": "Escanee con la cámara de su teléfono inteligente para instalar o iniciar la demostración biométrica y eKYC en el dispositivo.",
+  "android.testHeading": "Qué puedes probar en el dispositivo:",
+  "android.f1": "Verificación anti-spoofing instantánea",
+  "android.f2": "Protección contra ataques de inyección y repetición de pantalla",
+  "android.f3": "Comparación de selfie a ID y búsqueda en menos de un segundo",
+  "android.f4": "Extracción de retratos de DNI y pasaporte.",
+  "android.copy": "Copiar enlace",
+  "android.copied": "¡Copiado!",
+  "android.open": "Abrir / Descargar directamente ↗",
 };

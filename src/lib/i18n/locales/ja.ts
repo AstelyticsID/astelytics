@@ -477,4 +477,13 @@ export const ja: LocaleMessages = {
   "industry.infrastructure.banner.status": "多層外周監視 · LiDAR",
   "industry.infrastructure.banner.metric1": "検知 < 1s",
   "industry.infrastructure.banner.metric2": "稼働率 99.9%",
+  "android.subtitle": "スマートフォンのカメラでスキャンして、デバイス上の生体認証および eKYC デモをインストールまたは起動します。",
+  "android.testHeading": "デバイス上でテストできるもの:",
+  "android.f1": "即時スプーフィング防止検証",
+  "android.f2": "インジェクションおよび画面リプレイ攻撃に対する保護",
+  "android.f3": "Selfie と ID の比較と 1 秒未満の検索",
+  "android.f4": "IDとパスポートの肖像画の抽出",
+  "android.copy": "リンクをコピー",
+  "android.copied": "コピーしました！",
+  "android.open": "直接開く/ダウンロード ↗",
 };

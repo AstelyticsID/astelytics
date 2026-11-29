@@ -492,4 +492,13 @@ export const ka: LocaleMessages = {
   "industry.infrastructure.banner.status": "მრავალშრიანი პერიმეტრი · LiDAR",
   "industry.infrastructure.banner.metric1": "გამოვლენა < 1 წმ",
   "industry.infrastructure.banner.metric2": "UPTIME 99.9%",
+  "android.subtitle": "დაასკანირეთ თქვენი სმარტფონის კამერით, რომ დააინსტალიროთ ან გაუშვათ მოწყობილობაზე ბიომეტრიული და eKYC დემო ვერსია.",
+  "android.testHeading": "რა შეგიძლიათ შეამოწმოთ მოწყობილობაზე:",
+  "android.f1": "გაყალბების საწინააღმდეგო მყისიერი შემოწმება",
+  "android.f2": "დაცვა ინექციისა და ეკრანის განმეორებითი შეტევებისგან",
+  "android.f3": "სელფი-იდენტიფიკაციის შედარება და ქვემეორე ძიება",
+  "android.f4": "პირადობის მოწმობისა და პასპორტის პორტრეტის ამოღება",
+  "android.copy": "დააკოპირეთ ლინკი",
+  "android.copied": "კოპირებულია!",
+  "android.open": "გახსენით / პირდაპირ ჩამოტვირთეთ ↗",
 };

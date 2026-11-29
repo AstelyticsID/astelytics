@@ -497,4 +497,13 @@ export const fr: LocaleMessages = {
   "industry.infrastructure.banner.status": "PROTECTION PÉRIMÉTRIQUE MULTICOUCHE · LiDAR",
   "industry.infrastructure.banner.metric1": "DÉTECTION < 1s",
   "industry.infrastructure.banner.metric2": "DISPONIBILITÉ 99.9%",
+  "android.subtitle": "Scannez avec l'appareil photo de votre smartphone pour installer ou lancer la démo biométrique et eKYC sur l'appareil.",
+  "android.testHeading": "Ce que vous pouvez tester sur l'appareil :",
+  "android.f1": "Vérification anti-usurpation instantanée",
+  "android.f2": "Protection contre les attaques par injection et par relecture d'écran",
+  "android.f3": "Comparaison selfie-ID et recherche en moins d'une seconde",
+  "android.f4": "Extraction de portraits d'identité et de passeport",
+  "android.copy": "Copier le lien",
+  "android.copied": "Copié!",
+  "android.open": "Ouvrir / Télécharger directement ↗",
 };

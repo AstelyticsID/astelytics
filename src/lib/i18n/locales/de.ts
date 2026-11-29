@@ -495,4 +495,13 @@ export const de: LocaleMessages = {
   "industry.infrastructure.banner.status": "MEHRSTUFIGER PERIMETERSCHUTZ · LiDAR",
   "industry.infrastructure.banner.metric1": "ERKENNUNG < 1s",
   "industry.infrastructure.banner.metric2": "VERFÜGBARKEIT 99.9%",
+  "android.subtitle": "Scannen Sie mit der Kamera Ihres Smartphones, um die Biometrie- und eKYC-Demo auf dem Gerät zu installieren oder zu starten.",
+  "android.testHeading": "Was Sie auf dem Gerät testen können:",
+  "android.f1": "Sofortige Anti-Spoofing-Überprüfung",
+  "android.f2": "Schutz vor Injektions- und Screen-Replay-Angriffen",
+  "android.f3": "Selfie-ID-Vergleich und Suche in Sekundenschnelle",
+  "android.f4": "Extraktion von Ausweis- und Passporträts",
+  "android.copy": "Link kopieren",
+  "android.copied": "Kopiert!",
+  "android.open": "Direkt öffnen / herunterladen ↗",
 };

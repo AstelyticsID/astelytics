@@ -478,4 +478,13 @@ export const ar: LocaleMessages = {
   "industry.infrastructure.banner.status": "حماية محيط متعددة الطبقات · LiDAR",
   "industry.infrastructure.banner.metric1": "كشف < 1s",
   "industry.infrastructure.banner.metric2": "وقت التشغيل 99.9%",
+  "android.subtitle": "قم بالمسح باستخدام كاميرا هاتفك الذكي لتثبيت أو تشغيل العرض التوضيحي للقياسات الحيوية وeKYC الموجود على الجهاز.",
+  "android.testHeading": "ما يمكنك اختباره على الجهاز:",
+  "android.f1": "التحقق الفوري من مكافحة الانتحال",
+  "android.f2": "الحماية ضد هجمات الحقن وإعادة تشغيل الشاشة",
+  "android.f3": "مقارنة الصور الشخصية بالمعرف والبحث في أقل من ثانية",
+  "android.f4": "استخراج صورة الهوية وجواز السفر",
+  "android.copy": "نسخ الوصلة",
+  "android.copied": "منسوخ!",
+  "android.open": "فتح / تنزيل مباشرة ↗",
 };

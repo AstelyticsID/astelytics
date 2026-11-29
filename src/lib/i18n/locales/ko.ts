@@ -472,4 +472,13 @@ export const ko: LocaleMessages = {
   "industry.infrastructure.banner.status": "다층 외곽 경계 · LiDAR",
   "industry.infrastructure.banner.metric1": "탐지 < 1s",
   "industry.infrastructure.banner.metric2": "가동률 99.9%",
+  "android.subtitle": "스마트폰 카메라로 스캔하여 온디바이스 생체인식 및 eKYC 데모를 설치하거나 실행하세요.",
+  "android.testHeading": "기기에서 테스트할 수 있는 사항:",
+  "android.f1": "즉각적인 스푸핑 방지 검증",
+  "android.f2": "주입 및 화면 재생 공격으로부터 보호",
+  "android.f3": "셀카와 ID 비교 및 ​​1초 미만 검색",
+  "android.f4": "신분증 및 여권 인물사진 추출",
+  "android.copy": "링크 복사",
+  "android.copied": "복사되었습니다!",
+  "android.open": "열기 / 직접 다운로드 ↗",
 };
