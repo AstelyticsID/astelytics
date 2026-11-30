@@ -408,3 +408,8 @@
 .ind-banner-fade { background: linear-gradient(to top, var(--background) 4%, color-mix(in oklab, var(--background) 20%, transparent) 55%, transparent 100%); }
 .ind-card::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(120% 60% at 50% 0%, color-mix(in oklab, var(--primary) 18%, transparent), transparent 70%); }
 .ind-card:hover::before { opacity: 1; }
+@keyframes sdk-sweep { 0%, 100% { transform: translateY(0); opacity: .9; } 50% { transform: translateY(124px); opacity: .5; } }
+@keyframes sdk-scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(76px); } }
+@keyframes sdk-dash { to { stroke-dashoffset: -22; } }
+@keyframes uvp-shimmer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { [class*="animate-[sdk-"] { animation: none !important; } }
