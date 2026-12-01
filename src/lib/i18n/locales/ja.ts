@@ -486,4 +486,13 @@ export const ja: LocaleMessages = {
   "android.copy": "リンクをコピー",
   "android.copied": "コピーしました！",
   "android.open": "直接開く/ダウンロード ↗",
+  "uvp.search.placeholder": "Visual LLM にアーカイブの検索を依頼します...",
+  "uvp.search.aria": "ビジュアル LLM アーカイブ検索",
+  "uvp.search.submit": "アーカイブを検索",
+  "uvp.search.scanning": "インデックス付きビデオ ストリームを検索しています...",
+  "uvp.search.empty": "一致するインデックス付きイベントはありません。",
+  "uvp.preset.safety": "喧嘩、転落、電話による安全警告",
+  "uvp.preset.plate": "ナンバープレート DXB A-48291",
+  "uvp.preset.watchlist": "ターミナルでのウォッチリストの顔の一致",
+  "uvp.preset.crowd": "サービスベイの混雑密度",
 };

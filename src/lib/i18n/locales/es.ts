@@ -505,4 +505,13 @@ export const es: LocaleMessages = {
   "android.copy": "Copiar enlace",
   "android.copied": "¡Copiado!",
   "android.open": "Abrir / Descargar directamente ↗",
+  "uvp.search.placeholder": "Pídale a Visual LLM que busque en el archivo...",
+  "uvp.search.aria": "Búsqueda visual de archivos LLM",
+  "uvp.search.submit": "Buscar archivo",
+  "uvp.search.scanning": "Buscando secuencias de vídeo indexadas...",
+  "uvp.search.empty": "No hay eventos indexados coincidentes.",
+  "uvp.preset.safety": "Alertas de seguridad por peleas, caídas o llamadas telefónicas",
+  "uvp.preset.plate": "Matrícula DXB A-48291",
+  "uvp.preset.watchlist": "Coincidencia de caras en la lista de seguimiento en la terminal",
+  "uvp.preset.crowd": "Densidad de público en el área de servicio",
 };

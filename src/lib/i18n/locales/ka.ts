@@ -501,4 +501,13 @@ export const ka: LocaleMessages = {
   "android.copy": "დააკოპირეთ ლინკი",
   "android.copied": "კოპირებულია!",
   "android.open": "გახსენით / პირდაპირ ჩამოტვირთეთ ↗",
+  "uvp.search.placeholder": "სთხოვეთ Visual LLM-ს, მოიძიოს არქივი...",
+  "uvp.search.aria": "Visual LLM არქივის ძიება",
+  "uvp.search.submit": "არქივის ძიება",
+  "uvp.search.scanning": "ინდექსირებული ვიდეო ნაკადების ძიება...",
+  "uvp.search.empty": "არ არის შესატყვისი ინდექსირებული მოვლენები.",
+  "uvp.preset.safety": "ჩხუბის, დაცემის ან ტელეფონის უსაფრთხოების გაფრთხილებები",
+  "uvp.preset.plate": "სანომრე ნიშანი DXB A-48291",
+  "uvp.preset.watchlist": "საყურებელი სიის სახე მატჩი ტერმინალში",
+  "uvp.preset.crowd": "ხალხის სიმჭიდროვე მომსახურების ზონაში",
 };

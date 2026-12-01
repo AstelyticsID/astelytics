@@ -504,4 +504,13 @@ export const it: LocaleMessages = {
   "android.copy": "Copia collegamento",
   "android.copied": "Copiato!",
   "android.open": "Apri/Scarica direttamente ↗",
+  "uvp.search.placeholder": "Chiedi a Visual LLM di cercare nell'archivio...",
+  "uvp.search.aria": "Ricerca nell'archivio visivo LLM",
+  "uvp.search.submit": "Cerca nell'archivio",
+  "uvp.search.scanning": "Ricerca di flussi video indicizzati...",
+  "uvp.search.empty": "Nessun evento indicizzato corrispondente.",
+  "uvp.preset.safety": "Lotta, caduta o avvisi di sicurezza sul telefono",
+  "uvp.preset.plate": "Targa DXB A-48291",
+  "uvp.preset.watchlist": "Corrispondenza del volto della lista di controllo nel terminale",
+  "uvp.preset.crowd": "Densità della folla nell'area di servizio",
 };

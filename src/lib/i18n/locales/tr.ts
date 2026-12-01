@@ -499,4 +499,13 @@ export const tr: LocaleMessages = {
   "android.copy": "Bağlantıyı Kopyala",
   "android.copied": "Kopyalandı!",
   "android.open": "Doğrudan Aç / İndir ↗",
+  "uvp.search.placeholder": "Visual LLM'den arşivde arama yapmasını isteyin...",
+  "uvp.search.aria": "Görsel LLM arşiv araması",
+  "uvp.search.submit": "Arşivde ara",
+  "uvp.search.scanning": "Dizine eklenen video akışları aranıyor...",
+  "uvp.search.empty": "Eşleşen dizine eklenmiş etkinlik yok.",
+  "uvp.preset.safety": "Dövüş, düşme veya telefonla güvenlik uyarıları",
+  "uvp.preset.plate": "Plaka DXB A-48291",
+  "uvp.preset.watchlist": "Terminalde izleme listesi yüz eşleşmesi",
+  "uvp.preset.crowd": "Servis bölümündeki kalabalık yoğunluğu",
 };

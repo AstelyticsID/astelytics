@@ -492,4 +492,13 @@ export const hi: LocaleMessages = {
   "android.copy": "लिंक की प्रतिलिपि करें",
   "android.copied": "नकल की गई!",
   "android.open": "सीधे खोलें/डाउनलोड करें ↗",
+  "uvp.search.placeholder": "संग्रह खोजने के लिए विज़ुअल एलएलएम से पूछें...",
+  "uvp.search.aria": "विज़ुअल एलएलएम संग्रह खोज",
+  "uvp.search.submit": "पुरालेख खोजें",
+  "uvp.search.scanning": "अनुक्रमित वीडियो स्ट्रीम खोज रहे हैं...",
+  "uvp.search.empty": "कोई मेल खाने वाला अनुक्रमित ईवेंट नहीं.",
+  "uvp.preset.safety": "लड़ो, गिरो ​​या फ़ोन सुरक्षा अलर्ट",
+  "uvp.preset.plate": "लाइसेंस प्लेट डीएक्सबी ए-48291",
+  "uvp.preset.watchlist": "टर्मिनल में वॉचलिस्ट फेस मैच",
+  "uvp.preset.crowd": "सर्विस बे पर भीड़ का घनत्व",
 };

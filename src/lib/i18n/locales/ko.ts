@@ -481,4 +481,13 @@ export const ko: LocaleMessages = {
   "android.copy": "링크 복사",
   "android.copied": "복사되었습니다!",
   "android.open": "열기 / 직접 다운로드 ↗",
+  "uvp.search.placeholder": "Visual LLM에게 아카이브 검색을 요청하세요...",
+  "uvp.search.aria": "Visual LLM 아카이브 검색",
+  "uvp.search.submit": "아카이브 검색",
+  "uvp.search.scanning": "색인화된 비디오 스트림 검색 중...",
+  "uvp.search.empty": "일치하는 색인화된 이벤트가 없습니다.",
+  "uvp.preset.safety": "싸움, 넘어짐 또는 전화 안전 경고",
+  "uvp.preset.plate": "번호판 DXB A-48291",
+  "uvp.preset.watchlist": "터미널에서 관심 목록 얼굴 일치",
+  "uvp.preset.crowd": "서비스 베이의 군중 밀도",
 };

@@ -464,4 +464,13 @@ export const zh: LocaleMessages = {
   "android.copy": "复制链接",
   "android.copied": "复制了！",
   "android.open": "直接打开/下载 ↗",
+  "uvp.search.placeholder": "请 Visual LLM 搜索档案...",
+  "uvp.search.aria": "视觉法学硕士档案搜索",
+  "uvp.search.submit": "搜索档案",
+  "uvp.search.scanning": "正在搜索索引视频流...",
+  "uvp.search.empty": "没有匹配的索引事件。",
+  "uvp.preset.safety": "打斗、跌倒或电话安全警报",
+  "uvp.preset.plate": "车牌 ​​DXB A-48291",
+  "uvp.preset.watchlist": "终端中的关注列表人脸匹配",
+  "uvp.preset.crowd": "服务区人群密度",
 };

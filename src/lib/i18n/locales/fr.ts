@@ -506,4 +506,13 @@ export const fr: LocaleMessages = {
   "android.copy": "Copier le lien",
   "android.copied": "Copié!",
   "android.open": "Ouvrir / Télécharger directement ↗",
+  "uvp.search.placeholder": "Demandez à Visual LLM de rechercher dans les archives...",
+  "uvp.search.aria": "Recherche d'archives visuelles LLM",
+  "uvp.search.submit": "Rechercher dans les archives",
+  "uvp.search.scanning": "Recherche de flux vidéo indexés...",
+  "uvp.search.empty": "Aucun événement indexé correspondant.",
+  "uvp.preset.safety": "Alertes de bagarre, de chute ou de sécurité téléphonique",
+  "uvp.preset.plate": "Plaque d'immatriculation DXB A-48291",
+  "uvp.preset.watchlist": "Correspondance du visage de la liste de surveillance dans le terminal",
+  "uvp.preset.crowd": "Densité de foule au quai de service",
 };

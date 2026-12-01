@@ -504,4 +504,13 @@ export const de: LocaleMessages = {
   "android.copy": "Link kopieren",
   "android.copied": "Kopiert!",
   "android.open": "Direkt öffnen / herunterladen ↗",
+  "uvp.search.placeholder": "Bitten Sie Visual LLM, das Archiv zu durchsuchen...",
+  "uvp.search.aria": "Visuelle LLM-Archivsuche",
+  "uvp.search.submit": "Archiv durchsuchen",
+  "uvp.search.scanning": "Indizierte Videostreams werden durchsucht...",
+  "uvp.search.empty": "Keine passenden indizierten Ereignisse.",
+  "uvp.preset.safety": "Kampf-, Sturz- oder Telefon-Sicherheitswarnungen",
+  "uvp.preset.plate": "Nummernschild DXB A-48291",
+  "uvp.preset.watchlist": "Watchlist-Gesichtsübereinstimmung im Terminal",
+  "uvp.preset.crowd": "Menschendichte an der Servicestation",
 };

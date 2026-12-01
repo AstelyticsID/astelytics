@@ -487,4 +487,13 @@ export const ar: LocaleMessages = {
   "android.copy": "نسخ الوصلة",
   "android.copied": "منسوخ!",
   "android.open": "فتح / تنزيل مباشرة ↗",
+  "uvp.search.placeholder": "اطلب من Visual LLM البحث في الأرشيف...",
+  "uvp.search.aria": "البحث في أرشيف LLM المرئي",
+  "uvp.search.submit": "أرشيف البحث",
+  "uvp.search.scanning": "جارٍ البحث في تدفقات الفيديو المفهرسة...",
+  "uvp.search.empty": "لا توجد أحداث مفهرسة مطابقة.",
+  "uvp.preset.safety": "تنبيهات القتال أو السقوط أو السلامة عبر الهاتف",
+  "uvp.preset.plate": "لوحة الترخيص DXB A-48291",
+  "uvp.preset.watchlist": "قائمة المراقبة تتطابق مع الوجه في المحطة",
+  "uvp.preset.crowd": "كثافة الحشود في خليج الخدمة",
 };

@@ -10,3 +10,4 @@
 
 - Keep Technologies and industry banner presentation metadata as typed locale keys, resolved with the shared useI18n hook; this makes selector changes update every label without separate language state.
 - Android demo label, URL and eKYC badges live in src/lib/android-demo.ts and stay English in every locale; all links open one shared QR dialog whose QR, copy and download target the direct APK from mobile-release.ts.
+- UVP Visual LLM presets and keyword search resolve only against UVP_INDEX in uvp-demo.ts, which mirrors reviewed feed annotations; matches highlight boxes and timeline markers without seeking the shared-epoch feeds.

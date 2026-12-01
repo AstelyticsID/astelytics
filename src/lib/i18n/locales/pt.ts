@@ -500,4 +500,13 @@ export const pt: LocaleMessages = {
   "android.copy": "Copiar Link",
   "android.copied": "Copiado!",
   "android.open": "Abrir/Baixar Diretamente ↗",
+  "uvp.search.placeholder": "Peça ao Visual LLM para pesquisar o arquivo...",
+  "uvp.search.aria": "Pesquisa de arquivo visual LLM",
+  "uvp.search.submit": "Arquivo de pesquisa",
+  "uvp.search.scanning": "Pesquisando streams de vídeo indexados...",
+  "uvp.search.empty": "Nenhum evento indexado correspondente.",
+  "uvp.preset.safety": "Alertas de segurança de luta, queda ou telefone",
+  "uvp.preset.plate": "Matrícula DXB A-48291",
+  "uvp.preset.watchlist": "Correspondência facial da lista de observação no terminal",
+  "uvp.preset.crowd": "Densidade de multidão na área de serviço",
 };

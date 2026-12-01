@@ -501,4 +501,13 @@ export const ru: LocaleMessages = {
   "android.copy": "Копировать ссылку",
   "android.copied": "Скопировано!",
   "android.open": "Открыть/Скачать напрямую ↗",
+  "uvp.search.placeholder": "Попросите Visual LLM выполнить поиск в архиве...",
+  "uvp.search.aria": "Поиск по архиву через Visual LLM",
+  "uvp.search.submit": "Поиск в архиве",
+  "uvp.search.scanning": "Поиск индексированных видеопотоков...",
+  "uvp.search.empty": "Нет соответствующих индексированных событий.",
+  "uvp.preset.safety": "Драка, падение или телефон в запретной зоне",
+  "uvp.preset.plate": "Номерной знак DXB A-48291",
+  "uvp.preset.watchlist": "Совпадение лиц по списку наблюдения в терминале",
+  "uvp.preset.crowd": "Плотность скопления людей в сервисном отсеке",
 };

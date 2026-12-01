@@ -41,17 +41,6 @@ export const UVP_SITES = [
   { name: "Service Bay", camera: "CAM-03", x: 40, y: 68, sensor: "Power · Normal (99.98%)" },
   { name: "Perimeter North", camera: "CAM-04", x: 80, y: 70, sensor: "Fire & perimeter · Armed" },
 ] as const;
-export function searchUvp(query: string) {
-  const q = query.trim().toLowerCase();
-  if (!q) return [];
-  if (/fight|fall|safety/.test(q)) return [
-    { camera: "CAM-04", title: "Fight / physical altercation", confidence: "98.7%", at: 0 },
-    { camera: "CAM-04", title: "Falling person / man-down", confidence: "99.1%", at: 14 },
-  ];
-  if (/suv|lpr|white|plate/.test(q)) return [{ camera: "CAM-01", title: "White SUV · LPR candidate", confidence: "97.8%", at: 5 }];
-  if (/red|jacket|person|gate 2/.test(q)) return [{ camera: "CAM-02", title: "Red jacket · Gate 2 candidate", confidence: "96.2%", at: 2 }];
-  return [];
-}
 export function uvpWorkflows(elapsed: number) {
   return vmsEvents(elapsed, "All").flatMap(event => {
     if (event.title.includes("Falling Person")) return [{ id: event.id, at: event.at, title: "Rule #01: Fall Detected (CAM-04) → Unlock Emergency Gate + Dispatch Security", tone: "safety" }];

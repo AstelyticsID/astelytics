@@ -499,4 +499,13 @@ export const id: LocaleMessages = {
   "android.copy": "Salin Tautan",
   "android.copied": "Disalin!",
   "android.open": "Buka/Unduh Langsung ↗",
+  "uvp.search.placeholder": "Minta Visual LLM untuk mencari arsip...",
+  "uvp.search.aria": "Pencarian arsip Visual LLM",
+  "uvp.search.submit": "Cari arsip",
+  "uvp.search.scanning": "Menelusuri streaming video yang diindeks...",
+  "uvp.search.empty": "Tidak ada peristiwa terindeks yang cocok.",
+  "uvp.preset.safety": "Peringatan keselamatan berkelahi, jatuh, atau menelepon",
+  "uvp.preset.plate": "Plat nomor DXB A-48291",
+  "uvp.preset.watchlist": "Daftar pantauan wajah cocok di terminal",
+  "uvp.preset.crowd": "Kepadatan kerumunan di ruang layanan",
 };

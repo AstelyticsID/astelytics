@@ -434,6 +434,15 @@ export const en = {
   "android.copy": "Copy Link",
   "android.copied": "Copied!",
   "android.open": "Open / Download Directly ↗",
+  "uvp.search.placeholder": "Ask Visual LLM to search archive...",
+  "uvp.search.aria": "Visual LLM archive search",
+  "uvp.search.submit": "Search archive",
+  "uvp.search.scanning": "Searching indexed video streams...",
+  "uvp.search.empty": "No matching indexed events.",
+  "uvp.preset.safety": "Fight, fall or phone safety alerts",
+  "uvp.preset.plate": "License plate DXB A-48291",
+  "uvp.preset.watchlist": "Watchlist face match in terminal",
+  "uvp.preset.crowd": "Crowd density at service bay",
 } as const;
 
 export type MessageKey = keyof typeof en;
