@@ -411,5 +411,9 @@
 @keyframes sdk-sweep { 0%, 100% { transform: translateY(0); opacity: .9; } 50% { transform: translateY(124px); opacity: .5; } }
 @keyframes sdk-scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(76px); } }
 @keyframes sdk-dash { to { stroke-dashoffset: -22; } }
+@keyframes sdk-qr { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(205px); } }
+@keyframes sdk-blink { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+@keyframes sdk-spin { to { transform: rotate(360deg); } }
+@keyframes sdk-beam { 0% { transform: translateX(0); opacity: 0; } 15%, 85% { opacity: .9; } 100% { transform: translateX(240px); opacity: 0; } }
 @keyframes uvp-shimmer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
 @media (prefers-reduced-motion: reduce) { [class*="animate-[sdk-"] { animation: none !important; } }

@@ -1,8 +1,8 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { Check, Cpu, Download, Github, Smartphone } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Check, Cpu, Globe, Smartphone } from "lucide-react";
 import { SdkScenarioVisual } from "@/components/sdk-scenario-visual";
-import { MOBILE_APK_URL } from "@/lib/mobile-release";
+import { ApkDownloadPanel } from "@/components/apk-download-panel";
+import { ANDROID_DEMO_LABEL } from "@/lib/android-demo";
 import { PrivacyTrustStrip } from "@/components/privacy-trust-strip";
 import { NistBenchmarkPanel } from "@/components/nist-benchmarks";
 import { useI18n } from "@/lib/i18n";
@@ -10,9 +10,9 @@ import { useI18n } from "@/lib/i18n";
 export const Route = createFileRoute("/mobile-sdk-demo")({
   staticData: { sitemap: true },
   head: () => ({ meta: [
-    { title: "Astelytics Mobile SDK Demo — Android Biometrics" },
-    { name: "description", content: "Explore banking, digital government, and investigation demonstration scenarios with face matching and passive liveness in the Astelytics Android Mobile SDK Demo." },
-    { property: "og:title", content: "Astelytics Mobile SDK Demo — Android Biometrics" },
+    { title: "Astelytics ID — Android Biometrics Demo" },
+    { name: "description", content: "Explore banking, digital government, and investigation demonstration scenarios with face matching and passive liveness in the Astelytics ID Android demo app." },
+    { property: "og:title", content: "Astelytics ID — Android Biometrics Demo" },
     { property: "og:description", content: "Download the Android demo to experience facial recognition, 1:1/1:N matching, and passive liveness on your smartphone." },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://astelytics-demo-beacon.lovable.app/mobile-sdk-demo" },
@@ -46,8 +46,9 @@ function MobileSdkDemo() {
   return <main>
     <section className="mx-auto max-w-7xl px-6 pb-10 pt-12 sm:pt-16">
       <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1.5 font-mono text-[10px] text-primary"><Smartphone className="h-3 w-3" />{t("mobile.kicker")}</span>
-      <h1 className="mt-5 text-4xl font-extrabold leading-tight sm:text-5xl">{t("mobile.title")}</h1>
+      <h1 className="mt-5 text-4xl font-extrabold leading-tight sm:text-5xl">{ANDROID_DEMO_LABEL}</h1>
       <p className="mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">{t("mobile.subtitle")}</p>
+      <a href="#download" className="mt-6 inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2 text-sm font-semibold text-primary transition-colors hover:bg-primary/20"><Smartphone className="h-4 w-4" />{t("mobile.download")}</a>
       <PrivacyTrustStrip />
     </section>
     <section aria-label={t("mobile.scenariosAria")} className="mx-auto max-w-7xl px-6 pb-12 sm:pb-16">
@@ -60,10 +61,10 @@ function MobileSdkDemo() {
       <p className="mt-6 text-center text-xs leading-relaxed text-muted-foreground">{t("mobile.included")}</p>
     </section>
     <div className="mx-auto max-w-7xl px-6 pb-8"><NistBenchmarkPanel /></div>
-    <section className="border-t border-border bg-card"><div className="mx-auto max-w-3xl px-6 py-14 text-center sm:py-16">
+    <section className="border-t border-border bg-card"><div id="download" className="mx-auto max-w-5xl scroll-mt-24 px-6 py-14 text-center sm:py-16">
       <Smartphone className="mx-auto h-10 w-10 text-primary" /><h2 className="mt-5 text-2xl font-bold sm:text-3xl">{t("mobile.tryTitle")}</h2><p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">{t("mobile.tryText")}</p>
-      <div className="my-7 flex flex-wrap justify-center gap-x-5 gap-y-3 text-[11px] text-muted-foreground"><span className="flex items-center gap-2"><Smartphone className="h-4 w-4 text-primary" />{t("mobile.android")}</span><span className="flex items-center gap-2"><Github className="h-4 w-4 text-primary" />{t("mobile.release")}</span><span className="flex items-center gap-2"><Cpu className="h-4 w-4 text-primary" />{t("mobile.onDevice")}</span></div>
-      <Button asChild size="lg" className="h-auto min-h-12 max-w-full whitespace-normal px-6 py-3 font-semibold shadow-glow"><a href={MOBILE_APK_URL} download rel="noopener noreferrer"><Download className="shrink-0" />{t("mobile.download")}</a></Button><Link to="/face-live-demo" className="mt-5 block text-xs leading-relaxed text-primary">{t("mobile.webLink")}</Link>
+      <div className="my-7 flex flex-wrap justify-center gap-x-5 gap-y-3 text-[11px] text-muted-foreground"><span className="flex items-center gap-2"><Smartphone className="h-4 w-4 text-primary" />{t("mobile.android")}</span><span className="flex items-center gap-2"><Globe className="h-4 w-4 text-primary" />astelytics.com</span><span className="flex items-center gap-2"><Cpu className="h-4 w-4 text-primary" />{t("mobile.onDevice")}</span></div>
+      <ApkDownloadPanel /><Link to="/face-live-demo" className="mt-5 block text-xs leading-relaxed text-primary">{t("mobile.webLink")}</Link>
     </div></section>
   </main>;
 }

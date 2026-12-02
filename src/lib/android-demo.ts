@@ -2,9 +2,6 @@ import type { MessageKey } from "@/lib/i18n/locales/en";
 
 /** Brand label kept identical across all locales. */
 export const ANDROID_DEMO_LABEL = "Astelytics ID (Android Demo)";
-/** Same destination the former "Face Mobile SDK Demo" link used. */
-export const ANDROID_DEMO_PATH = "/mobile-sdk-demo";
-export const ANDROID_DEMO_URL = `https://astelytics.com${ANDROID_DEMO_PATH}`;
 export const EKYC_BADGES = ["NIST FRVT Top-Tier", "ISO/IEC 30107-3 PAD (L1/L2)", "1:N < 1s"] as const;
 
 export const ANDROID_DEMO_FEATURES = [

@@ -1,6 +1,4 @@
-import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { AndroidDemoDialog } from "@/components/android-demo-dialog";
 import { ANDROID_DEMO_LABEL, EKYC_BADGES } from "@/lib/android-demo";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -8,15 +6,13 @@ import { useI18n } from "@/lib/i18n";
 
 export function FaceDemoLinks({ compact = false }: { compact?: boolean }) {
   const { t } = useI18n();
-  const [androidOpen, setAndroidOpen] = useState(false);
   const links = <>
     <Button asChild variant="outline" className={`h-auto whitespace-normal border-primary/40 text-primary ${compact ? "min-h-9 justify-center px-2 py-2 text-center text-xs" : "py-3"}`}>
       <Link to="/face-live-demo">{t("footer.web")}<ArrowRight className="h-4 w-4 rtl:rotate-180" /></Link>
     </Button>
-    <Button variant="outline" onClick={() => setAndroidOpen(true)} className={`h-auto whitespace-normal border-primary/40 text-primary ${compact ? "min-h-9 justify-center px-2 py-2 text-center text-xs" : "py-3"}`}>
-      {ANDROID_DEMO_LABEL}<ArrowRight className="h-4 w-4 rtl:rotate-180" />
+    <Button asChild variant="outline" className={`h-auto whitespace-normal border-primary/40 text-primary ${compact ? "min-h-9 justify-center px-2 py-2 text-center text-xs" : "py-3"}`}>
+      <Link to="/mobile-sdk-demo">{ANDROID_DEMO_LABEL}<ArrowRight className="h-4 w-4 rtl:rotate-180" /></Link>
     </Button>
-    <AndroidDemoDialog open={androidOpen} onOpenChange={setAndroidOpen} />
   </>;
 
   if (compact) return links;
