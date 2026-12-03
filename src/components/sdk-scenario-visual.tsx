@@ -1,73 +1,76 @@
+import { useId } from "react";
+import portrait from "@/assets/face-samples/portrait-01.jpg.asset.json";
+
 type Kind = "bank" | "government" | "investigation";
 
-function Pill({ className, children }: { className: string; children: string }) {
-  return <span className={`absolute rounded-full border border-primary/40 bg-background/70 px-2 py-0.5 font-mono text-[9px] text-primary backdrop-blur-sm ${className}`}>{children}</span>;
+function CheckMark({ x, y }: { x: number; y: number }) {
+  return <g transform={`translate(${x} ${y})`} className="text-verification"><circle r="10" className="fill-verification/15" stroke="currentColor" strokeOpacity=".5" /><path d="m-4 0 3 3 5-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></g>;
 }
 
-const GRID = "M0 24H400M0 48H400M0 72H400M0 96H400M0 120H400M0 144H400M0 168H400M25 0V192M50 0V192M75 0V192M100 0V192M125 0V192M150 0V192M175 0V192M200 0V192M225 0V192M250 0V192M275 0V192M300 0V192M325 0V192M350 0V192M375 0V192";
-const MESH = [[0,-30],[-14,-20],[14,-20],[-20,-4],[20,-4],[-9,-6],[9,-6],[0,4],[-10,16],[10,16],[0,22],[-18,10],[18,10]];
+function Focus({ x, y, width, height }: { x: number; y: number; width: number; height: number }) {
+  return <path d={`M${x + 12} ${y}h-12v12M${x + width - 12} ${y}h12v12M${x} ${y + height - 12}v12h12M${x + width - 12} ${y + height}h12v-12`} stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />;
+}
 
-function BankArt() {
+function BankScreen({ id }: { id: string }) {
   return <>
-    <svg viewBox="0 0 400 192" className="absolute inset-0 h-full w-full text-primary" fill="none">
-      <path d={GRID} stroke="currentColor" opacity=".05" />
-      <ellipse cx="200" cy="94" rx="44" ry="58" stroke="currentColor" strokeWidth="1.5" className="drop-shadow-[0_0_8px_var(--primary)]" />
-      <ellipse cx="200" cy="94" rx="52" ry="66" stroke="currentColor" opacity=".35" strokeDasharray="2 5" className="origin-center animate-[sdk-spin_14s_linear_infinite] [transform-box:fill-box]" />
-      <path d="M138 28h-12v12M262 28h12v12M138 160h-12v-12M262 160h12v-12" stroke="currentColor" strokeWidth="2.5" />
-      {MESH.map(([x,y],i) => <circle key={i} cx={200+x!} cy={94+y!} r="1.8" fill="currentColor" className="animate-[sdk-blink_1.8s_ease-in-out_infinite]" style={{ animationDelay: `${i * 0.12}s` }} />)}
-      <path d="M186 74 200 64 214 74M180 90 191 88M209 88 220 90M200 88v12M190 110q10 6 20 0M182 104l8 6M218 104l-8 6" stroke="currentColor" opacity=".45" />
-      <rect x="150" y="30" width="100" height="2" className="fill-verification animate-[sdk-sweep_2.8s_ease-in-out_infinite]" />
-    </svg>
-    <Pill className="right-4 top-10 !border-verification/50 !text-verification">PAD L2 Liveness ✓</Pill>
-    <Pill className="bottom-10 left-4">Tx Approved · 99.9%</Pill>
+    <defs><clipPath id={`${id}-portrait`}><rect x="126" y="65" width="148" height="154" rx="6" /></clipPath></defs>
+    <image href={portrait.url} x="126" y="65" width="148" height="154" preserveAspectRatio="xMidYMid slice" clipPath={`url(#${id}-portrait)`} />
+    <g className="text-primary"><Focus x={147} y={80} width={106} height={114} />
+      <path d="m171 117 29-11 29 11-10 25-19 30-19-30Z M171 117l48 25M229 117l-48 25M200 106v66M181 142h38" stroke="currentColor" strokeOpacity=".6" strokeWidth=".8" />
+      {[[171,117],[200,106],[229,117],[181,142],[219,142],[200,151],[200,172]].map(([x,y],i) => <circle key={i} cx={x} cy={y} r="2" fill="currentColor" />)}
+      <g clipPath={`url(#${id}-portrait)`}><rect x="145" y="80" width="110" height="2" fill="currentColor" className="animate-[sdk-face-pass_4s_ease-in-out_infinite]" /></g>
+    </g>
+    <rect x="133" y="228" width="134" height="31" rx="6" className="fill-verification/10" />
+    <CheckMark x={151} y={244} /><text x="170" y="247" fontSize="10" className="fill-foreground font-mono">LIVENESS · 1:1</text>
   </>;
 }
 
-function GovernmentArt() {
+function GovernmentScreen({ id }: { id: string }) {
   return <>
-    <svg viewBox="0 0 400 192" className="absolute inset-0 h-full w-full text-primary" fill="none">
-      <defs><pattern id="sec-grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 5q2.5-4 5 0t5 0" stroke="currentColor" opacity=".14" /></pattern></defs>
-      <rect x="80" y="30" width="240" height="140" rx="10" className="fill-secondary/40" stroke="currentColor" strokeOpacity=".55" />
-      <rect x="80" y="30" width="240" height="140" rx="10" fill="url(#sec-grid)" />
-      <defs><linearGradient id="holo" x1="0" x2="1"><stop offset="0" stopColor="currentColor" stopOpacity="0" /><stop offset=".5" stopColor="currentColor" stopOpacity=".35" /><stop offset="1" stopColor="currentColor" stopOpacity="0" /></linearGradient><clipPath id="card-clip"><rect x="80" y="30" width="240" height="140" rx="10" /></clipPath></defs>
-      <g clipPath="url(#card-clip)"><rect x="40" y="30" width="40" height="140" fill="url(#holo)" className="animate-[sdk-beam_3.2s_ease-in-out_infinite]" /></g>
-      <rect x="96" y="46" width="62" height="78" rx="4" stroke="currentColor" />
-      <ellipse cx="127" cy="78" rx="13" ry="17" stroke="currentColor" opacity=".8" /><path d="M105 122q22-28 44 0" stroke="currentColor" opacity=".8" />
-      <path d="M92 42h8M92 42v8M162 42h-8M162 42v8M92 128h8M92 128v-8M162 128h-8M162 128v-8" stroke="currentColor" strokeWidth="2" />
-      <rect x="176" y="50" width="30" height="24" rx="4" stroke="currentColor" className="fill-primary/10 animate-[sdk-blink_1.4s_ease-in-out_infinite]" /><path d="M176 62h30M191 50v24M184 50v6M198 68v6" stroke="currentColor" opacity=".7" />
-      <path d="M220 56h80M220 70h64M176 88h124M176 102h96M176 116h110" stroke="currentColor" opacity=".45" strokeWidth="3" strokeLinecap="round" />
-      <text x="96" y="148" className="fill-current font-mono" fontSize="8.5" opacity=".75">P&lt;ASTDOE&lt;&lt;JANE&lt;MARIE&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
-      <text x="96" y="160" className="fill-current font-mono" fontSize="8.5" opacity=".75">X8429113&lt;7AST9001014F3012318&lt;&lt;&lt;&lt;</text>
-    </svg>
-    <span className="absolute right-4 top-3 flex items-center gap-1.5 rounded-full border border-verification/50 bg-background/75 px-2 py-0.5 font-mono text-[9px] text-verification backdrop-blur-sm"><svg viewBox="0 0 12 12" className="h-3 w-3" fill="none"><path d="M6 1 10.5 2.6v3.2C10.5 8.6 8.6 10.4 6 11 3.4 10.4 1.5 8.6 1.5 5.8V2.6Z" stroke="currentColor" /><path d="m4 6 1.4 1.4L8 4.8" stroke="currentColor" /></svg>ID Verified · &lt; 0.4s</span>
+    <rect x="126" y="65" width="148" height="154" rx="6" className="fill-secondary/60" />
+    <path d="M128 98h144M128 184h144M151 67v150M249 67v150" stroke="currentColor" strokeOpacity=".08" />
+    <Focus x={134} y={93} width={132} height={95} />
+    <rect x="141" y="101" width="118" height="79" rx="5" className="fill-card" stroke="currentColor" strokeOpacity=".4" />
+    <defs><clipPath id={`${id}-id-photo`}><rect x="149" y="111" width="34" height="42" rx="2" /></clipPath></defs>
+    <image href={portrait.url} x="149" y="111" width="34" height="42" preserveAspectRatio="xMidYMid slice" clipPath={`url(#${id}-id-photo)`} />
+    <rect x="192" y="111" width="15" height="12" rx="2" className="fill-chart-4/25 stroke-chart-4" /><path d="M197 111v12M202 111v12M192 117h15" className="stroke-chart-4" strokeWidth=".6" />
+    <path d="M192 132h54M192 140h44M192 148h49M149 163h97M149 169h97" stroke="currentColor" strokeWidth="2" strokeOpacity=".4" strokeDasharray="3 2" />
+    <rect x="134" y="95" width="132" height="2" fill="currentColor" className="animate-[sdk-document-pass_4s_ease-in-out_infinite]" />
+    <rect x="133" y="228" width="134" height="31" rx="6" className="fill-verification/10" /><CheckMark x={151} y={244} /><text x="170" y="247" fontSize="10" className="fill-foreground font-mono">ID · OCR · MRZ</text>
   </>;
 }
 
-const NODES = [{ id: "CAM-04", x: 72, y: 140 }, { id: "CAM-12", x: 190, y: 82 }, { id: "CAM-19", x: 300, y: 128 }];
-function InvestigationArt() {
+function InvestigationScreen({ id }: { id: string }) {
   return <>
-    <svg viewBox="0 0 400 192" className="absolute inset-0 h-full w-full text-primary" fill="none">
-      <path d={GRID} stroke="currentColor" opacity=".05" />
-      <path d="M0 58h400M0 110h400M0 160h400M48 0v192M130 0v192M240 0v192M342 0v192" stroke="currentColor" opacity=".13" strokeWidth="9" />
-      <g className="origin-center animate-[sdk-spin_6s_linear_infinite]" style={{ transformOrigin: "190px 82px" }}><path d="M190 82 L190 -40 A122 122 0 0 1 296 21 Z" fill="currentColor" opacity=".08" /></g>
-      <circle cx="190" cy="82" r="60" stroke="currentColor" opacity=".12" /><circle cx="190" cy="82" r="110" stroke="currentColor" opacity=".08" />
-      <path d="M72 140 130 110 190 82 240 110 300 128" stroke="currentColor" strokeWidth="2.5" strokeDasharray="6 5" className="drop-shadow-[0_0_6px_var(--primary)] animate-[sdk-dash_1.6s_linear_infinite]" />
-      {NODES.map((node, i) => <g key={node.id}>
-        <circle cx={node.x} cy={node.y} r="12" stroke="currentColor" opacity=".5" className="origin-center animate-ping [transform-box:fill-box]" style={{ animationDuration: `${2 + i * 0.4}s` }} />
-        <circle cx={node.x} cy={node.y} r="5" className={i === 2 ? "fill-destructive" : "fill-primary"} />
-        <text x={node.x - 16} y={node.y - 12} className="fill-current font-mono" fontSize="8">{node.id}</text>
-      </g>)}
-    </svg>
-    <div className="absolute left-4 top-8 w-32 rounded-md border border-destructive/50 bg-background/80 p-2 backdrop-blur-sm">
-      <div className="flex items-center gap-2"><svg viewBox="0 0 24 28" className="h-7 w-6 shrink-0 text-destructive" fill="none"><ellipse cx="12" cy="10" rx="6" ry="7.5" stroke="currentColor" /><path d="M2 27q10-12 20 0" stroke="currentColor" /></svg><span className="font-mono text-[9px] leading-tight text-destructive">98.7% Match<br />· Alert</span></div>
-      <span className="mt-1 block font-mono text-[8px] text-muted-foreground">WATCHLIST · 3 SIGHTINGS</span>
-    </div>
+    <defs>{[140,212].map(x => <clipPath key={x} id={`${id}-match-${x}`}><rect x={x} y="71" width="48" height="56" rx="4" /></clipPath>)}</defs>
+    {[140,212].map(x => <g key={x}><image href={portrait.url} x={x} y="71" width="48" height="56" preserveAspectRatio="xMidYMid slice" clipPath={`url(#${id}-match-${x})`} /><Focus x={x-2} y={69} width={52} height={60} /></g>)}
+    <path d="m194 95 5 5-5 5M201 95l5 5-5 5" stroke="currentColor" strokeWidth="1.5" />
+    <rect x="133" y="138" width="134" height="19" rx="4" className="fill-verification/10" /><text x="200" y="151" textAnchor="middle" fontSize="9" className="fill-verification font-mono">1:N · WATCHLIST</text>
+    <rect x="126" y="167" width="148" height="91" rx="6" className="fill-secondary/60" />
+    <g stroke="currentColor" strokeOpacity=".18" strokeWidth="5"><path d="M127 184h146M127 207h146M127 243h146M151 168v89M188 168v89M243 168v89" /></g>
+    <g className="fill-muted"><rect x="158" y="173" width="23" height="24" rx="2" /><rect x="198" y="218" width="34" height="17" rx="2" /><rect x="249" y="216" width="19" height="21" rx="2" /></g>
+    <path d="M144 231h28v-31h45v-16h29" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" className="animate-[sdk-dash_2s_linear_infinite]" />
+    <circle cx="144" cy="231" r="4" fill="currentColor" />
+    <g transform="translate(246 184)" className="text-destructive"><circle r="14" fill="currentColor" fillOpacity=".12" className="animate-[sdk-blink_3s_ease-in-out_infinite]" /><path d="M0 6s-6-6-6-10a6 6 0 0 1 12 0C6 0 0 6 0 6Z" fill="currentColor" /><circle cy="-4" r="2" className="fill-card" /></g>
   </>;
 }
 
 export function SdkScenarioVisual({ kind }: { kind: Kind }) {
-  return <div className="relative h-48 overflow-hidden border-b border-border bg-[radial-gradient(ellipse_at_center,color-mix(in_oklab,var(--primary)_12%,transparent),transparent_70%)] bg-background" aria-hidden="true">
-    {kind === "bank" ? <BankArt /> : kind === "government" ? <GovernmentArt /> : <InvestigationArt />}
-    <div className="absolute left-4 top-3 flex items-center gap-2 font-mono text-[9px] text-primary"><span className="h-1 w-1 rounded-full bg-primary" />{kind === "bank" ? "eKYC · 1:1" : kind === "government" ? "DIGITAL IDENTITY · 1:N" : "GEO-TRACKING · 1:N"}</div>
+  const id = useId().replace(/:/g, "");
+  return <div className="relative h-[300px] overflow-hidden border-b border-border bg-background" aria-hidden="true" data-sdk-visual={kind} dir="ltr">
+    <svg viewBox="0 0 400 300" className="h-full w-full text-primary" fill="none">
+      <path d="M30 62h58M30 238h58M312 62h58M312 238h58" stroke="currentColor" strokeOpacity=".12" />
+      <text x="22" y="29" fontSize="9" className="fill-muted-foreground font-mono">{kind === "bank" ? "eKYC / 01" : kind === "government" ? "IDENTITY / 02" : "SEARCH / 03"}</text>
+      <text x="378" y="29" textAnchor="end" fontSize="9" className="fill-muted-foreground font-mono">DEMO</text>
+      <rect x="113" y="12" width="174" height="276" rx="25" className="fill-secondary" stroke="currentColor" strokeOpacity=".3" />
+      <rect x="118" y="17" width="164" height="266" rx="21" className="fill-background" stroke="currentColor" strokeOpacity=".1" />
+      <rect x="175" y="21" width="50" height="9" rx="5" className="fill-secondary" />
+      <text x="200" y="49" textAnchor="middle" fontSize="11" fontWeight="600" className="fill-foreground">Astelytics ID</text>
+      <path d="m133 45-4 4 4 4" stroke="currentColor" strokeWidth="1.5" />
+      <circle cx="267" cy="49" r="2" className="fill-verification" />
+      {kind === "bank" ? <BankScreen id={id} /> : kind === "government" ? <GovernmentScreen id={id} /> : <InvestigationScreen id={id} />}
+      <rect x="178" y="272" width="44" height="3" rx="2" className="fill-muted-foreground/50" />
+      <path d="M113 61h-2v22M289 61v28" stroke="currentColor" strokeOpacity=".5" strokeWidth="2" />
+    </svg>
   </div>;
 }

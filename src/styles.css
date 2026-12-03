@@ -417,3 +417,7 @@
 @keyframes sdk-beam { 0% { transform: translateX(0); opacity: 0; } 15%, 85% { opacity: .9; } 100% { transform: translateX(240px); opacity: 0; } }
 @keyframes uvp-shimmer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
 @media (prefers-reduced-motion: reduce) { [class*="animate-[sdk-"] { animation: none !important; } }
+
+@keyframes sdk-face-pass { 0%, 100% { transform: translateY(0); opacity: .4; } 50% { transform: translateY(112px); opacity: 1; } }
+@keyframes sdk-document-pass { 0%, 100% { transform: translateY(0); opacity: .4; } 50% { transform: translateY(91px); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { [data-sdk-visual] * { animation: none !important; } }

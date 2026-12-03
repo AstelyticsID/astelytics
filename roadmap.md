@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Astelytics ID scenario artwork: recognizable phone screens for face scanning, ID capture and watchlist/map search, replacing abstract oval and radar artwork
+
 - [ ] Localize all Technologies cards, architecture steps, and Industry banner labels in all 16 catalogs; verify selector updates and narrow/RTL layouts
 
 - [x] SEO sitemap: router-derived public page inventory, cleanup endpoints excluded, existing crawler rules preserved; five-page XML verified
