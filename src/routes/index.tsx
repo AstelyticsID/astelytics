@@ -343,7 +343,8 @@ function Index() {
             return (
               <article
                 key={key}
-                className="ind-card group relative flex min-w-0 flex-col overflow-hidden rounded-lg glass p-5 text-start transition duration-300 hover:border-primary hover:shadow-glow"
+                onClick={() => setIndustryIndex(idx)}
+                className="ind-card group relative flex min-w-0 cursor-pointer flex-col overflow-hidden rounded-lg glass p-5 text-start transition duration-300 hover:border-primary hover:shadow-glow"
               >
                 <div className="flex items-start justify-between gap-2">
                   <span className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-lg border border-primary/20 bg-primary/10">
@@ -362,14 +363,10 @@ function Index() {
                     </li>
                   ))}
                 </ul>
-                <button
-                  type="button"
-                  onClick={() => setIndustryIndex(idx)}
-                  className="mt-4 inline-flex items-center gap-1.5 self-start text-xs font-medium text-primary underline-offset-4 hover:underline"
-                >
+                <div className="mt-4 inline-flex items-center gap-1.5 self-start text-xs font-medium text-primary underline-offset-4 group-hover:underline">
                   {t("industry.more")}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" />
-                </button>
+                </div>
               </article>
             );
           })}
