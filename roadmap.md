@@ -1,5 +1,8 @@
 # Roadmap
 
+- [ ] Animate UVP access controls, telemetry, safety zones and automation chains; verify simulated interactions
+- [ ] Animate traffic and retail dashboards while preserving period/filter consistency and demonstration labeling
+
 - [x] Astelytics ID scenario artwork: recognizable phone screens for face scanning, ID capture and watchlist/map search, replacing abstract oval and radar artwork
 
 - [ ] Localize all Technologies cards, architecture steps, and Industry banner labels in all 16 catalogs; verify selector updates and narrow/RTL layouts
