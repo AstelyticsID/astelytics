@@ -65,7 +65,7 @@ export function ApkDownloadPanel() {
         </ul>
         <div className="mt-6 flex flex-col gap-2 sm:flex-row">
           <Button asChild size="lg" className="h-auto min-h-12 whitespace-normal px-6 py-3 font-semibold shadow-glow">
-            <a href={MOBILE_APK_URL} target="_blank" rel="noopener noreferrer">
+            <a href={MOBILE_APK_URL} download={`Astelytics.ID.v.${MOBILE_VERSION}.apk`}>
               <Download className="shrink-0" />
               {t("mobile.download")}
             </a>
@@ -81,9 +81,6 @@ export function ApkDownloadPanel() {
             {copied ? t("android.copied") : t("android.copy")}
           </Button>
         </div>
-        <p className="mt-3 break-all font-mono text-[11px] text-muted-foreground">
-          Direct HTTP link (if your browser blocks HTTPS → HTTP): <span className="text-primary">{MOBILE_APK_URL}</span>
-        </p>
       </div>
     </div>
   );
