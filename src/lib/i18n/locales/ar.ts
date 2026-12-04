@@ -215,7 +215,7 @@ export const ar: LocaleMessages = {
   "mobile.investigation.attributes.title": "البحث حسب السمات",
   "mobile.investigation.attributes.text":
     "صفِّ سجلات الوجوه المسجّلة باستخدام السمات التي تقدّرها حزمة التطوير، مثل العمر والجنس المتصوَّر وشعر الوجه والنظارات وخصائص الشعر وأغطية الرأس.",
-  "mobile.tryTitle": "جرّب Astelytics ID الإصدار 1.1.0 على Android",
+  "mobile.tryTitle": "جرّب Astelytics ID الإصدار 1.2.0 على Android",
   "mobile.tryText":
     "نزّل تطبيق العرض التوضيحي المحمول من Astelytics واختبر التعرّف بالقياسات الحيوية مباشرةً على هاتفك الذكي بنظام Android.",
   "mobile.android": "Android 8.0 أو أحدث",
