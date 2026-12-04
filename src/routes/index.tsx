@@ -51,17 +51,23 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Unified Visual Intelligence Platform combining real-time AI video analytics, top NIST-ranked facial biometrics, Visual LLM, Digital Twin, Traffic Control/LPR, and next-gen VMS worldwide.",
+          "Enterprise AI video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, and Digital Twin—for on-premise & cloud.",
       },
       { property: "og:title", content: "Astelytics — Unified Visual Intelligence Platform" },
       {
         property: "og:description",
         content:
-          "Unified Visual Intelligence Platform combining real-time AI video analytics, top NIST-ranked facial biometrics, Visual LLM, Digital Twin, Traffic Control/LPR, and next-gen VMS worldwide.",
+          "Enterprise AI video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, and Digital Twin—for on-premise & cloud.",
       },
       { property: "og:url", content: "https://astelytics-demo-beacon.lovable.app/" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Astelytics — Unified Visual Intelligence Platform" },
+      {
+        name: "twitter:description",
+        content:
+          "Enterprise AI video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, and Digital Twin—for on-premise & cloud.",
+      },
     ],
     links: [{ rel: "canonical", href: "https://astelytics-demo-beacon.lovable.app/" }],
   }),
