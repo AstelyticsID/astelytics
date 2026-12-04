@@ -232,7 +232,7 @@ export const fr: LocaleMessages = {
   "mobile.investigation.attributes.title": "Recherche par attributs",
   "mobile.investigation.attributes.text":
     "Filtrez les fiches faciales enregistrées selon les attributs estimés par le kit de développement : âge, genre perçu, pilosité faciale, lunettes, caractéristiques des cheveux et couvre-chefs.",
-  "mobile.tryTitle": "Essayez Astelytics ID v1.1.0 sur Android",
+  "mobile.tryTitle": "Essayez Astelytics ID v1.2.0 sur Android",
   "mobile.tryText":
     "Téléchargez l’application de démonstration mobile Astelytics et découvrez la reconnaissance biométrique directement sur votre téléphone Android.",
   "mobile.android": "Android 8.0 ou version ultérieure",
