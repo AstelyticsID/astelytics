@@ -239,7 +239,7 @@ export function SiteHeader() {
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-3 py-4 xl:flex xl:justify-between lg:gap-3 lg:px-6">
         <Link to="/" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
           <AstelyticsLogo className="h-8 w-8 shrink-0 md:h-8 md:w-8 lg:h-9 lg:w-9" />
-          <span className="text-xl font-extrabold tracking-tight md:text-sm lg:text-xl">Astelytics</span>
+          <span className="text-2xl font-extrabold tracking-tight">Astelytics</span>
         </Link>
         <nav
           aria-label="Main navigation"
