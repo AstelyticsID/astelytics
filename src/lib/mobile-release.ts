@@ -1,6 +1,3 @@
-import apk from "@/assets/mobile/astelytics-id-apk.asset.json";
-
-export const MOBILE_VERSION = "1.1.0";
-/** APK served from the site's own CDN so downloads never depend on GitHub visibility. */
-export const MOBILE_APK_PATH = apk.url;
-export const MOBILE_APK_URL = `https://astelytics.com${apk.url}`;
+export const MOBILE_VERSION = "1.2.0";
+export const MOBILE_APK_PATH = "/apk/Astelytics-ID-v1.2.0.apk";
+export const MOBILE_APK_URL = "http://78.46.68.77/apk/Astelytics-ID-v1.2.0.apk";
