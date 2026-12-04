@@ -228,7 +228,7 @@ export const ka: LocaleMessages = {
   "mobile.investigation.attributes.title": "ატრიბუტებით ძიება",
   "mobile.investigation.attributes.text":
     "გაფილტრეთ რეგისტრირებული სახის ჩანაწერები SDK-ის მიერ შეფასებული ატრიბუტებით, როგორიცაა ასაკი, აღქმული სქესი, სახის თმა, სათვალე, თმის მახასიათებლები და თავსაბურავი.",
-  "mobile.tryTitle": "გამოსცადეთ Astelytics ID v1.1.0 Android-ზე",
+  "mobile.tryTitle": "გამოსცადეთ Astelytics ID v1.2.0 Android-ზე",
   "mobile.tryText":
     "ჩამოტვირთეთ Astelytics-ის მობილური დემოაპლიკაცია და გამოსცადეთ ბიომეტრიული ამოცნობა უშუალოდ თქვენს Android სმარტფონზე.",
   "mobile.android": "Android 8.0 ან უფრო ახალი ვერსია",
