@@ -228,7 +228,7 @@ export const ru: LocaleMessages = {
   "mobile.investigation.attributes.title": "Поиск по атрибутам",
   "mobile.investigation.attributes.text":
     "Фильтруйте зарегистрированные записи лиц по атрибутам, оцениваемым SDK: возрасту, предполагаемому полу, растительности на лице, очкам, характеристикам волос и головным уборам.",
-  "mobile.tryTitle": "Попробуйте Astelytics ID v1.1.0 на Android",
+  "mobile.tryTitle": "Попробуйте Astelytics ID v1.2.0 на Android",
   "mobile.tryText":
     "Скачайте мобильное демонстрационное приложение Astelytics и оцените биометрическое распознавание непосредственно на смартфоне Android.",
   "mobile.android": "Android 8.0 или новее",
