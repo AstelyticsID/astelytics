@@ -496,8 +496,6 @@ export const de: LocaleMessages = {
   "industry.infrastructure.banner.metric1": "ERKENNUNG < 1s",
   "industry.infrastructure.banner.metric2": "VERFÜGBARKEIT 99.9%",
   "android.subtitle":
-    "Scannen Sie mit der Kamera Ihres Smartphones, um die Biometrie- und eKYC-Demo auf dem Gerät zu installieren oder zu starten.",
-  "android.subtitle":
     "Scannen Sie den QR-Code mit der Smartphone-Kamera, um die native Biometrie- und eKYC-Demo zu starten.",
   "android.testHeading": "Was Sie auf dem Gerät testen können:",
   "android.f1": "Echtzeit-Anti-Spoofing- und Lebenderkennung",
