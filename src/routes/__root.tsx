@@ -13,6 +13,7 @@ import { Loader2, MessageSquare, Send, ShieldCheck, Sparkles, X } from "lucide-r
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import faviconUrl from "../assets/astelytics-icon.svg?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
 import { Toaster } from "@/components/ui/sonner";
@@ -312,8 +313,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap",
       },
-      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg?v=2" },
-      { rel: "shortcut icon", href: "/favicon.svg?v=2" },
+      { rel: "icon", type: "image/svg+xml", href: faviconUrl },
+      { rel: "shortcut icon", href: faviconUrl },
     ],
   }),
   shellComponent: RootShell,
