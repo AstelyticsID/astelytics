@@ -55,6 +55,12 @@ function ConsoleBody() {
   const [twin, setTwin] = useState(INITIAL_TWIN);
   function act(action: TwinAction) {
     setTwin((previous) => applyTwinAction(previous, action, time));
+    if (action === "fall" || action === "lpr") {
+      setSelectedCamera(action === "fall" ? "CAM-04" : "CAM-01");
+      setResults([]);
+      setActive(null);
+      setSubmitted("");
+    }
   }
   function run(text: string, presetId: string | null) {
     window.clearTimeout(timerRef.current);

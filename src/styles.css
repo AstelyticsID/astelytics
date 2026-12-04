@@ -421,3 +421,32 @@
 @keyframes sdk-face-pass { 0%, 100% { transform: translateY(0); opacity: .4; } 50% { transform: translateY(112px); opacity: 1; } }
 @keyframes sdk-document-pass { 0%, 100% { transform: translateY(0); opacity: .4; } 50% { transform: translateY(91px); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { [data-sdk-visual] * { animation: none !important; } }
+
+/* Demonstration controls retain their clock and geometry when motion is reduced. */
+.twin-barrier { transform-origin: 34px 38px; transition: transform 1s cubic-bezier(.2,.8,.2,1); }
+.twin-barrier.is-open { transform: rotate(-78deg); }
+.twin-car { transition: transform 1.2s ease .5s, opacity 1.2s ease .5s; }
+.twin-car.is-open { transform: translateX(48px); opacity: 0; }
+.twin-turnstile-left, .twin-turnstile-right { transition: transform .7s ease; }
+.twin-turnstile-left.is-open { transform: translateX(-20px); }
+.twin-turnstile-right.is-open { transform: translateX(20px); }
+.dashboard-bar { transform-origin: center bottom; transform-box: fill-box; transition: height .8s ease, y .8s ease, width .8s ease; }
+.dashboard-number { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  .twin-access-beam { animation: twin-beam 2s ease-in-out infinite; }
+  .twin-sensor-sweep { animation: twin-zone-scan 3.5s linear infinite; }
+  .twin-flow-pulse { animation: twin-flow .8s linear infinite; }
+  .dashboard-bar { animation: dashboard-grow .8s ease both; }
+  .dashboard-number { animation: dashboard-value .45s ease both; }
+  .dashboard-scan { animation: dashboard-sweep 6s linear infinite; }
+}
+@keyframes twin-beam { 50% { opacity: .2; stroke-dasharray: 5 5; } }
+@keyframes twin-zone-scan { from { top: 0; opacity: 0; } 20%,80% { opacity: .5; } to { top: 100%; opacity: 0; } }
+@keyframes twin-flow { from { transform: translateX(-12px); opacity: 0; } 20%,80% { opacity: 1; } to { transform: translateX(12px); opacity: 0; } }
+@keyframes dashboard-grow { from { transform: scaleY(.05); } to { transform: scaleY(1); } }
+@keyframes dashboard-value { from { opacity: .5; } to { opacity: 1; } }
+@keyframes dashboard-sweep { from { left: 0; } to { left: 100%; } }
+@media (max-width: 639px) { @keyframes twin-flow { from { transform: translateY(-10px); opacity: 0; } 20%,80% { opacity: 1; } to { transform: translateY(10px); opacity: 0; } } }
+@media (prefers-reduced-motion: reduce) {
+  .twin-barrier, .twin-car, .twin-turnstile-left, .twin-turnstile-right, .dashboard-bar { transition: none; }
+}

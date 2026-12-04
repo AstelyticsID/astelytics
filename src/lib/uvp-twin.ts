@@ -41,12 +41,12 @@ export function twinTelemetry(state: TwinState, time: number) {
   };
 }
 export function twinHistory(state: TwinState, time: number, metric: "load" | "voltage" | "cooling" | "ups") {
-  return Array.from({ length: 24 }, (_, i) => Number(twinTelemetry(state, Math.max(0, time - (23 - i))[metric])));
+  return Array.from({ length: 24 }, (_, i) => Number(twinTelemetry(state, Math.max(0, time - (23 - i)))[metric]));
 }
 export const TWIN_PIPELINES = [
   { id: "fall", label: "Pipeline A", nodes: ["CAM-04 · Fall / Man-Down", "UVP Rule Engine · Priority 1", "PSIM · Emergency access unlocked"] },
   { id: "lpr", label: "Pipeline B", nodes: ["CAM-01 · Authorized LPR", "Whitelist · Match verified", "SCADA / PSIM · Barrier #1 opened"] },
 ] as const;
 export function pipelineStage(start: number, time: number) {
-  return Math.min(3, Math.max(0, Math.floor((time - start) / .8)));
+  return Math.min(3, Math.max(0, Math.floor((time - start + 1e-9) / .8)));
 }

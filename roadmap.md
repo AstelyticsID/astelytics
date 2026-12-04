@@ -1,7 +1,7 @@
 # Roadmap
 
-- [ ] Animate UVP access controls, telemetry, safety zones and automation chains; verify simulated interactions
-- [ ] Animate traffic and retail dashboards while preserving period/filter consistency and demonstration labeling
+- [x] Animate UVP access controls, telemetry, safety zones and automation chains; desktop/mobile interactions and reduced motion verified
+- [x] Animate traffic and retail dashboards; consistent live totals/chart bins, stable historical periods, filters and CSV verified on desktop/mobile
 
 - [x] Astelytics ID scenario artwork: recognizable phone screens for face scanning, ID capture and watchlist/map search, replacing abstract oval and radar artwork
 
