@@ -230,7 +230,7 @@ export const de: LocaleMessages = {
   "mobile.investigation.attributes.title": "Attributbasierte Suche",
   "mobile.investigation.attributes.text":
     "Filtern Sie erfasste Gesichtsdatensätze anhand der vom Entwicklungskit geschätzten Attribute wie Alter, wahrgenommenes Geschlecht, Gesichtsbehaarung, Brille, Haareigenschaften und Kopfbedeckung.",
-  "mobile.tryTitle": "Astelytics ID v1.1.0 auf Android testen",
+  "mobile.tryTitle": "Astelytics ID v1.2.0 auf Android testen",
   "mobile.tryText":
     "Laden Sie die mobile Demoanwendung von Astelytics herunter und erleben Sie biometrische Erkennung direkt auf Ihrem Android-Smartphone.",
   "mobile.android": "Android 8.0 oder neuer",
