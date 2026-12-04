@@ -17,7 +17,7 @@ import type { MessageKey } from "@/lib/i18n/locales/en";
 
 function AstelyticsLogo({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 512 512" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="100 80 312 320" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="astLogoBg" cx="50%" cy="50%" r="70%">
           <stop offset="0%" stopColor="#111C2D" />
@@ -250,9 +250,9 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 glass border-x-0 border-t-0">
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-3 py-4 xl:flex xl:justify-between lg:gap-3 lg:px-6">
-        <Link to="/" className="flex shrink-0 items-center gap-2" onClick={() => setOpen(false)}>
-          <AstelyticsLogo className="h-7 w-7 shrink-0 md:h-6 md:w-6 lg:h-8 lg:w-8" />
-          <span className="text-lg font-extrabold md:text-xs lg:text-lg">Astelytics</span>
+        <Link to="/" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
+          <AstelyticsLogo className="h-9 w-9 shrink-0 md:h-9 md:w-9 lg:h-10 lg:w-10" />
+          <span className="text-xl font-extrabold tracking-tight md:text-sm lg:text-xl">Astelytics</span>
         </Link>
         <nav
           aria-label="Main navigation"
@@ -307,7 +307,7 @@ export function SiteFooter() {
     <footer className="border-t border-border">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-8 text-xs text-muted-foreground xl:flex-row">
         <div className="flex items-center gap-2">
-          <AstelyticsLogo className="h-5 w-5 shrink-0" />
+          <AstelyticsLogo className="h-6 w-6 shrink-0" />
           <span>{t("footer.copyright", { year: new Date().getFullYear() })}</span>
         </div>
         <nav aria-label="Footer navigation" className="flex shrink-0 flex-wrap justify-center gap-x-6 gap-y-3">
