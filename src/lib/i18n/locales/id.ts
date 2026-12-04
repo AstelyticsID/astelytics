@@ -226,7 +226,7 @@ export const id: LocaleMessages = {
   "mobile.investigation.attributes.title": "Pencarian Berdasarkan Atribut",
   "mobile.investigation.attributes.text":
     "Filter rekaman wajah terdaftar menggunakan atribut yang diperkirakan SDK, seperti usia, persepsi jenis kelamin, rambut wajah, kacamata, karakteristik rambut, dan penutup kepala.",
-  "mobile.tryTitle": "Coba Astelytics ID v1.1.0 di Android",
+  "mobile.tryTitle": "Coba Astelytics ID v1.2.0 di Android",
   "mobile.tryText":
     "Unduh aplikasi Demo Seluler Astelytics dan rasakan pengenalan biometrik langsung di ponsel Android Anda.",
   "mobile.android": "Android 8.0 atau lebih baru",
