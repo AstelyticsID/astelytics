@@ -12,6 +12,7 @@ const ICONS = [ScanFace, ShieldAlert, Users, FileScan];
 export function ApkDownloadPanel() {
   const { t } = useI18n();
   const [copied, setCopied] = useState(false);
+
   async function copy() {
     try {
       await navigator.clipboard.writeText(MOBILE_APK_URL);
@@ -21,6 +22,11 @@ export function ApkDownloadPanel() {
       /* clipboard unavailable */
     }
   }
+
+  function startDownload() {
+    window.location.assign(MOBILE_APK_URL);
+  }
+
   return (
     <div className="grid gap-8 rounded-2xl border border-primary/30 bg-background/60 p-6 text-start shadow-[0_0_60px_-20px_var(--primary)] backdrop-blur-xl sm:p-8 md:grid-cols-[auto_minmax(0,1fr)] md:items-center">
       <div className="relative mx-auto w-fit">
@@ -62,13 +68,22 @@ export function ApkDownloadPanel() {
           })}
         </ul>
         <div className="mt-6 flex flex-col gap-2 sm:flex-row">
-          <Button asChild size="lg" className="h-auto min-h-12 whitespace-normal px-6 py-3 font-semibold shadow-glow">
-            <a href={MOBILE_APK_URL}>
-              <Download className="shrink-0" />
-              {t("mobile.download")}
-            </a>
+          <Button
+            type="button"
+            size="lg"
+            onClick={startDownload}
+            className="h-auto min-h-12 whitespace-normal px-6 py-3 font-semibold shadow-glow"
+          >
+            <Download className="shrink-0" />
+            {t("mobile.download")}
           </Button>
-          <Button variant="outline" size="lg" onClick={copy} className="h-auto min-h-12 border-primary/40">
+          <Button
+            type="button"
+            variant="outline"
+            size="lg"
+            onClick={copy}
+            className="h-auto min-h-12 border-primary/40"
+          >
             {copied ? <Check className="h-4 w-4 text-emerald-400" /> : <Copy className="h-4 w-4" />}
             {copied ? t("android.copied") : t("android.copy")}
           </Button>
