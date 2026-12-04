@@ -63,12 +63,7 @@ export function ApkDownloadPanel() {
         </ul>
         <div className="mt-6 flex flex-col gap-2 sm:flex-row">
           <Button asChild size="lg" className="h-auto min-h-12 whitespace-normal px-6 py-3 font-semibold shadow-glow">
-            <a
-              href={MOBILE_APK_URL}
-              download={`Astelytics-ID.v${MOBILE_VERSION}.apk`}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href={MOBILE_APK_URL}>
               <Download className="shrink-0" />
               {t("mobile.download")}
             </a>
