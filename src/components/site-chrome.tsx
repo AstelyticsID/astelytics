@@ -17,12 +17,8 @@ import type { MessageKey } from "@/lib/i18n/locales/en";
 
 function AstelyticsLogo({ className }: { className?: string }) {
   return (
-    <svg viewBox="100 80 312 320" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="130 95 252 295" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <radialGradient id="astLogoBg" cx="50%" cy="50%" r="70%">
-          <stop offset="0%" stopColor="#111C2D" />
-          <stop offset="100%" stopColor="#090D16" />
-        </radialGradient>
         <linearGradient id="astLogoCyan" x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#38BDF8" />
           <stop offset="50%" stopColor="#00E5FF" />
@@ -42,15 +38,6 @@ function AstelyticsLogo({ className }: { className?: string }) {
           </feMerge>
         </filter>
       </defs>
-      <rect width="512" height="512" rx="64" fill="url(#astLogoBg)" />
-      <g stroke="#1E293B" strokeWidth="1" opacity="0.4">
-        <line x1="128" y1="0" x2="128" y2="512" />
-        <line x1="256" y1="0" x2="256" y2="512" />
-        <line x1="384" y1="0" x2="384" y2="512" />
-        <line x1="0" y1="128" x2="512" y2="128" />
-        <line x1="0" y1="256" x2="512" y2="256" />
-        <line x1="0" y1="384" x2="512" y2="384" />
-      </g>
       <g
         filter="url(#astLogoGlow)"
         stroke="url(#astLogoCyan)"
@@ -251,7 +238,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 glass border-x-0 border-t-0">
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-3 py-4 xl:flex xl:justify-between lg:gap-3 lg:px-6">
         <Link to="/" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
-          <AstelyticsLogo className="h-9 w-9 shrink-0 md:h-9 md:w-9 lg:h-10 lg:w-10" />
+          <AstelyticsLogo className="h-8 w-8 shrink-0 md:h-8 md:w-8 lg:h-9 lg:w-9" />
           <span className="text-xl font-extrabold tracking-tight md:text-sm lg:text-xl">Astelytics</span>
         </Link>
         <nav
