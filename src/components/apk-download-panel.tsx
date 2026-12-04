@@ -23,10 +23,6 @@ export function ApkDownloadPanel() {
     }
   }
 
-  function startDownload() {
-    window.location.assign(MOBILE_APK_URL);
-  }
-
   return (
     <div className="grid gap-8 rounded-2xl border border-primary/30 bg-background/60 p-6 text-start shadow-[0_0_60px_-20px_var(--primary)] backdrop-blur-xl sm:p-8 md:grid-cols-[auto_minmax(0,1fr)] md:items-center">
       <div className="relative mx-auto w-fit">
@@ -68,14 +64,11 @@ export function ApkDownloadPanel() {
           })}
         </ul>
         <div className="mt-6 flex flex-col gap-2 sm:flex-row">
-          <Button
-            type="button"
-            size="lg"
-            onClick={startDownload}
-            className="h-auto min-h-12 whitespace-normal px-6 py-3 font-semibold shadow-glow"
-          >
-            <Download className="shrink-0" />
-            {t("mobile.download")}
+          <Button asChild size="lg" className="h-auto min-h-12 whitespace-normal px-6 py-3 font-semibold shadow-glow">
+            <a href={MOBILE_APK_URL} target="_blank" rel="noopener noreferrer">
+              <Download className="shrink-0" />
+              {t("mobile.download")}
+            </a>
           </Button>
           <Button
             type="button"
@@ -88,6 +81,9 @@ export function ApkDownloadPanel() {
             {copied ? t("android.copied") : t("android.copy")}
           </Button>
         </div>
+        <p className="mt-3 break-all font-mono text-[11px] text-muted-foreground">
+          Direct HTTP link (if your browser blocks HTTPS → HTTP): <span className="text-primary">{MOBILE_APK_URL}</span>
+        </p>
       </div>
     </div>
   );
