@@ -20,7 +20,8 @@ export const en = {
 
   "hero.pill": "Unified Visual Platform · AI Analytics · Biometrics · Digital Twin",
   "hero.title": "Unified Visual Intelligence Platform",
-  "hero.subtitle": "Combining real-time AI video analytics, top NIST-ranked facial biometrics, Visual LLM, Digital Twin, and next-gen VMS across North & South America, Europe, MENA, Asia, and Africa.",
+  "hero.subtitle":
+    "Combining real-time AI video analytics, top NIST-ranked facial biometrics, Visual LLM, Digital Twin, and next-gen VMS across North & South America, Europe, MENA, Asia, and Africa.",
   "hero.request": "Request Enterprise Demo",
   "hero.explore": "Explore Solutions",
   "hero.demo": "PLATFORM DEMONSTRATION",
@@ -43,7 +44,8 @@ export const en = {
 
   "solution.uvp.label": "Unified Platform",
   "solution.uvp.heading": "Unified Visual Platform",
-  "solution.uvp.desc": "All-in-one visual intelligence uniting Next-Gen VMS, real-time AI analytics, Visual LLM, Digital Twin, and PSIM/SCADA.",
+  "solution.uvp.desc":
+    "All-in-one visual intelligence uniting Next-Gen VMS, real-time AI analytics, Visual LLM, Digital Twin, and PSIM/SCADA.",
   "solution.uvp.item1": "Multi-camera monitoring & synchronized VMS playback",
   "solution.uvp.item2": "Real-time AI analytics, watchlists & LPR/ANPR",
   "solution.uvp.item3": "Visual LLM natural-language footage search",
@@ -51,7 +53,8 @@ export const en = {
   "solution.uvp.item5": "PSIM / SCADA cross-system automation",
   "solution.city.label": "Safe City",
   "solution.city.heading": "Safe City & Public Safety",
-  "solution.city.desc": "Real-time facial recognition, multi-script LPR/ANPR, and behavioral safety analytics for municipalities and critical sites.",
+  "solution.city.desc":
+    "Real-time facial recognition, multi-script LPR/ANPR, and behavioral safety analytics for municipalities and critical sites.",
   "solution.city.item1": "Real-time watchlist matching & cross-camera Re-ID",
   "solution.city.item2": "Multi-script LPR/ANPR & vehicle classification",
   "solution.city.item3": "Safety alerts (Fight, Man-Down, Restricted Zone)",
@@ -59,7 +62,8 @@ export const en = {
   "solution.city.item5": "On-premise & edge GPU deployment",
   "solution.bank.label": "Banking & eKYC",
   "solution.bank.heading": "Banking & eKYC",
-  "solution.bank.desc": "Secure digital onboarding with biometric liveness, 1:1/1:N face matching, and ID document verification.",
+  "solution.bank.desc":
+    "Secure digital onboarding with biometric liveness, 1:1/1:N face matching, and ID document verification.",
   "solution.bank.item1": "One-shot & active liveness detection",
   "solution.bank.item2": "1:1 face verification & 1:N identification",
   "solution.bank.item3": "Deepfake & spoofing defense",
@@ -67,7 +71,8 @@ export const en = {
   "solution.bank.item5": "Less than 1-second verification (< 1s)",
   "solution.retail.label": "Retail & Enterprise",
   "solution.retail.heading": "Retail & Enterprise",
-  "solution.retail.desc": "Real-time AI video analytics for footfall, thermal heatmaps, queue monitoring, demographics and workplace safety.",
+  "solution.retail.desc":
+    "Real-time AI video analytics for footfall, thermal heatmaps, queue monitoring, demographics and workplace safety.",
   "solution.retail.item1": "Heatmaps & dwell time",
   "solution.retail.item2": "People counting & peak-hour forecasting",
   "solution.retail.item3": "Queue monitoring & alerts",
@@ -75,7 +80,8 @@ export const en = {
   "solution.retail.item5": "Multi-site retail & safety intelligence",
   "solution.traffic.label": "Traffic Control",
   "solution.traffic.heading": "Traffic Control & ITS Analytics",
-  "solution.traffic.desc": "Automated road safety enforcement, multi-script LPR/ANPR, vehicle classification, and real-time congestion intelligence.",
+  "solution.traffic.desc":
+    "Automated road safety enforcement, multi-script LPR/ANPR, vehicle classification, and real-time congestion intelligence.",
   "solution.traffic.item1": "Speeding & high-speed violation detection",
   "solution.traffic.item2": "Wrong-way driving & lane violation alerts",
   "solution.traffic.item3": "Illegal parking & stopped vehicle monitoring",
@@ -89,13 +95,17 @@ export const en = {
   "cta.nist": "NIST FRTE Top-Ranked Accuracy",
 
   "technology.ingestion.title": "Universal Video & Camera Ingestion",
-  "technology.ingestion.text": "Seamless integration with existing IP cameras, RTSP/ONVIF streams, and enterprise VMS platforms.",
+  "technology.ingestion.text":
+    "Seamless integration with existing IP cameras, RTSP/ONVIF streams, and enterprise VMS platforms.",
   "technology.deployment.title": "Flexible Deployment (On-Prem & Cloud)",
-  "technology.deployment.text": "Run on local GPU servers, edge appliances, or private cloud environments with full data sovereignty.",
+  "technology.deployment.text":
+    "Run on local GPU servers, edge appliances, or private cloud environments with full data sovereignty.",
   "technology.developer.title": "Developer-Ready APIs & Mobile SDK",
-  "technology.developer.text": "REST/gRPC APIs, webhooks, and native Android/iOS biometric SDKs for fast integration into banking and enterprise apps.",
+  "technology.developer.text":
+    "REST/gRPC APIs, webhooks, and native Android/iOS biometric SDKs for fast integration into banking and enterprise apps.",
   "technology.security.title": "Enterprise Security & Scalability",
-  "technology.security.text": "GDPR-aligned architecture with role-based access control, encrypted biometric templates, and horizontal scaling from single-site to city-wide deployments.",
+  "technology.security.text":
+    "GDPR-aligned architecture with role-based access control, encrypted biometric templates, and horizontal scaling from single-site to city-wide deployments.",
 
   "industry.cities": "Safe Cities & Municipalities",
   "industry.banking": "Banking & FinTech",
@@ -109,13 +119,17 @@ export const en = {
   "industry.infrastructure": "Critical Infrastructure",
 
   "useCase.safety.title": "Public Safety, VMS & Incident Detection",
-  "useCase.safety.text": "Centralized VMS monitoring with real-time facial recognition, VIP/watchlist alerts, fight & aggression detection, falling person (man-down) alerts, and cross-camera re-identification.",
+  "useCase.safety.text":
+    "Centralized VMS monitoring with real-time facial recognition, VIP/watchlist alerts, fight & aggression detection, falling person (man-down) alerts, and cross-camera re-identification.",
   "useCase.traffic.title": "Intelligent Traffic & LPR/ANPR Analytics",
-  "useCase.traffic.text": "Multi-script license plate recognition (Latin, Arabic, Cyrillic, Asian), vehicle make/model/color classification, speed/lane analytics, and automated access control.",
+  "useCase.traffic.text":
+    "Multi-script license plate recognition (Latin, Arabic, Cyrillic, Asian), vehicle make/model/color classification, speed/lane analytics, and automated access control.",
   "useCase.ekyc.title": "Digital Onboarding, eKYC & Deepfake Defense",
-  "useCase.ekyc.text": "Passive/active liveness, 1:1 & 1:N face matching in under 1 second, document OCR, and anti-spoofing defense against deepfakes and replay attacks.",
+  "useCase.ekyc.text":
+    "Passive/active liveness, 1:1 & 1:N face matching in under 1 second, document OCR, and anti-spoofing defense against deepfakes and replay attacks.",
   "useCase.retail.title": "Retail, Industrial HSE & Space Analytics",
-  "useCase.retail.text": "Footfall counting, queue monitoring, thermal heatmaps, peak-hour forecasting, anonymous gender/age demographics, and workplace policy enforcement (mobile phone & safety compliance).",
+  "useCase.retail.text":
+    "Footfall counting, queue monitoring, thermal heatmaps, peak-hour forecasting, anonymous gender/age demographics, and workplace policy enforcement (mobile phone & safety compliance).",
 
   "form.aria": "Enterprise demo request",
   "form.fullName": "Full Name",
@@ -141,7 +155,8 @@ export const en = {
   "form.toastTitle": "Demo request received",
   "form.toastBody": "Your request has been logged for our enterprise solutions team.",
   "form.doneTitle": "Demo request received",
-  "form.doneBody": "Thank you. Our enterprise solutions team has logged your request and will reach out within 24 hours.",
+  "form.doneBody":
+    "Thank you. Our enterprise solutions team has logged your request and will reach out within 24 hours.",
   "form.urgent": "Send urgent email to",
   "form.another": "Submit another request",
 
@@ -152,13 +167,17 @@ export const en = {
 
   "face.kicker": "BIOMETRIC ENGINE · INTERACTIVE SANDBOX",
   "face.title": "Test Astelytics Face Recognition live.",
-  "face.subtitle": "Upload a portrait or use your camera to evaluate real-time detection, 1:1/1:N matching, liveness, and facial attributes.",
+  "face.subtitle":
+    "Upload a portrait or use your camera to evaluate real-time detection, 1:1/1:N matching, liveness, and facial attributes.",
   "face.subtitle.detection": "Upload a portrait, crowd scene, or use your camera to detect faces in real time.",
   "face.subtitle.verification": "Compare two photos (1:1) — such as a selfie against a passport — to verify identity.",
   "face.subtitle.recognition": "Upload a reference portrait and start your webcam to run live real-time recognition.",
-  "face.subtitle.search": "Upload a query face or use your camera to search for 1:N matches across the gallery database.",
-  "face.subtitle.liveness": "Use your webcam to run passive liveness detection and test against photo or screen spoofing.",
-  "face.subtitle.attributes": "Upload a portrait or use your camera to analyze age, gender, emotions, and facial attributes.",
+  "face.subtitle.search":
+    "Upload a query face or use your camera to search for 1:N matches across the gallery database.",
+  "face.subtitle.liveness":
+    "Use your webcam to run passive liveness detection and test against photo or screen spoofing.",
+  "face.subtitle.attributes":
+    "Upload a portrait or use your camera to analyze age, gender, emotions, and facial attributes.",
   "face.subtitle.dashboard": "Review live session metrics, recognition history, and API performance logs.",
   "face.subtitle.mobile": "Explore on-device biometric verification, eKYC onboarding, and active liveness on Android.",
   "face.api": "API SANDBOX READY",
@@ -168,12 +187,15 @@ export const en = {
 
   "mobile.kicker": "MOBILE BIOMETRICS SDK",
   "mobile.title": "Astelytics Mobile SDK Demo",
-  "mobile.subtitle": "Experience enterprise facial recognition, 1:1/1:N matching, and passive liveness detection directly on your Android smartphone.",
+  "mobile.subtitle":
+    "Experience enterprise facial recognition, 1:1/1:N matching, and passive liveness detection directly on your Android smartphone.",
   "mobile.scenariosAria": "Mobile SDK demonstration scenarios",
   "mobile.testLabel": "WHAT YOU CAN TEST",
-  "mobile.included": "Also included: SDK Lab for direct testing of face detection, verification (1:1), recognition (1:N), facial attributes, and liveness detection.",
+  "mobile.included":
+    "Also included: SDK Lab for direct testing of face detection, verification (1:1), recognition (1:N), facial attributes, and liveness detection.",
   "mobile.bank.title": "Banking — Secure Biometric Experience",
-  "mobile.bank.subtitle": "Discover how face recognition can support banking registration, identity verification, and secure transaction authorization.",
+  "mobile.bank.subtitle":
+    "Discover how face recognition can support banking registration, identity verification, and secure transaction authorization.",
   "mobile.bank.registration.title": "Customer Registration",
   "mobile.bank.registration.text": "Demonstrate a banking onboarding process with ID document and selfie capture.",
   "mobile.bank.verification.title": "Face Verification (1:1)",
@@ -183,7 +205,8 @@ export const en = {
   "mobile.bank.transaction.title": "Transaction Approval",
   "mobile.bank.transaction.text": "Test approval of a demonstration bank transfer through biometric authentication.",
   "mobile.government.title": "e-Government — Digital Identity Verification",
-  "mobile.government.subtitle": "Experience how biometric identification can simplify access to government portals and support secure digital public services.",
+  "mobile.government.subtitle":
+    "Experience how biometric identification can simplify access to government portals and support secure digital public services.",
   "mobile.government.identification.title": "Citizen Identification (1:N)",
   "mobile.government.identification.text": "Identify a citizen against an enrolled demonstration database.",
   "mobile.government.login.title": "Biometric Login",
@@ -193,15 +216,19 @@ export const en = {
   "mobile.government.approval.title": "Application Approval",
   "mobile.government.approval.text": "Verify identity in a demonstration government service approval workflow.",
   "mobile.investigation.title": "Law Enforcement — Intelligent Investigation Tools",
-  "mobile.investigation.subtitle": "Explore biometric investigation capabilities through controlled law enforcement demonstration scenarios powered by Astelytics face recognition technology.",
+  "mobile.investigation.subtitle":
+    "Explore biometric investigation capabilities through controlled law enforcement demonstration scenarios powered by Astelytics face recognition technology.",
   "mobile.investigation.wanted.title": "Live Wanted List",
-  "mobile.investigation.wanted.text": "Use the smartphone camera to compare a face against an enrolled demonstration wanted list using 1:N face recognition.",
+  "mobile.investigation.wanted.text":
+    "Use the smartphone camera to compare a face against an enrolled demonstration wanted list using 1:N face recognition.",
   "mobile.investigation.history.title": "Historical Face Search",
   "mobile.investigation.history.text": "Explore demonstration historical camera sightings displayed on a route map.",
   "mobile.investigation.attributes.title": "Attribute-Based Search",
-  "mobile.investigation.attributes.text": "Filter enrolled face records using SDK-estimated attributes such as age, perceived gender, facial hair, glasses, hair characteristics, and headwear.",
-  "mobile.tryTitle": "Try Astelytics ID v1.1.0 on Android",
-  "mobile.tryText": "Download the Astelytics Mobile Demo application and experience biometric recognition directly on your Android smartphone.",
+  "mobile.investigation.attributes.text":
+    "Filter enrolled face records using SDK-estimated attributes such as age, perceived gender, facial hair, glasses, hair characteristics, and headwear.",
+  "mobile.tryTitle": "Try Astelytics ID v1.2.0 on Android",
+  "mobile.tryText":
+    "Download the Astelytics Mobile Demo application and experience biometric recognition directly on your Android smartphone.",
   "mobile.android": "Android 8.0 or newer",
   "mobile.release": "Direct Release (APK)",
   "mobile.onDevice": "On-device biometric processing",
@@ -211,28 +238,41 @@ export const en = {
   "privacy.back": "Back to Astelytics",
   "privacy.title": "Privacy Policy & GDPR Notice",
   "privacy.updated": "Astelytics LLC · Tbilisi, Georgia · Updated 21 November 2026",
-  "privacy.intro": "This notice explains the current demonstration website. Enterprise privacy obligations depend on the deployment, processing purpose and applicable law; this notice is not a certification of legal compliance.",
+  "privacy.intro":
+    "This notice explains the current demonstration website. Enterprise privacy obligations depend on the deployment, processing purpose and applicable law; this notice is not a certification of legal compliance.",
   "privacy.1.title": "1. Web portraits and biometric evaluation",
-  "privacy.1.text1": "The unconnected Web UI Demo runs illustrative checks locally, not actual biometric inference. Portraits, captured webcam frames and results remain in browser memory until you remove them or leave the page. They are not written to persistent browser storage or the application's database, enrolled in a gallery, or used by this web demo for model training. Webcam streams stop on capture, close or leaving the workspace.",
-  "privacy.1.text2": "If an external face service is connected, selecting Run Analysis sends your selected portrait through our HTTPS server proxy to that service. The proxy uses Cache-Control: no-store and does not intentionally persist or log image payloads. Images and results remain visible in the workspace until cleared; they are not immediately discarded after a check. A connected provider receives those images, so its identity, processing location, retention and training terms must be confirmed before real personal data is used. We cannot promise zero retention by a service that has not yet been configured.",
+  "privacy.1.text1":
+    "The unconnected Web UI Demo runs illustrative checks locally, not actual biometric inference. Portraits, captured webcam frames and results remain in browser memory until you remove them or leave the page. They are not written to persistent browser storage or the application's database, enrolled in a gallery, or used by this web demo for model training. Webcam streams stop on capture, close or leaving the workspace.",
+  "privacy.1.text2":
+    "If an external face service is connected, selecting Run Analysis sends your selected portrait through our HTTPS server proxy to that service. The proxy uses Cache-Control: no-store and does not intentionally persist or log image payloads. Images and results remain visible in the workspace until cleared; they are not immediately discarded after a check. A connected provider receives those images, so its identity, processing location, retention and training terms must be confirmed before real personal data is used. We cannot promise zero retention by a service that has not yet been configured.",
   "privacy.2.title": "2. Mobile SDK and enterprise data sovereignty",
-  "privacy.2.text1": "The Android SDK is presented for on-device biometric evaluation. This website does not receive portraits from the APK. The application's own permissions, network behavior and retention must be reviewed with its released version; this website alone does not establish those practices. The APK download is hosted on GitHub, which receives download requests under its own privacy terms.",
-  "privacy.2.text2": "On-premise, private-cloud and air-gapped enterprise deployment options support client control of video streams and biometric templates. Architecture can support EU GDPR principles of lawfulness, data minimization, purpose limitation and storage limitation, and regional frameworks such as applicable MENA PDPL laws. Compliance requires deployment-specific legal bases, safeguards, contracts and retention decisions; biometric processing may require additional protections.",
+  "privacy.2.text1":
+    "The Android SDK is presented for on-device biometric evaluation. This website does not receive portraits from the APK. The application's own permissions, network behavior and retention must be reviewed with its released version; this website alone does not establish those practices. The APK download is hosted on GitHub, which receives download requests under its own privacy terms.",
+  "privacy.2.text2":
+    "On-premise, private-cloud and air-gapped enterprise deployment options support client control of video streams and biometric templates. Architecture can support EU GDPR principles of lawfulness, data minimization, purpose limitation and storage limitation, and regional frameworks such as applicable MENA PDPL laws. Compliance requires deployment-specific legal bases, safeguards, contracts and retention decisions; biometric processing may require additional protections.",
   "privacy.3.title": "3. Contact inquiries and consent",
-  "privacy.3.text1": "Astelytics LLC, Tbilisi, Georgia is the controller for inquiry details: full name, email, company, region and optional message. When you consent and submit, we save your inquiry and a dated consent record to respond to your B2B request. Inquiry data is not sold or used for unrelated marketing. Our managed hosting provider, Lovable Cloud, processes and stores it on our behalf; sending an urgent email also involves your email provider and ours.",
-  "privacy.3.text2": "We retain inquiries only as necessary to handle the request and applicable legal obligations. Contact info@astelytics.com to request access, correction, erasure, restriction or portability where applicable, object to processing, or withdraw consent. Withdrawal does not affect prior lawful processing. You may complain to the relevant supervisory authority. Avoid sending sensitive biometric information in the inquiry message.",
+  "privacy.3.text1":
+    "Astelytics LLC, Tbilisi, Georgia is the controller for inquiry details: full name, email, company, region and optional message. When you consent and submit, we save your inquiry and a dated consent record to respond to your B2B request. Inquiry data is not sold or used for unrelated marketing. Our managed hosting provider, Lovable Cloud, processes and stores it on our behalf; sending an urgent email also involves your email provider and ours.",
+  "privacy.3.text2":
+    "We retain inquiries only as necessary to handle the request and applicable legal obligations. Contact info@astelytics.com to request access, correction, erasure, restriction or portability where applicable, object to processing, or withdraw consent. Withdrawal does not affect prior lawful processing. You may complain to the relevant supervisory authority. Avoid sending sensitive biometric information in the inquiry message.",
   "privacy.4.title": "4. Security and anti-abuse",
-  "privacy.4.text1": "Published requests use HTTPS. We validate inputs, use hidden spam traps and a minimum completion-time check, and apply best-effort per-server throttles to the contact form (three submissions per network address per ten minutes) and face proxy. Temporary counters can reset and are not shared across servers. Where optional Cloudflare Turnstile is configured, it receives a verification token, network address and browser/device signals to assess abuse under Cloudflare's privacy policy. Without it, no Turnstile script is loaded. Anti-abuse network identifiers are used for verification and temporary in-memory counters, and are not saved with the inquiry. No safeguard is an absolute security guarantee.",
+  "privacy.4.text1":
+    "Published requests use HTTPS. We validate inputs, use hidden spam traps and a minimum completion-time check, and apply best-effort per-server throttles to the contact form (three submissions per network address per ten minutes) and face proxy. Temporary counters can reset and are not shared across servers. Where optional Cloudflare Turnstile is configured, it receives a verification token, network address and browser/device signals to assess abuse under Cloudflare's privacy policy. Without it, no Turnstile script is loaded. Anti-abuse network identifiers are used for verification and temporary in-memory counters, and are not saved with the inquiry. No safeguard is an absolute security guarantee.",
   "privacy.5.title": "5. Visitor analytics",
-  "privacy.5.text1": "On the published website, page visits, time on page, page speed and errors are recorded for every visitor. Clicks on buttons and links are also recorded. There is no consent banner on this site. Lovable's analytics uses no cookies, stores nothing on your device, does not keep IP addresses and does not identify visitors.",
-  "privacy.5.text2": "It records pages visited, where visitors came from, country, browser, operating system and device type, time spent, page loading speed, errors, and button and link clicks. Detailed data is retained for 90 days and daily summaries for one year. Lovable collects this data for us. Lovable's privacy policy explains how it handles it.",
+  "privacy.5.text1":
+    "On the published website, page visits, time on page, page speed and errors are recorded for every visitor. Clicks on buttons and links are also recorded. There is no consent banner on this site. Lovable's analytics uses no cookies, stores nothing on your device, does not keep IP addresses and does not identify visitors.",
+  "privacy.5.text2":
+    "It records pages visited, where visitors came from, country, browser, operating system and device type, time spent, page loading speed, errors, and button and link clicks. Detailed data is retained for 90 days and daily summaries for one year. Lovable collects this data for us. Lovable's privacy policy explains how it handles it.",
   "privacy.6.title": "6. Other website services and storage",
-  "privacy.6.text1": "Google Fonts serves our typefaces, and our media delivery service receives requests for recorded demonstration footage and assets. These services receive network requests, including the address needed to deliver content, and may process technical request information under their own terms. Fonts and media may be cached by your browser; this is separate from portrait processing. The public demos do not require sign-in. Where a managed authenticated session is established, the authentication client may store session tokens in browser storage; these are not biometric templates.",
-  "privacy.6.text2": "Do not use the demonstrations to identify people or make real access, safety or enforcement decisions. For privacy questions or deployment-specific data-processing terms, contact info@astelytics.com.",
+  "privacy.6.text1":
+    "Google Fonts serves our typefaces, and our media delivery service receives requests for recorded demonstration footage and assets. These services receive network requests, including the address needed to deliver content, and may process technical request information under their own terms. Fonts and media may be cached by your browser; this is separate from portrait processing. The public demos do not require sign-in. Where a managed authenticated session is established, the authentication client may store session tokens in browser storage; these are not biometric templates.",
+  "privacy.6.text2":
+    "Do not use the demonstrations to identify people or make real access, safety or enforcement decisions. For privacy questions or deployment-specific data-processing terms, contact info@astelytics.com.",
 
   "nist.kicker": "INDEPENDENT EVALUATION · NIST FRTE",
   "nist.title": "NIST FRTE Benchmark Performance",
-  "nist.subtitle": "Reported evaluation results across 1:N large-scale identification (1.6M gallery) and high-security 1:1 verification tracks.",
+  "nist.subtitle":
+    "Reported evaluation results across 1:N large-scale identification (1.6M gallery) and high-security 1:1 verification tracks.",
   "nist.modalSubtitle": "Reported 1:N identification and high-security 1:1 verification results.",
   "nist.pending": "Owner-supplied figures · NIST report date and algorithm submission ID pending verification.",
   "nist.identification": "1:N Identification",
@@ -243,7 +283,8 @@ export const en = {
   "nist.track": "Evaluation track",
   "nist.gallery": "Gallery",
   "nist.oneInMillion": "(1 in 1M)",
-  "nist.note": "NIST does not publish a single universal vendor ranking; results reflect specific FRTE evaluation scenarios, datasets, and operating thresholds.",
+  "nist.note":
+    "NIST does not publish a single universal vendor ranking; results reflect specific FRTE evaluation scenarios, datasets, and operating thresholds.",
   "contact.headquarters": "Headquarters",
   "contact.sales": "General & Sales",
   "contact.support": "Technical Support",
@@ -326,54 +367,80 @@ export const en = {
   "industry.modal.deployment": "Deployment & architecture",
   "industry.modal.illustrative": "Illustrative visualization",
   "industry.modal.demoMessage": "We would like a demo of Astelytics for {industry}.",
-  "industry.cities.overview": "Unify thousands of city cameras into one command picture, so operators find people, vehicles and incidents in seconds instead of hours.",
-  "industry.cities.deploy": "Astelytics VMS and analytics run in a municipal data center or sovereign cloud, with GIS-linked control rooms and edge processing at district level.",
-  "industry.banking.overview": "Onboard customers remotely with biometric identity checks that stop spoofing, deepfakes and duplicate fraud accounts.",
-  "industry.banking.deploy": "Delivered as Astelytics APIs and mobile SDK inside the bank's own perimeter, with encrypted templates and full audit logging.",
-  "industry.telecom.overview": "Register SIMs and digital accounts with document and face verification that blocks synthetic and repeated identities.",
-  "industry.telecom.deploy": "Astelytics SDK runs on agent devices with offline matching, synchronizing to an on-premise verification core when connected.",
-  "industry.retail.overview": "Turn store cameras into anonymous footfall, queue and dwell insights that improve staffing, layout and loss prevention.",
-  "industry.retail.deploy": "Edge analytics in each store send aggregated, anonymized metrics to a central Astelytics dashboard; no raw video leaves the site.",
-  "industry.airports.overview": "Speed passengers through checkpoints with biometric boarding while protecting terminals, aprons and gates around the clock.",
-  "industry.airports.deploy": "Multi-terminal Astelytics VMS with redundant recording servers and automatic failover integrates with existing access control.",
-  "industry.border.overview": "Match travelers to their documents and watchlists at high throughput, while reading plates and containers at every crossing.",
-  "industry.border.deploy": "Fully air-gapped Astelytics deployment on national infrastructure, with no external connectivity required for matching.",
-  "industry.energy.overview": "Detect fire, smoke, leaks and unsafe behavior early across remote, hazardous sites visualized in a 3D digital twin.",
-  "industry.energy.deploy": "Ruggedized edge nodes process video on site and stream alerts and telemetry to a central Astelytics operations center.",
-  "industry.manufacturing.overview": "Keep workers safe around machinery and vehicles while measuring attendance and material flow across the plant.",
-  "industry.manufacturing.deploy": "On-premise Astelytics servers connect to existing plant cameras and can trigger alarms or signals through standard integrations.",
-  "industry.hospitality.overview": "Offer guests and tenants touchless access while understanding occupancy and service levels in every building.",
-  "industry.hospitality.deploy": "Astelytics connects to turnstiles, elevators and parking barriers, with a cloud or on-site management console per portfolio.",
-  "industry.infrastructure.overview": "Protect perimeters, access points and logistics hubs with layered detection and tamper-proof evidence trails.",
-  "industry.infrastructure.deploy": "Redundant Astelytics architecture with edge recording recovery and encrypted, exportable audit trails for investigations.",
+  "industry.cities.overview":
+    "Unify thousands of city cameras into one command picture, so operators find people, vehicles and incidents in seconds instead of hours.",
+  "industry.cities.deploy":
+    "Astelytics VMS and analytics run in a municipal data center or sovereign cloud, with GIS-linked control rooms and edge processing at district level.",
+  "industry.banking.overview":
+    "Onboard customers remotely with biometric identity checks that stop spoofing, deepfakes and duplicate fraud accounts.",
+  "industry.banking.deploy":
+    "Delivered as Astelytics APIs and mobile SDK inside the bank's own perimeter, with encrypted templates and full audit logging.",
+  "industry.telecom.overview":
+    "Register SIMs and digital accounts with document and face verification that blocks synthetic and repeated identities.",
+  "industry.telecom.deploy":
+    "Astelytics SDK runs on agent devices with offline matching, synchronizing to an on-premise verification core when connected.",
+  "industry.retail.overview":
+    "Turn store cameras into anonymous footfall, queue and dwell insights that improve staffing, layout and loss prevention.",
+  "industry.retail.deploy":
+    "Edge analytics in each store send aggregated, anonymized metrics to a central Astelytics dashboard; no raw video leaves the site.",
+  "industry.airports.overview":
+    "Speed passengers through checkpoints with biometric boarding while protecting terminals, aprons and gates around the clock.",
+  "industry.airports.deploy":
+    "Multi-terminal Astelytics VMS with redundant recording servers and automatic failover integrates with existing access control.",
+  "industry.border.overview":
+    "Match travelers to their documents and watchlists at high throughput, while reading plates and containers at every crossing.",
+  "industry.border.deploy":
+    "Fully air-gapped Astelytics deployment on national infrastructure, with no external connectivity required for matching.",
+  "industry.energy.overview":
+    "Detect fire, smoke, leaks and unsafe behavior early across remote, hazardous sites visualized in a 3D digital twin.",
+  "industry.energy.deploy":
+    "Ruggedized edge nodes process video on site and stream alerts and telemetry to a central Astelytics operations center.",
+  "industry.manufacturing.overview":
+    "Keep workers safe around machinery and vehicles while measuring attendance and material flow across the plant.",
+  "industry.manufacturing.deploy":
+    "On-premise Astelytics servers connect to existing plant cameras and can trigger alarms or signals through standard integrations.",
+  "industry.hospitality.overview":
+    "Offer guests and tenants touchless access while understanding occupancy and service levels in every building.",
+  "industry.hospitality.deploy":
+    "Astelytics connects to turnstiles, elevators and parking barriers, with a cloud or on-site management console per portfolio.",
+  "industry.infrastructure.overview":
+    "Protect perimeters, access points and logistics hubs with layered detection and tamper-proof evidence trails.",
+  "industry.infrastructure.deploy":
+    "Redundant Astelytics architecture with edge recording recovery and encrypted, exportable audit trails for investigations.",
 
   "technology.pillar.vms.title": "Scalable VMS & High Availability",
-  "technology.pillar.vms.text": "Manage unlimited cameras and servers from one interface with automatic failover, camera SD-card recovery after outages, and offline deployment for closed networks.",
+  "technology.pillar.vms.text":
+    "Manage unlimited cameras and servers from one interface with automatic failover, camera SD-card recovery after outages, and offline deployment for closed networks.",
   "technology.pillar.vms.tag1": "On-Premise & Hybrid",
   "technology.pillar.vms.tag2": "Auto Failover",
   "technology.pillar.vms.tag3": "Air-Gapped Ready",
   "technology.pillar.streams.title": "Universal Camera & Stream Support",
-  "technology.pillar.streams.text": "Connects to virtually any IP camera or NVR with multi-GPU decoding and ultra-low-latency live viewing directly in web, desktop, and mobile apps.",
+  "technology.pillar.streams.text":
+    "Connects to virtually any IP camera or NVR with multi-GPU decoding and ultra-low-latency live viewing directly in web, desktop, and mobile apps.",
   "technology.pillar.streams.tag1": "ONVIF & RTSP",
   "technology.pillar.streams.tag2": "H.264 / H.265 / AV1",
   "technology.pillar.streams.tag3": "WebRTC",
   "technology.pillar.ai.title": "On-Premise AI & Visual Search",
-  "technology.pillar.ai.text": "Built-in local AI assistant lets teams create custom detection rules and search video archives using plain language—completely offline, with support for custom AI models.",
+  "technology.pillar.ai.text":
+    "Built-in local AI assistant lets teams create custom detection rules and search video archives using plain language—completely offline, with support for custom AI models.",
   "technology.pillar.ai.tag1": "Local AI Assistant",
   "technology.pillar.ai.tag2": "Custom Models",
   "technology.pillar.ai.tag3": "Forensic Search",
   "technology.pillar.biometrics.title": "Biometrics & Cross-Platform SDKs",
-  "technology.pillar.biometrics.text": "High-scale 1:1 & 1:N facial recognition, passive and active liveness detection, server-side Linux SDK with offline licensing, and native iOS/Android Mobile SDKs.",
+  "technology.pillar.biometrics.text":
+    "High-scale 1:1 & 1:N facial recognition, passive and active liveness detection, server-side Linux SDK with offline licensing, and native iOS/Android Mobile SDKs.",
   "technology.pillar.biometrics.tag1": "1:1 & 1:N Recognition",
   "technology.pillar.biometrics.tag2": "Liveness Detection",
   "technology.pillar.biometrics.tag3": "Linux & Mobile SDK",
   "technology.pillar.automation.title": "No-Code Automation & Integrations",
-  "technology.pillar.automation.text": "Visual drag-and-drop workflow builder to trigger alerts, verify events with AI, and connect seamlessly with access control, POS/ATM, intercoms, and third-party APIs.",
+  "technology.pillar.automation.text":
+    "Visual drag-and-drop workflow builder to trigger alerts, verify events with AI, and connect seamlessly with access control, POS/ATM, intercoms, and third-party APIs.",
   "technology.pillar.automation.tag1": "Visual Workflows",
   "technology.pillar.automation.tag2": "REST & Webhooks",
   "technology.pillar.automation.tag3": "Access Control & POS",
   "technology.pillar.security.title": "Enterprise Security & Compliance",
-  "technology.pillar.security.text": "Multi-tenant role-based access, directory login (LDAP) & 2FA, tamper-proof watermarked video exports, audit logs, and full EU GDPR & Cyber Resilience Act alignment.",
+  "technology.pillar.security.text":
+    "Multi-tenant role-based access, directory login (LDAP) & 2FA, tamper-proof watermarked video exports, audit logs, and full EU GDPR & Cyber Resilience Act alignment.",
   "technology.pillar.security.tag1": "RBAC & 2FA",
   "technology.pillar.security.tag2": "Tamper-Proof Export",
   "technology.pillar.security.tag3": "GDPR & EU CRA",
