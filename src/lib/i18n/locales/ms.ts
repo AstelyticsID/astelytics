@@ -226,7 +226,7 @@ export const ms: LocaleMessages = {
   "mobile.investigation.attributes.title": "Carian Berasaskan Atribut",
   "mobile.investigation.attributes.text":
     "Tapis rekod wajah berdaftar menggunakan atribut anggaran SDK seperti umur, jantina berdasarkan penampilan, bulu wajah, cermin mata, ciri rambut dan penutup kepala.",
-  "mobile.tryTitle": "Cuba Astelytics ID v1.1.0 pada Android",
+  "mobile.tryTitle": "Cuba Astelytics ID v1.2.0 pada Android",
   "mobile.tryText":
     "Muat turun aplikasi Demo Mudah Alih Astelytics dan alami pengecaman biometrik terus pada telefon pintar Android anda.",
   "mobile.android": "Android 8.0 atau lebih baharu",
