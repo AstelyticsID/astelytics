@@ -199,7 +199,7 @@ export const zh: LocaleMessages = {
   "mobile.investigation.attributes.title": "基于属性的检索",
   "mobile.investigation.attributes.text":
     "使用 SDK 估计的属性筛选已录入的人脸记录，如年龄、外观性别、面部毛发、眼镜、头发特征及头部穿戴物。",
-  "mobile.tryTitle": "在 Android 上体验 Astelytics ID v1.1.0",
+  "mobile.tryTitle": "在 Android 上体验 Astelytics ID v1.2.0",
   "mobile.tryText": "下载 Astelytics 移动演示应用，直接在您的 Android 智能手机上体验生物识别。",
   "mobile.android": "Android 8.0 或更高版本",
   "mobile.release": "直接发布版（APK）",
