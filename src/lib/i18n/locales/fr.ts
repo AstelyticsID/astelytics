@@ -498,8 +498,6 @@ export const fr: LocaleMessages = {
   "industry.infrastructure.banner.metric1": "DÉTECTION < 1s",
   "industry.infrastructure.banner.metric2": "DISPONIBILITÉ 99.9%",
   "android.subtitle":
-    "Scannez avec l'appareil photo de votre smartphone pour installer ou lancer la démo biométrique et eKYC sur l'appareil.",
-  "android.subtitle":
     "Scannez avec la caméra de votre smartphone pour lancer la démo biométrique et eKYC sur l'appareil.",
   "android.testHeading": "Ce que vous pouvez tester sur l'appareil :",
   "android.f1": "Détection anti-usurpation et vivacité en temps réel",
