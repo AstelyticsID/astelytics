@@ -214,7 +214,7 @@ export const ja: LocaleMessages = {
   "mobile.investigation.attributes.title": "属性による検索",
   "mobile.investigation.attributes.text":
     "年齢、外見上の性別、顔の毛、眼鏡、髪の特徴、帽子など、SDK が推定した属性で登録済みの顔記録を絞り込めます。",
-  "mobile.tryTitle": "Android で Astelytics ID v1.1.0 をお試しください",
+  "mobile.tryTitle": "Android で Astelytics ID v1.2.0 をお試しください",
   "mobile.tryText":
     "Astelytics モバイルデモアプリをダウンロードして、Android スマートフォンで生体認識を直接お試しください。",
   "mobile.android": "Android 8.0 以降",
