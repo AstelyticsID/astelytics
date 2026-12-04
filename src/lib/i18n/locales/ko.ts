@@ -210,7 +210,7 @@ export const ko: LocaleMessages = {
   "mobile.investigation.attributes.title": "속성 기반 검색",
   "mobile.investigation.attributes.text":
     "나이, 외관상 성별, 수염, 안경, 머리카락 특성, 모자 등 SDK가 추정한 속성으로 등록된 얼굴 기록을 필터링해 보세요.",
-  "mobile.tryTitle": "Android에서 Astelytics ID v1.1.0 체험하기",
+  "mobile.tryTitle": "Android에서 Astelytics ID v1.2.0 체험하기",
   "mobile.tryText":
     "Astelytics 모바일 데모 애플리케이션을 다운로드하여 Android 스마트폰에서 직접 생체 인식을 체험해 보세요.",
   "mobile.android": "Android 8.0 이상",
