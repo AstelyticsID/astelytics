@@ -226,7 +226,7 @@ export const tr: LocaleMessages = {
   "mobile.investigation.attributes.title": "Özelliklere Göre Arama",
   "mobile.investigation.attributes.text":
     "Kayıtlı yüzleri yaş, algılanan cinsiyet, sakal/bıyık, gözlük, saç özellikleri ve başlık gibi SDK tarafından tahmin edilen özelliklerle filtreleyin.",
-  "mobile.tryTitle": "Astelytics ID v1.1.0 Sürümünü Android’de Deneyin",
+  "mobile.tryTitle": "Astelytics ID v1.2.0 Sürümünü Android’de Deneyin",
   "mobile.tryText":
     "Astelytics Mobil Demo uygulamasını indirin ve biyometrik tanımayı doğrudan Android akıllı telefonunuzda deneyimleyin.",
   "mobile.android": "Android 8.0 veya üzeri",
