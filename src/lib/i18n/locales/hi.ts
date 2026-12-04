@@ -219,7 +219,7 @@ export const hi: LocaleMessages = {
   "mobile.investigation.attributes.title": "विशेषता-आधारित खोज",
   "mobile.investigation.attributes.text":
     "आयु, अनुमानित लिंग, चेहरे के बाल, चश्मा, बालों की विशेषताएँ और सिर के पहनावे जैसी एसडीके-अनुमानित विशेषताओं से पंजीकृत चेहरा रिकॉर्ड फ़िल्टर करें।",
-  "mobile.tryTitle": "Android पर Astelytics ID v1.1.0 आज़माएँ",
+  "mobile.tryTitle": "Android पर Astelytics ID v1.2.0 आज़माएँ",
   "mobile.tryText":
     "Astelytics मोबाइल डेमो ऐप डाउनलोड करें और अपने Android स्मार्टफ़ोन पर सीधे बायोमेट्रिक पहचान का अनुभव लें।",
   "mobile.android": "Android 8.0 या नया संस्करण",
