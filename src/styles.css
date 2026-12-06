@@ -214,6 +214,14 @@
     font-family: var(--font-sans);
   }
   html { scroll-behavior: smooth; }
+  /* Khmer stacks vowels and subscripts above/below the line; give it its own face and taller lines. */
+  html[lang="km"] body {
+    font-family: "Noto Sans Khmer", var(--font-sans);
+    line-height: 1.75;
+  }
+  html[lang="km"] :is(h1, h2, h3, h4) { line-height: 1.45; }
+  /* Letter-spacing splits Khmer clusters apart; keep it only for Latin HUD text. */
+  html[lang="km"] body *:not(.font-mono) { letter-spacing: normal; }
 }
 
 :root {
