@@ -220,9 +220,10 @@
     line-height: 1.75;
   }
   html[lang="km"] :is(h1, h2, h3, h4) { line-height: 1.45; }
-  /* Letter-spacing splits Khmer clusters apart; keep it only for Latin HUD text. */
-  html[lang="km"] body *:not(.font-mono) { letter-spacing: normal; }
 }
+
+/* Unlayered so it beats tracking utilities: letter-spacing splits Khmer clusters apart. */
+html[lang="km"] body * { letter-spacing: normal; }
 
 :root {
   --warning: oklch(0.473 0.137 46.201);
