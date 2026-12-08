@@ -27,4 +27,5 @@ export const THEME_LABELS: Record<Language, { light: string; dark: string }> = {
   ka: { light: "ნათელ რეჟიმზე გადართვა", dark: "მუქ რეჟიმზე გადართვა" },
   ms: { light: "Tukar ke mod cerah", dark: "Tukar ke mod gelap" },
   km: { light: "ប្តូរទៅរបៀបភ្លឺ", dark: "ប្តូរទៅរបៀបងងឹត" },
+  kbd: { light: "Нэху режимым хуэкӀуэн", dark: "Жэщ режимым хуэкӀуэн" },
 };
