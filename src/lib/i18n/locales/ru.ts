@@ -7,7 +7,7 @@ export const ru: LocaleMessages = {
   "nav.industries": "Отрасли",
   "nav.useCases": "Сценарии применения",
   "nav.contact": "Контакты",
-  "nav.faceDemo": "Онлайн-тест",
+  "nav.faceDemo": "Распознавание лиц",
   "nav.requestDemo": "Оставить заявку",
   "demo.web": "Веб-интерфейс",
   "demo.webDescription": "Интерактивная тестовая среда в браузере и REST API",
