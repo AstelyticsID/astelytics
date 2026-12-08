@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Add Kabardian-Circassian (`kbd`, `Адыгэбзэ`, LTR): complete English-key catalog, selector/provider registration, key/placeholder tests and browser verification
+- [x] Add Kabardian-Circassian (`kbd`, `Адыгэбзэ`, LTR): complete English-key catalog, selector/provider registration, key/placeholder tests and browser verification
 
 - [x] Add Khmer (`km`, `ខ្មែរ`, LTR): complete English-key catalog, selector/provider registration, scoped Noto Sans Khmer typography and key/placeholder tests
 

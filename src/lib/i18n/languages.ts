@@ -16,6 +16,7 @@ export const LANGUAGES = [
   { code: "ka", name: "ქართული", dir: "ltr" },
   { code: "ms", name: "Bahasa Melayu", dir: "ltr" },
   { code: "km", name: "ខ្មែរ", dir: "ltr" },
+  { code: "kbd", name: "Адыгэбзэ", dir: "ltr" },
 ] as const;
 
 export type Language = (typeof LANGUAGES)[number]["code"];

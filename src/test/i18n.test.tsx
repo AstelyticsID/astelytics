@@ -19,10 +19,11 @@ import { id } from "@/lib/i18n/locales/id";
 import { ka } from "@/lib/i18n/locales/ka";
 import { ms } from "@/lib/i18n/locales/ms";
 import { km } from "@/lib/i18n/locales/km";
+import { kbd } from "@/lib/i18n/locales/kbd";
 import { ARCHITECTURE_FLOW, TECHNOLOGY_PILLARS } from "@/lib/technology-content";
 import { INDUSTRY_BANNERS } from "@/lib/industry-banners";
 
-const catalogs: Record<string, Partial<Messages>> = { en, ar, es, fr, de, pt, ru, zh, ja, ko, tr, hi, it: italian, id, ka, ms, km };
+const catalogs: Record<string, Partial<Messages>> = { en, ar, es, fr, de, pt, ru, zh, ja, ko, tr, hi, it: italian, id, ka, ms, km, kbd };
 const keys = Object.keys(en) as MessageKey[];
 
 function Probe() {
@@ -33,14 +34,16 @@ function Probe() {
 describe("Native internationalization", () => {
   beforeEach(() => { window.localStorage.clear(); document.documentElement.dir = "ltr"; document.documentElement.lang = "en"; });
 
-  it("provides exactly the 17 requested languages with Arabic as the only RTL locale", () => {
-    expect(LANGUAGES.map(language => language.code)).toEqual(["en", "ar", "es", "fr", "de", "pt", "ru", "zh", "ja", "ko", "tr", "hi", "it", "id", "ka", "ms", "km"]);
+  it("provides exactly the 18 requested languages with Arabic as the only RTL locale", () => {
+    expect(LANGUAGES.map(language => language.code)).toEqual(["en", "ar", "es", "fr", "de", "pt", "ru", "zh", "ja", "ko", "tr", "hi", "it", "id", "ka", "ms", "km", "kbd"]);
     expect(LANGUAGES.filter(language => languageDirection(language.code) === "rtl").map(language => language.code)).toEqual(["ar"]);
     expect(isLanguage("ka")).toBe(true);
     expect(isLanguage("ms")).toBe(true);
     expect(languageDirection("ms")).toBe("ltr");
     expect(LANGUAGES.find(language => language.code === "km")?.name).toBe("ខ្មែរ");
     expect(languageDirection("km")).toBe("ltr");
+    expect(LANGUAGES.find(language => language.code === "kbd")?.name).toBe("Адыгэбзэ");
+    expect(languageDirection("kbd")).toBe("ltr");
     expect(isLanguage("xx")).toBe(false);
   });
 
@@ -48,6 +51,7 @@ describe("Native internationalization", () => {
     for (const key of keys) {
       const placeholders = (text: string) => (text.match(/\{\w+\}/g) ?? []).sort();
       expect(placeholders(km[key]), key).toEqual(placeholders(en[key]));
+      expect(placeholders(kbd[key]), `kbd:${key}`).toEqual(placeholders(en[key]));
     }
   });
 

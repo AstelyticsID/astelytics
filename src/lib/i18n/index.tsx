@@ -16,9 +16,10 @@ import { id } from "./locales/id";
 import { ka } from "./locales/ka";
 import { ms } from "./locales/ms";
 import { km } from "./locales/km";
+import { kbd } from "./locales/kbd";
 import { DEFAULT_LANGUAGE, isLanguage, languageDirection, LANGUAGE_STORAGE_KEY, type Language } from "./languages";
 
-const catalogs: Record<Language, Partial<Messages>> = { en, ar, es, fr, de, pt, ru, zh, ja, ko, tr, hi, it, id, ka, ms, km };
+const catalogs: Record<Language, Partial<Messages>> = { en, ar, es, fr, de, pt, ru, zh, ja, ko, tr, hi, it, id, ka, ms, km, kbd };
 
 type I18nContextValue = {
   language: Language;
