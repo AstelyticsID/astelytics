@@ -47,29 +47,29 @@ export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
   head: () => ({
     meta: [
-      { title: "Astelytics — Unified Visual Intelligence Platform" },
+      { title: "Astelytics — Top NIST Biometrics, VMS & AI Analytics" },
       {
         name: "description",
         content:
-          "Enterprise AI video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, and Digital Twin—for on-premise & cloud.",
+          "Real-time video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, PSIM, and Digital Twin.",
       },
-      { property: "og:title", content: "Astelytics — Unified Visual Intelligence Platform" },
+      { property: "og:title", content: "Astelytics — Top NIST Biometrics, VMS & AI Analytics" },
       {
         property: "og:description",
         content:
-          "Enterprise AI video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, and Digital Twin—for on-premise & cloud.",
+          "Real-time video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, PSIM, and Digital Twin.",
       },
-      { property: "og:url", content: "https://astelytics-demo-beacon.lovable.app/" },
+      { property: "og:url", content: "https://astelytics.com/" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Astelytics — Unified Visual Intelligence Platform" },
+      { name: "twitter:title", content: "Astelytics — Top NIST Biometrics, VMS & AI Analytics" },
       {
         name: "twitter:description",
         content:
-          "Enterprise AI video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, and Digital Twin—for on-premise & cloud.",
+          "Real-time video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, PSIM, and Digital Twin.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://astelytics-demo-beacon.lovable.app/" }],
+    links: [{ rel: "canonical", href: "https://astelytics.com/" }],
   }),
   component: Index,
 });
