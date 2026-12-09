@@ -20,9 +20,6 @@ import { LanguageProvider } from "@/lib/i18n";
 import { ThemeProvider } from "@/components/theme-provider";
 import { sendChatMessage } from "@/lib/demo.functions";
 
-const FAVICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 90 292 315" width="512" height="512"><defs><linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="50%" stop-color="#00E5FF"/><stop offset="100%" stop-color="#2DD4BF"/></linearGradient><radialGradient id="lensGlass" cx="38%" cy="35%" r="65%"><stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.9"/><stop offset="28%" stop-color="#0284C7"/><stop offset="68%" stop-color="#0B1324"/><stop offset="100%" stop-color="#04070D"/></radialGradient><filter id="glow" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#glow)" stroke="url(#neonCyan)" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="236,112 276,112 360,378 314,378 295,318 217,318 198,378 152,378"/><polyline points="236,112 140,214 152,378"/><polyline points="276,112 372,214 360,378"/><line x1="140" y1="214" x2="210" y2="208"/><line x1="372" y1="214" x2="302" y2="208"/><line x1="140" y1="214" x2="198" y2="378"/><line x1="372" y1="214" x2="314" y2="378"/><line x1="236" y1="112" x2="276" y2="184"/><line x1="276" y1="112" x2="236" y2="184"/><line x1="217" y1="318" x2="295" y2="318"/><line x1="152" y1="378" x2="256" y2="308"/><line x1="360" y1="378" x2="256" y2="308"/></g><g filter="url(#glow)" fill="#38BDF8"><circle cx="236" cy="112" r="7.5"/><circle cx="276" cy="112" r="7.5"/><circle cx="140" cy="214" r="7"/><circle cx="372" cy="214" r="7"/><circle cx="152" cy="378" r="7.5"/><circle cx="198" cy="378" r="7"/><circle cx="314" cy="378" r="7"/><circle cx="360" cy="378" r="7.5"/><circle cx="217" cy="318" r="6.5"/><circle cx="295" cy="318" r="6.5"/></g><g transform="translate(256, 246)"><circle r="50" fill="#060A12" stroke="#38BDF8" stroke-width="4" filter="url(#glow)"/><circle r="41" fill="#0F172A" stroke="#7DD3FC" stroke-width="1.5"/><circle r="33" fill="url(#lensGlass)" stroke="#00E5FF" stroke-width="2"/><circle r="16" fill="#04070D" stroke="#38BDF8" stroke-width="1.2"/><circle cx="-11" cy="-11" r="6" fill="#E0F2FE" opacity="0.85"/><circle cx="10" cy="12" r="3" fill="#38BDF8" opacity="0.7"/></g></svg>`;
-const FAVICON_DATA_URL = `data:image/svg+xml;utf8,${encodeURIComponent(FAVICON_SVG)}`;
-
 const STARTER_QUESTIONS = [
   "What AI & VMS solutions do you offer?",
   "Do you support on-premise deployment?",
@@ -318,11 +315,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "icon",
         type: "image/svg+xml",
-        href: "https://lovable.dev/projects/95117637-19f1-4a18-97a3-8949160c30b4?view=files&file=favicon.svg",
+        href: "/favicon.svg",
       },
       {
         rel: "shortcut icon",
-        href: "https://lovable.dev/projects/95117637-19f1-4a18-97a3-8949160c30b4?view=files&file=favicon.svg",
+        href: "/favicon.svg",
       },
     ],
   }),
