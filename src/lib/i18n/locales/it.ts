@@ -19,10 +19,10 @@ export const it: LocaleMessages = {
   "footer.cra": "CRA e standard",
   "technology.craLink": "Vedi standard tecnici e conformità CRA UE",
   "footer.copyright": "© {year} Astelytics LLC. Tutti i diritti riservati. Società registrata a Tbilisi, Georgia.",
-  "hero.pill": "Piattaforma visiva unificata · Analisi con IA · Biometria · Digital Twin",
+  "hero.pill": "Biometria Top NIST · Videoanalisi con IA · PSIM · VMS · Digital Twin",
   "hero.title": "Piattaforma unificata di intelligenza visiva",
   "hero.subtitle":
-    "Analisi video con IA in tempo reale, biometria facciale ai vertici delle valutazioni NIST, Visual LLM, Digital Twin e VMS di nuova generazione per Nord e Sud America, Europa, Medio Oriente e Nord Africa, Asia e Africa.",
+    "Videoanalisi in tempo reale, riconoscimento facciale con rilevamento liveness e deepfake, lettura targhe (LPR) e Visual LLM per la sicurezza mission-critical e le operazioni aziendali in tutto il mondo.",
   "hero.request": "Richiedi una demo aziendale",
   "hero.explore": "Esplora le soluzioni",
   "hero.demo": "DIMOSTRAZIONE DELLA PIATTAFORMA",

@@ -19,10 +19,10 @@ export const ko: LocaleMessages = {
   "footer.cra": "CRA 및 표준",
   "technology.craLink": "전체 기술 표준 및 EU CRA 준수 보기",
   "footer.copyright": "© {year} Astelytics LLC. 모든 권리 보유. 조지아 트빌리시에 등록된 기업입니다.",
-  "hero.pill": "통합 시각 플랫폼 · AI 분석 · 생체 인식 · Digital Twin",
+  "hero.pill": "NIST 최상위 생체 인식 · AI 영상 분석 · PSIM · VMS · Digital Twin",
   "hero.title": "통합 시각 지능 플랫폼",
   "hero.subtitle":
-    "실시간 AI 영상 분석, NIST 평가 최상위권 얼굴 생체 인식, Visual LLM, Digital Twin, 차세대 VMS를 결합하여 북미와 남미, 유럽, 중동 및 북아프리카, 아시아, 아프리카 전역에 제공합니다.",
+    "전 세계 미션 크리티컬 보안과 기업 운영을 위해 실시간 영상 분석, 라이브니스 및 딥페이크 탐지 기능을 갖춘 얼굴 인식, 차량 번호판 인식(LPR), Visual LLM을 제공합니다.",
   "hero.request": "기업용 데모 요청",
   "hero.explore": "솔루션 살펴보기",
   "hero.demo": "플랫폼 시연",

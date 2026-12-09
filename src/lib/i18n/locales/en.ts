@@ -18,10 +18,10 @@ export const en = {
   "technology.craLink": "View full technical standards & EU CRA compliance",
   "footer.copyright": "© {year} Astelytics LLC. All rights reserved. Registered in Tbilisi, Georgia.",
 
-  "hero.pill": "Unified Visual Platform · AI Analytics · Biometrics · Digital Twin",
+  "hero.pill": "Top NIST Biometrics · AI Video Analytics · PSIM · VMS · Digital Twin",
   "hero.title": "Unified Visual Intelligence Platform",
   "hero.subtitle":
-    "Combining real-time AI video analytics, top NIST-ranked facial biometrics, Visual LLM, Digital Twin, and next-gen VMS across North & South America, Europe, MENA, Asia, and Africa.",
+    "Delivering real-time video analytics, facial recognition with liveness & deepfake detection, license plate recognition (LPR), and Visual LLM for mission-critical security and enterprise operations worldwide.",
   "hero.request": "Request Enterprise Demo",
   "hero.explore": "Explore Solutions",
   "hero.demo": "PLATFORM DEMONSTRATION",

@@ -19,10 +19,10 @@ export const zh: LocaleMessages = {
   "footer.cra": "CRA 与标准",
   "technology.craLink": "查看完整技术标准及欧盟 CRA 合规",
   "footer.copyright": "© {year} Astelytics LLC。保留所有权利。注册于格鲁吉亚第比利斯。",
-  "hero.pill": "统一视觉平台 · 人工智能分析 · 生物识别 · Digital Twin",
+  "hero.pill": "NIST 领先生物识别 · AI 视频分析 · PSIM · VMS · Digital Twin",
   "hero.title": "统一视觉智能平台",
   "hero.subtitle":
-    "融合实时人工智能视频分析、在 NIST 评测中表现领先的人脸生物识别、Visual LLM、Digital Twin 及新一代 VMS，服务覆盖北美、南美、欧洲、中东和北非、亚洲及非洲。",
+    "为全球关键任务安防与企业运营提供实时视频分析、具备活体检测与深度伪造检测的人脸识别、车牌识别（LPR）以及 Visual LLM。",
   "hero.request": "预约企业演示",
   "hero.explore": "探索解决方案",
   "hero.demo": "平台演示",

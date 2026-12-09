@@ -19,10 +19,10 @@ export const ja: LocaleMessages = {
   "footer.cra": "CRA と規格",
   "technology.craLink": "技術規格と EU CRA 準拠の詳細を見る",
   "footer.copyright": "© {year} Astelytics LLC. 無断転載を禁じます。ジョージア・トビリシにて登記。",
-  "hero.pill": "統合ビジュアルプラットフォーム · AI 分析 · 生体認証 · Digital Twin",
+  "hero.pill": "NIST 上位の生体認証 · AI 映像解析 · PSIM · VMS · Digital Twin",
   "hero.title": "統合ビジュアルインテリジェンスプラットフォーム",
   "hero.subtitle":
-    "リアルタイム AI 映像分析、NIST 評価で上位の顔生体認証、Visual LLM、Digital Twin、次世代 VMS を統合し、南北アメリカ、欧州、中東・北アフリカ、アジア、アフリカで展開しています。",
+    "世界中のミッションクリティカルなセキュリティと企業運用に向けて、リアルタイム映像解析、ライブネス検知・ディープフェイク検知付き顔認証、ナンバープレート認識（LPR）、Visual LLM を提供します。",
   "hero.request": "企業向けデモを申し込む",
   "hero.explore": "ソリューションを見る",
   "hero.demo": "プラットフォームデモ",

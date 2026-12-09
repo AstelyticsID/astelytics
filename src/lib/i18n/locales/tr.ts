@@ -19,10 +19,10 @@ export const tr: LocaleMessages = {
   "footer.cra": "CRA ve Standartlar",
   "technology.craLink": "Tüm teknik standartları ve AB CRA uyumluluğunu görün",
   "footer.copyright": "© {year} Astelytics LLC. Tüm hakları saklıdır. Tiflis, Gürcistan’da tescillidir.",
-  "hero.pill": "Birleşik Görsel Platform · Yapay Zekâ Analitiği · Biyometri · Digital Twin",
+  "hero.pill": "Top NIST Biyometri · Yapay Zekâ Video Analitiği · PSIM · VMS · Digital Twin",
   "hero.title": "Birleşik Görsel Zekâ Platformu",
   "hero.subtitle":
-    "Kuzey ve Güney Amerika, Avrupa, Orta Doğu ve Kuzey Afrika, Asya ve Afrika genelinde gerçek zamanlı yapay zekâ destekli video analitiğini, NIST değerlendirmelerinde üst sıralardaki yüz biyometrisini, Visual LLM, Digital Twin ve yeni nesil VMS ile birleştirir.",
+    "Dünya genelinde kritik güvenlik ve kurumsal operasyonlar için gerçek zamanlı video analitiği, canlılık ve deepfake tespitli yüz tanıma, plaka tanıma (LPR) ve Visual LLM sunar.",
   "hero.request": "Kurumsal Demo Talep Edin",
   "hero.explore": "Çözümleri Keşfedin",
   "hero.demo": "PLATFORM TANITIMI",

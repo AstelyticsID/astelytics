@@ -19,10 +19,10 @@ export const ms: LocaleMessages = {
   "footer.cra": "CRA & Piawaian",
   "technology.craLink": "Lihat piawaian teknikal penuh & pematuhan EU CRA",
   "footer.copyright": "© {year} Astelytics LLC. Hak cipta terpelihara. Berdaftar di Tbilisi, Georgia.",
-  "hero.pill": "Platform Visual Bersepadu · Analitik AI · Biometrik · Digital Twin",
+  "hero.pill": "Biometrik Top NIST · Analitik Video AI · PSIM · VMS · Digital Twin",
   "hero.title": "Platform Kecerdasan Visual Bersepadu",
   "hero.subtitle":
-    "Menggabungkan analitik video AI masa nyata, biometrik wajah berprestasi teratas dalam penilaian NIST, Visual LLM, Digital Twin dan VMS generasi baharu di Amerika Utara dan Selatan, Eropah, Timur Tengah dan Afrika Utara (MENA), Asia serta Afrika.",
+    "Menyampaikan analitik video masa nyata, pengecaman wajah dengan pengesanan liveness dan deepfake, pengecaman nombor plat (LPR) serta Visual LLM untuk keselamatan kritikal dan operasi perusahaan di seluruh dunia.",
   "hero.request": "Minta Demo Perusahaan",
   "hero.explore": "Terokai Penyelesaian",
   "hero.demo": "DEMONSTRASI PLATFORM",
