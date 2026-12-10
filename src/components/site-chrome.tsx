@@ -1,115 +1,123 @@
-import { useState, type MouseEvent, type SVGProps } from "react";
+import { useState, type MouseEvent } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
-import { Check, Globe, Menu, Moon, Sun, X } from "lucide-react";
+import { Check, ChevronDown, Globe, Mail, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/theme-toggle";
+import { CONTACT_EMAIL } from "@/lib/contact";
 import {
   DropdownMenu,
+  DropdownMenuTrigger,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { useI18n } from "@/lib/i18n";
 import { ANDROID_DEMO_LABEL } from "@/lib/android-demo";
-import { LANGUAGES, useI18n } from "@/lib/i18n";
-import { useTheme } from "@/lib/theme";
+import { LANGUAGES } from "@/lib/i18n/languages";
+import type { MessageKey } from "@/lib/i18n/locales/en";
 
-export function AstelyticsLogo({ className, ...props }: SVGProps<SVGSVGElement>) {
+function AstelyticsLogo({ className }: { className?: string }) {
   return (
-    <svg
-      viewBox="130 95 252 295"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-label="Astelytics logo"
-      {...props}
-    >
+    <svg viewBox="130 95 252 295" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <linearGradient id="astLogoCyan" x1="160" y1="360" x2="350" y2="130" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#00d8b4" />
-          <stop offset="50%" stopColor="#00ffb4" />
-          <stop offset="100%" stopColor="#38bdf8" />
+        <linearGradient id="astLogoCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#38BDF8" />
+          <stop offset="50%" stopColor="#00E5FF" />
+          <stop offset="100%" stopColor="#2DD4BF" />
         </linearGradient>
-        <linearGradient id="astLogoLens" x1="210" y1="210" x2="300" y2="300" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.9" />
-          <stop offset="100%" stopColor="#00ffb4" stopOpacity="0.2" />
-        </linearGradient>
-        <filter id="astLogoGlow" x="110" y="75" width="292" height="335" filterUnits="userSpaceOnUse">
-          <feGaussianBlur stdDeviation="6" result="blur" />
-          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        <radialGradient id="astLogoLens" cx="38%" cy="35%" r="65%">
+          <stop offset="0%" stopColor="#7DD3FC" stopOpacity="0.9" />
+          <stop offset="28%" stopColor="#0284C7" />
+          <stop offset="68%" stopColor="#0B1324" />
+          <stop offset="100%" stopColor="#04070D" />
+        </radialGradient>
+        <filter id="astLogoGlow" x="-25%" y="-25%" width="150%" height="150%">
+          <feGaussianBlur stdDeviation="5" result="blur" />
+          <feMerge>
+            <feMergeNode in="blur" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
         </filter>
       </defs>
-
-      {/* Outer Hexagon / Frame */}
-      <path
-        d="M256 110 L350 164 V272 L256 326 L162 272 V164 Z"
-        stroke="url(#astLogoCyan)"
-        strokeWidth="10"
-        strokeLinejoin="round"
-        strokeLinecap="round"
+      <g
         filter="url(#astLogoGlow)"
-      />
-
-      {/* Stylized 'A' Chevron Peak */}
-      <path
-        d="M196 286 L256 142 L316 286"
         stroke="url(#astLogoCyan)"
-        strokeWidth="12"
+        strokeWidth="3.2"
+        fill="none"
         strokeLinecap="round"
         strokeLinejoin="round"
-      />
-
-      {/* Crossbar / Visual Scan Line */}
-      <path d="M214 246 H298" stroke="url(#astLogoCyan)" strokeWidth="8" strokeLinecap="round" opacity="0.9" />
-
-      {/* Target Reticle / Core Sensor */}
-      <circle cx="256" cy="218" r="14" stroke="#38bdf8" strokeWidth="5" fill="url(#astLogoLens)" />
-      <circle cx="256" cy="218" r="4" fill="#00ffb4" />
-
-      {/* Corner Tech Ticks */}
-      <path d="M256 126 V138" stroke="#00ffb4" strokeWidth="4" strokeLinecap="round" />
-      <path d="M334 263 L324 257" stroke="#00ffb4" strokeWidth="4" strokeLinecap="round" />
-      <path d="M178 263 L188 257" stroke="#00ffb4" strokeWidth="4" strokeLinecap="round" />
+      >
+        <polygon points="236,112 276,112 360,378 314,378 295,318 217,318 198,378 152,378" />
+        <polyline points="236,112 140,214 152,378" />
+        <polyline points="276,112 372,214 360,378" />
+        <line x1="140" y1="214" x2="210" y2="208" />
+        <line x1="372" y1="214" x2="302" y2="208" />
+        <line x1="140" y1="214" x2="198" y2="378" />
+        <line x1="372" y1="214" x2="314" y2="378" />
+        <line x1="236" y1="112" x2="276" y2="184" />
+        <line x1="276" y1="112" x2="236" y2="184" />
+        <line x1="217" y1="318" x2="295" y2="318" />
+        <line x1="152" y1="378" x2="256" y2="308" />
+        <line x1="360" y1="378" x2="256" y2="308" />
+      </g>
+      <g filter="url(#astLogoGlow)" fill="#38BDF8">
+        <circle cx="236" cy="112" r="6.5" />
+        <circle cx="276" cy="112" r="6.5" />
+        <circle cx="140" cy="214" r="6" />
+        <circle cx="372" cy="214" r="6" />
+        <circle cx="152" cy="378" r="6.5" />
+        <circle cx="198" cy="378" r="6.5" />
+        <circle cx="314" cy="378" r="6.5" />
+        <circle cx="360" cy="378" r="6.5" />
+        <circle cx="217" cy="318" r="5.5" />
+        <circle cx="295" cy="318" r="5.5" />
+      </g>
+      <g transform="translate(256, 246)">
+        <circle r="50" fill="#060A12" stroke="#38BDF8" strokeWidth="3.5" filter="url(#astLogoGlow)" />
+        <circle r="41" fill="#0F172A" stroke="#7DD3FC" strokeWidth="1.2" />
+        <circle r="33" fill="url(#astLogoLens)" stroke="#00E5FF" strokeWidth="1.8" />
+        <circle r="16" fill="#04070D" stroke="#38BDF8" strokeWidth="1" />
+        <circle cx="-11" cy="-11" r="6" fill="#E0F2FE" opacity="0.85" />
+        <circle cx="10" cy="12" r="3" fill="#38BDF8" opacity="0.7" />
+      </g>
     </svg>
   );
 }
 
-const sections = [
+const sections: Array<{ hash: string; key: MessageKey }> = [
   { hash: "solutions", key: "nav.solutions" },
   { hash: "technology", key: "nav.technology" },
   { hash: "industries", key: "nav.industries" },
   { hash: "contact", key: "nav.contact" },
 ];
 
-function LanguageSwitcher() {
-  const { language, setLanguage } = useI18n();
+export function LanguageSwitcher({ mobile = false }: { mobile?: boolean }) {
+  const { language, setLanguage, t } = useI18n();
 
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <Button
           variant="outline"
-          size="sm"
-          className="h-8 gap-1 border-primary/20 bg-background/50 px-2 text-xs font-medium text-foreground hover:border-primary/40 hover:bg-background/80"
-          aria-label="Select language"
+          aria-label={t("language.select")}
+          className={`${mobile ? "w-full" : "shrink-0"} h-9 gap-1.5 border-border bg-background/60 px-2.5 font-mono text-xs font-normal hover:border-primary/50 hover:bg-primary/5`}
         >
           <Globe className="h-3.5 w-3.5 text-primary" />
-          <span className="font-mono uppercase">{language}</span>
-          <span className="text-[10px] text-muted-foreground">▾</span>
+          {language.toUpperCase()}
+          <ChevronDown className="h-3 w-3 text-muted-foreground" />
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent
         align="end"
-        className="grid max-h-[80vh] w-72 grid-cols-2 gap-1 overflow-y-auto border-primary/25 bg-popover/95 p-2 backdrop-blur-xl"
+        className="grid w-[360px] max-w-[calc(100vw-24px)] grid-cols-2 gap-1 border-primary/25 bg-popover/95 p-2 backdrop-blur-xl"
       >
         {LANGUAGES.map((item) => (
           <DropdownMenuItem
             key={item.code}
-            onClick={() => setLanguage(item.code)}
-            className={`flex items-center justify-between rounded px-2 py-1.5 text-xs ${
-              language === item.code ? "bg-primary/15 font-medium text-primary" : "text-foreground"
-            }`}
+            onSelect={() => setLanguage(item.code)}
+            className="flex min-w-0 cursor-pointer items-center justify-between gap-2 px-2.5 py-2.5"
           >
-            <span className="truncate">
-              <span className="block truncate font-medium">{item.label}</span>
+            <span className="min-w-0">
+              <span className="block whitespace-nowrap text-xs">{item.name}</span>
               <span className="mt-0.5 block font-mono text-[9px] uppercase text-muted-foreground">{item.code}</span>
             </span>
             {language === item.code && <Check className="h-3.5 w-3.5 shrink-0 text-primary" />}
@@ -246,103 +254,82 @@ export function SiteHeader() {
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-3 py-4 xl:flex xl:justify-between lg:gap-3 lg:px-6">
         <Link to="/" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
           <AstelyticsLogo className="h-8 w-8 shrink-0 md:h-8 md:w-8 lg:h-9 lg:w-9" />
-          <span className="font-display text-2xl font-bold tracking-tight text-foreground transition-colors hover:text-primary sm:text-2xl">
-            Astelytics
-          </span>
+          <span className="text-2xl font-extrabold tracking-tight">Astelytics</span>
         </Link>
-
-        {/* Desktop Nav */}
         <nav
-          aria-label="Desktop navigation"
-          className="hidden xl:flex items-center gap-3 text-xs font-medium text-muted-foreground 2xl:gap-5 2xl:text-sm"
+          aria-label="Main navigation"
+          className="hidden min-w-0 items-center gap-1.5 whitespace-nowrap text-sm text-muted-foreground xl:flex xl:gap-3"
         >
           {navLinks()}
         </nav>
-
-        <div className="flex items-center justify-end gap-1.5 sm:gap-2">
-          <LanguageSwitcher />
-
+        <div className="flex shrink-0 items-center gap-2">
+          <div className="hidden xl:block">
+            <LanguageSwitcher />
+          </div>
           <ThemeToggle />
-
           <Button
             asChild
-            size="sm"
-            className="hidden sm:inline-flex bg-primary text-primary-foreground font-semibold hover:bg-primary/90 shadow-[0_0_12px_rgba(0,255,180,0.25)]"
+            className="hidden shrink-0 whitespace-nowrap px-4 text-sm font-semibold shadow-glow sm:inline-flex"
           >
             {requestDemo}
           </Button>
-
-          {/* Mobile menu toggle */}
           <Button
             variant="ghost"
             size="icon"
-            className="xl:hidden text-foreground"
-            onClick={() => setOpen(!open)}
-            aria-label={open ? "Close navigation menu" : "Open navigation menu"}
+            className="xl:hidden"
+            aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             aria-controls="mobile-navigation"
+            onClick={() => setOpen(!open)}
           >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {open ? <X /> : <Menu />}
           </Button>
         </div>
       </div>
-
-      {/* Mobile Nav */}
-      <div
-        id="mobile-navigation"
-        className={`grid xl:hidden transition-all duration-300 motion-reduce:transition-none border-t border-border/40 bg-background/95 backdrop-blur-xl ${
-          open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
-        }`}
-        inert={!open}
-      >
-        <div className="overflow-hidden">
-          <nav aria-label="Mobile navigation" className="flex flex-col gap-4 px-4 py-6 text-sm text-muted-foreground">
-            {navLinks(true)}
-            <div className="pt-2">
-              <Button
-                asChild
-                className="w-full bg-primary text-primary-foreground font-semibold"
-                onClick={() => setOpen(false)}
-              >
-                {requestDemo}
-              </Button>
-            </div>
-          </nav>
-        </div>
-      </div>
+      {open && (
+        <nav
+          id="mobile-navigation"
+          aria-label="Mobile navigation"
+          className="flex flex-col gap-5 border-t border-border px-6 py-6 text-sm text-muted-foreground xl:hidden"
+        >
+          <LanguageSwitcher mobile />
+          {navLinks(true)}
+          <Button asChild className="h-auto w-full py-3 font-semibold shadow-glow">
+            {requestDemo}
+          </Button>
+        </nav>
+      )}
     </header>
-  );
-}
-
-function ThemeToggle() {
-  const { theme, toggleTheme } = useTheme();
-
-  return (
-    <Button
-      variant="ghost"
-      size="icon"
-      className="h-8 w-8 text-foreground"
-      onClick={toggleTheme}
-      aria-label="Toggle theme"
-    >
-      {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-    </Button>
   );
 }
 
 export function SiteFooter() {
   const { t } = useI18n();
-
   return (
-    <footer className="border-t border-border/40 bg-card py-12">
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 md:flex-row md:text-left">
+    <footer className="border-t border-border">
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-8 text-xs text-muted-foreground xl:flex-row">
         <div className="flex items-center gap-2">
-          <AstelyticsLogo className="h-5 w-5" />
-          <span className="font-display text-sm font-semibold text-foreground">Astelytics</span>
+          <AstelyticsLogo className="h-6 w-6 shrink-0" />
+          <span>{t("footer.copyright", { year: new Date().getFullYear() })}</span>
         </div>
-        <p className="text-xs text-muted-foreground">
-          © {new Date().getFullYear()} Astelytics Inc. {t("footer.rights")}
-        </p>
+        <nav aria-label="Footer navigation" className="flex shrink-0 flex-wrap justify-center gap-x-6 gap-y-3">
+          <Link to="/face-live-demo" className="transition-opacity hover:opacity-80">
+            {t("footer.web")}
+          </Link>
+          <Link to="/mobile-sdk-demo" className="transition-opacity hover:opacity-80">
+            {ANDROID_DEMO_LABEL}
+          </Link>
+          <Link to="/privacy" className="transition-opacity hover:opacity-80">
+            {t("footer.privacy")}
+          </Link>
+          <Link to="/cra-compliance" className="transition-opacity hover:opacity-80">
+            {t("footer.cra")}
+          </Link>
+          <a href={`mailto:${CONTACT_EMAIL}`} className="flex items-center gap-2 transition-opacity hover:opacity-80">
+            <Mail className="h-4 w-4" />
+            {CONTACT_EMAIL}
+          </a>
+        </nav>
       </div>
     </footer>
   );
