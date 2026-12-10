@@ -144,8 +144,7 @@ export function SiteHeader() {
   function navLinks(mobile = false) {
     return sections.flatMap((section) => [
       ...(section.hash === "contact"
-        ? [
-            mobile ? (
+             mobile ? (
               <div key="face-demos">
                 <Button
                   variant="ghost"
@@ -155,15 +154,7 @@ export function SiteHeader() {
                   onClick={() => setDemosOpen(!demosOpen)}
                 >
                   <span className="inline-flex items-center gap-1.5">
-                    <span className="inline-flex items-center gap-1.5">
-                      <span>{t("nav.faceDemo")}</span>
-                      <span className="inline-flex items-center gap-1 rounded border border-primary/40 bg-primary/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold tracking-wider text-primary shadow-[0_0_8px_rgba(0,255,180,0.15)]">
-                        <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
-                        LIVE
-                      </span>
-                      <span className="text-[10px] text-muted-foreground">▾</span>
-                    </span>
-
+                    <span>{t("nav.faceDemo")}</span>
                     <span className="inline-flex items-center gap-1 rounded border border-primary/40 bg-primary/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold tracking-wider text-primary shadow-[0_0_8px_rgba(0,255,180,0.15)]">
                       <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
                       LIVE
@@ -197,7 +188,14 @@ export function SiteHeader() {
                     variant="ghost"
                     className="h-auto justify-start whitespace-nowrap p-0 text-sm font-normal text-muted-foreground hover:bg-transparent hover:text-primary"
                   >
-                    {t("nav.faceDemo")} ▾
+                    <span className="inline-flex items-center gap-1.5">
+                      <span>{t("nav.faceDemo")}</span>
+                      <span className="inline-flex items-center gap-1 rounded border border-primary/40 bg-primary/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold tracking-wider text-primary shadow-[0_0_8px_rgba(0,255,180,0.15)]">
+                        <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
+                        LIVE
+                      </span>
+                      <span className="text-[10px] text-muted-foreground">▾</span>
+                    </span>
                   </Button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent
