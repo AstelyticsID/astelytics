@@ -144,7 +144,8 @@ export function SiteHeader() {
   function navLinks(mobile = false) {
     return sections.flatMap((section) => [
       ...(section.hash === "contact"
-             mobile ? (
+        ? [
+            mobile ? (
               <div key="face-demos">
                 <Button
                   variant="ghost"
