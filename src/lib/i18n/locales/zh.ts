@@ -7,7 +7,7 @@ export const zh: LocaleMessages = {
   "nav.industries": "行业",
   "nav.useCases": "应用场景",
   "nav.contact": "联系我们",
-  "nav.faceDemo": "人脸识别演示",
+  "nav.faceDemo": "生物识别",
   "nav.requestDemo": "预约演示",
   "demo.web": "网页界面",
   "demo.webDescription": "交互式浏览器测试环境与 REST API",

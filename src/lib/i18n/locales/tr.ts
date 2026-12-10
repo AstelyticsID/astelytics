@@ -7,7 +7,7 @@ export const tr: LocaleMessages = {
   "nav.industries": "Sektörler",
   "nav.useCases": "Kullanım Alanları",
   "nav.contact": "İletişim",
-  "nav.faceDemo": "Yüz Tanıma Demosu",
+  "nav.faceDemo": "Biyometri",
   "nav.requestDemo": "Demo Talep Edin",
   "demo.web": "Web Arayüzü",
   "demo.webDescription": "Tarayıcıda etkileşimli test ortamı ve REST API",

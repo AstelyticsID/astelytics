@@ -7,7 +7,7 @@ export const fr: LocaleMessages = {
   "nav.industries": "Secteurs",
   "nav.useCases": "Cas d’usage",
   "nav.contact": "Contact",
-  "nav.faceDemo": "Démonstration de reconnaissance faciale",
+  "nav.faceDemo": "Biométrie",
   "nav.requestDemo": "Demander une démonstration",
   "demo.web": "Interface web",
   "demo.webDescription": "Environnement de test interactif dans le navigateur et API REST",

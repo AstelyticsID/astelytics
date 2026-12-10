@@ -7,7 +7,7 @@ export const hi: LocaleMessages = {
   "nav.industries": "उद्योग",
   "nav.useCases": "उपयोग के उदाहरण",
   "nav.contact": "संपर्क",
-  "nav.faceDemo": "चेहरा पहचान डेमो",
+  "nav.faceDemo": "बायोमेट्रिक्स",
   "nav.requestDemo": "डेमो का अनुरोध करें",
   "demo.web": "वेब इंटरफ़ेस",
   "demo.webDescription": "ब्राउज़र में इंटरैक्टिव परीक्षण परिवेश और REST एपीआई",

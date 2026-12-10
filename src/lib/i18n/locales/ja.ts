@@ -7,7 +7,7 @@ export const ja: LocaleMessages = {
   "nav.industries": "業種",
   "nav.useCases": "活用事例",
   "nav.contact": "お問い合わせ",
-  "nav.faceDemo": "顔認識デモ",
+  "nav.faceDemo": "生体認証",
   "nav.requestDemo": "デモを申し込む",
   "demo.web": "ウェブ画面",
   "demo.webDescription": "ブラウザーで操作できる検証環境と REST API",

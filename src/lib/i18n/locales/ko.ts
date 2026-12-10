@@ -7,7 +7,7 @@ export const ko: LocaleMessages = {
   "nav.industries": "산업 분야",
   "nav.useCases": "활용 사례",
   "nav.contact": "문의",
-  "nav.faceDemo": "얼굴 인식 데모",
+  "nav.faceDemo": "생체 인식",
   "nav.requestDemo": "데모 요청",
   "demo.web": "웹 인터페이스",
   "demo.webDescription": "대화형 브라우저 테스트 환경 및 REST API",

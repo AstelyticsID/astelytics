@@ -8,7 +8,7 @@ export const km = {
   "nav.industries": "វិស័យឧស្សាហកម្ម",
   "nav.useCases": "ករណីប្រើប្រាស់",
   "nav.contact": "ទំនាក់ទំនង",
-  "nav.faceDemo": "ការបង្ហាញសាកល្បងការសម្គាល់មុខ",
+  "nav.faceDemo": "ជីវមាត្រ",
   "nav.requestDemo": "ស្នើសុំការបង្ហាញសាកល្បង",
   "demo.web": "ចំណុចប្រទាក់វេប",
   "demo.webDescription": "បរិស្ថានសាកល្បងអន្តរកម្មតាមកម្មវិធីរុករក និង REST API",

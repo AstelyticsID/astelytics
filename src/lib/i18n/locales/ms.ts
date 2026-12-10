@@ -7,7 +7,7 @@ export const ms: LocaleMessages = {
   "nav.industries": "Industri",
   "nav.useCases": "Kes Penggunaan",
   "nav.contact": "Hubungi",
-  "nav.faceDemo": "Demo Pengecaman Wajah",
+  "nav.faceDemo": "Biometrik",
   "nav.requestDemo": "Minta Demo",
   "demo.web": "Antara Muka Web",
   "demo.webDescription": "Persekitaran ujian interaktif dalam pelayar dan API REST",

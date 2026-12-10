@@ -10,7 +10,7 @@ export const kbd = {
   "nav.industries": "Лэжьыгъэхэр",
   "nav.useCases": "ГъэзащӀэм и щапхъэхэр",
   "nav.contact": "ЗэпыщӀэныгъэ",
-  "nav.faceDemo": "Напэ зэхащӀэн",
+  "nav.faceDemo": "Биометрие",
   "nav.requestDemo": "ЕлъэӀуныгъэ тхын",
   "demo.web": "Веб-интерфейс",
   "demo.webDescription": "Браузерым щыщы интерактивнэ зэхэщӀыкӀыну щӀыпӀэрэ REST API-рэ",

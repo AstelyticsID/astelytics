@@ -7,7 +7,7 @@ export const ka: LocaleMessages = {
   "nav.industries": "ინდუსტრიები",
   "nav.useCases": "გამოყენების სცენარები",
   "nav.contact": "კონტაქტი",
-  "nav.faceDemo": "სახის ამოცნობის დემო",
+  "nav.faceDemo": "ბიომეტრია",
   "nav.requestDemo": "მოითხოვეთ დემო",
   "demo.web": "ვებინტერფეისი",
   "demo.webDescription": "ინტერაქტიული სატესტო გარემო ბრაუზერში და REST API",

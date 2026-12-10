@@ -7,7 +7,7 @@ export const ar: LocaleMessages = {
   "nav.industries": "القطاعات",
   "nav.useCases": "حالات الاستخدام",
   "nav.contact": "تواصل معنا",
-  "nav.faceDemo": "عرض توضيحي للتعرّف على الوجوه",
+  "nav.faceDemo": "القياسات الحيوية",
   "nav.requestDemo": "طلب عرض توضيحي",
   "demo.web": "واجهة الويب",
   "demo.webDescription": "بيئة اختبار تفاعلية في المتصفح وواجهة برمجة تطبيقات REST",
