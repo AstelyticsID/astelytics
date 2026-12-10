@@ -142,8 +142,8 @@ export function SiteHeader() {
     if (window.location.hash !== `#${hash}`) window.history.replaceState(null, "", `#${hash}`);
   }
 
-  function navLinks(mobile = false) {
-    return sections.flatMap((section) => [
+  function navLinks() {
+    return sections.map((section) => (
       <Link
         key={section.hash}
         to="/"
@@ -154,94 +154,42 @@ export function SiteHeader() {
         className="whitespace-nowrap transition-colors hover:text-primary"
       >
         {t(section.key)}
-      </Link>,
-      ...(section.hash === "contact"
-        ? [
-            mobile ? (
-              <div key="face-demos">
-                <Button
-                  variant="ghost"
-                  aria-expanded={demosOpen}
-                  aria-controls="mobile-face-demos"
-                  className="h-auto justify-start whitespace-nowrap p-0 text-sm font-normal text-muted-foreground hover:bg-transparent hover:text-primary"
-                  onClick={() => setDemosOpen(!demosOpen)}
-                >
-                  <span className="inline-flex items-center gap-1.5">
-                    <span>{t("nav.faceDemo")}</span>
-                    <span className="inline-flex items-center gap-1 rounded border border-primary/40 bg-primary/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold tracking-wider text-primary shadow-[0_0_8px_rgba(0,255,180,0.15)]">
-                      <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
-                      LIVE
-                    </span>
-                    <span className="text-[10px] text-muted-foreground">▾</span>
-                  </span>
-                </Button>
-                <div
-                  id="mobile-face-demos"
-                  className={`grid transition-all duration-200 motion-reduce:transition-none ${demosOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
-                  inert={!demosOpen}
-                >
-                  <div className="overflow-hidden">
-                    <div className="mt-4 flex flex-col gap-4 border-l border-primary/30 pl-4">
-                      <Link to="/face-live-demo" onClick={() => setOpen(false)}>
-                        {t("demo.web")}
-                        <span className="mt-1 block text-[10px]">{t("demo.webDescription")}</span>
-                      </Link>
-                      <Link to="/mobile-sdk-demo" onClick={() => setOpen(false)}>
-                        {ANDROID_DEMO_LABEL}
-                        <span className="mt-1 block text-[10px]">{t("demo.mobileDescription")}</span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ) : (
-              <DropdownMenu key="face-demos">
-                <DropdownMenuTrigger asChild>
-                  <Button
-                    variant="ghost"
-                    className="h-auto justify-start whitespace-nowrap p-0 text-sm font-normal text-muted-foreground hover:bg-transparent hover:text-primary"
-                  >
-                    <span className="inline-flex items-center gap-1.5">
-                      <span>{t("nav.faceDemo")}</span>
-                      <span className="inline-flex items-center gap-1 rounded border border-primary/40 bg-primary/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold tracking-wider text-primary shadow-[0_0_8px_rgba(0,255,180,0.15)]">
-                        <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
-                        LIVE
-                      </span>
-                      <span className="text-[10px] text-muted-foreground">▾</span>
-                    </span>
-                  </Button>
-                </DropdownMenuTrigger>
-                <DropdownMenuContent
-                  align="start"
-                  className="max-w-[calc(100vw-24px)] border-primary/25 bg-popover/95 backdrop-blur-xl"
-                >
-                  <DropdownMenuItem asChild>
-                    <Link
-                      to="/face-live-demo"
-                      onClick={() => setOpen(false)}
-                      className="flex flex-col items-start gap-1 py-3"
-                    >
-                      <span>{t("demo.web")}</span>
-                      <span className="text-[10px] text-muted-foreground">{t("demo.webDescription")}</span>
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      to="/mobile-sdk-demo"
-                      onClick={() => setOpen(false)}
-                      className="flex flex-col items-start gap-1 py-3"
-                    >
-                      <span>{ANDROID_DEMO_LABEL}</span>
-                      <span className="text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
-                    </Link>
-                  </DropdownMenuItem>
-                </DropdownMenuContent>
-              </DropdownMenu>
-            ),
-          ]
-        : []),
-    ]);
+      </Link>
+    ));
   }
+
+  const biometricsButton = (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button
+          variant="outline"
+          size="sm"
+          className="h-9 gap-1.5 border-primary/30 bg-primary/5 px-2.5 text-xs font-medium text-foreground hover:border-primary/60 hover:bg-primary/10 hover:text-primary"
+        >
+          <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
+          <span>{t("nav.faceDemo")}</span>
+          <ChevronDown className="h-3 w-3 text-muted-foreground" />
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent
+        align="end"
+        className="max-w-[calc(100vw-24px)] border-primary/25 bg-popover/95 backdrop-blur-xl"
+      >
+        <DropdownMenuItem asChild>
+          <Link to="/face-live-demo" onClick={() => setOpen(false)} className="flex flex-col items-start gap-1 py-3">
+            <span>{t("demo.web")}</span>
+            <span className="text-[10px] text-muted-foreground">{t("demo.webDescription")}</span>
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <Link to="/mobile-sdk-demo" onClick={() => setOpen(false)} className="flex flex-col items-start gap-1 py-3">
+            <span>{ANDROID_DEMO_LABEL}</span>
+            <span className="text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
+          </Link>
+        </DropdownMenuItem>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
 
   const requestDemo = (
     <Link to="/" hash="contact" onClick={(event) => handleSectionClick(event, "contact")}>
@@ -258,11 +206,12 @@ export function SiteHeader() {
         </Link>
         <nav
           aria-label="Main navigation"
-          className="hidden min-w-0 items-center gap-1.5 whitespace-nowrap text-sm text-muted-foreground xl:flex xl:gap-3"
+          className="hidden min-w-0 items-center gap-2 whitespace-nowrap text-sm text-muted-foreground xl:flex xl:gap-5"
         >
           {navLinks()}
         </nav>
         <div className="flex shrink-0 items-center gap-2">
+          <div className="hidden sm:block">{biometricsButton}</div>
           <div className="hidden xl:block">
             <LanguageSwitcher />
           </div>
@@ -293,7 +242,40 @@ export function SiteHeader() {
           className="flex flex-col gap-5 border-t border-border px-6 py-6 text-sm text-muted-foreground xl:hidden"
         >
           <LanguageSwitcher mobile />
-          {navLinks(true)}
+          {navLinks()}
+          <div className="pt-2">
+            <Button
+              variant="outline"
+              aria-expanded={demosOpen}
+              aria-controls="mobile-face-demos"
+              className="w-full justify-between border-primary/30 bg-primary/5 py-3 text-sm font-medium text-foreground hover:bg-primary/10"
+              onClick={() => setDemosOpen(!demosOpen)}
+            >
+              <span className="inline-flex items-center gap-2">
+                <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
+                <span>{t("nav.faceDemo")}</span>
+              </span>
+              <ChevronDown className="h-4 w-4 text-muted-foreground" />
+            </Button>
+            <div
+              id="mobile-face-demos"
+              className={`grid transition-all duration-200 motion-reduce:transition-none ${demosOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+              inert={!demosOpen}
+            >
+              <div className="overflow-hidden">
+                <div className="mt-3 flex flex-col gap-3 border-l border-primary/30 pl-4">
+                  <Link to="/face-live-demo" onClick={() => setOpen(false)}>
+                    {t("demo.web")}
+                    <span className="mt-1 block text-[10px] text-muted-foreground">{t("demo.webDescription")}</span>
+                  </Link>
+                  <Link to="/mobile-sdk-demo" onClick={() => setOpen(false)}>
+                    {ANDROID_DEMO_LABEL}
+                    <span className="mt-1 block text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
           <Button asChild className="h-auto w-full py-3 font-semibold shadow-glow">
             {requestDemo}
           </Button>
