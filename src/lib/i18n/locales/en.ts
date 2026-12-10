@@ -5,7 +5,7 @@ export const en = {
   "nav.industries": "Industries",
   "nav.useCases": "Use Cases",
   "nav.contact": "Contact",
-  "nav.faceDemo": "Face Recognition Demo",
+  "nav.faceDemo": "Biometrics",
   "nav.requestDemo": "Request Demo",
   "demo.web": "Web UI",
   "demo.webDescription": "Interactive browser sandbox & REST API",
