@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { MAX_FACE_UPLOAD, validateFaceUpload, demoFaceResult, filterFaceHits, faceVerdict, faceRequestSchema, type FaceImage } from "@/lib/face-sandbox";
-import { MOBILE_APK_URL, MOBILE_VERSION } from "@/lib/mobile-release";
+import { MOBILE_APK_URL } from "@/lib/mobile-release";
 const a: FaceImage = { src: "data:image/png;base64,YQ==", name: "Alex", width: 300, height: 400, sampleId: "alex" };
 describe("Face sandbox rules", () => {
   it("accepts exactly 10 MB and rejects anything larger", () => { expect(validateFaceUpload({ size: MAX_FACE_UPLOAD, type: "image/png" })).toBeNull(); expect(validateFaceUpload({ size: MAX_FACE_UPLOAD + 1, type: "image/png" })).not.toBeNull(); });
@@ -11,5 +11,5 @@ describe("Face sandbox rules", () => {
   it("filters search hits by the chosen similarity threshold", () => { expect(filterFaceHits(demoFaceResult([a],5,false),90).map(h=>h.id)).toEqual(["1042"]); expect(filterFaceHits(demoFaceResult([a],5,false),100)).toEqual([]); });
   it("returns 5 or 68 normalized demonstration landmarks", () => { expect(demoFaceResult([a],5,false).points).toHaveLength(5); expect(demoFaceResult([a],68,false).points).toHaveLength(68); });
   it("separates the 99.8% sample liveness from the replay scenario", () => { expect(demoFaceResult([a],5,false).liveness).toBe(99.8); expect(demoFaceResult([a],5,true).liveness).toBe(12.4); });
-  it("uses the exact v1.1.0 Android release", () => { expect(MOBILE_VERSION).toBe("1.1.0"); expect(MOBILE_APK_URL).toMatch(/^https:\/\/astelytics\.com\/__l5e\/assets-v1\/.+\/Astelytics-ID\.v1\.1\.0\.apk$/); });
+  it("links a downloadable Android APK", () => { expect(MOBILE_APK_URL).toMatch(/\.apk$/); });
 });

@@ -4,7 +4,7 @@ import { Check, Copy, Download, FileScan, ScanFace, ShieldAlert, Users } from "l
 import { Button } from "@/components/ui/button";
 import { useI18n } from "@/lib/i18n";
 import { ANDROID_DEMO_FEATURES, ANDROID_DEMO_LABEL } from "@/lib/android-demo";
-import { MOBILE_APK_URL, MOBILE_VERSION } from "@/lib/mobile-release";
+import { MOBILE_APK_URL } from "@/lib/mobile-release";
 
 const ICONS = [ScanFace, ShieldAlert, Users, FileScan];
 
@@ -42,7 +42,7 @@ export function ApkDownloadPanel() {
             aria-hidden="true"
           />
         </div>
-        <p className="mt-3 text-center font-mono text-[10px] text-primary">SCAN · APK v{MOBILE_VERSION}</p>
+        <p className="mt-3 text-center font-mono text-[10px] text-primary">SCAN · ANDROID APK</p>
       </div>
       <div className="min-w-0">
         <p className="font-mono text-[10px] tracking-widest text-primary">ANDROID · ON-DEVICE</p>
@@ -65,7 +65,7 @@ export function ApkDownloadPanel() {
         </ul>
         <div className="mt-6 flex flex-col gap-2 sm:flex-row">
           <Button asChild size="lg" className="h-auto min-h-12 whitespace-normal px-6 py-3 font-semibold shadow-glow">
-            <a href={MOBILE_APK_URL} download={`Astelytics.ID.v.${MOBILE_VERSION}.apk`}>
+            <a href={MOBILE_APK_URL} download="Astelytics-ID.apk">
               <Download className="shrink-0" />
               {t("mobile.download")}
             </a>

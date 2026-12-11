@@ -10,7 +10,7 @@ export const en = {
   "demo.web": "Web UI",
   "demo.webDescription": "Interactive browser sandbox & REST API",
   "demo.mobile": "Mobile SDK",
-  "demo.mobileDescription": "Native Android APK (v1.2.0) on-device demo",
+  "demo.mobileDescription": "Native Android APK on-device demo",
   "footer.web": "Face Web UI Demo",
   "footer.mobile": "Astelytics ID (Android Demo)",
   "footer.privacy": "Privacy & GDPR",
@@ -226,13 +226,13 @@ export const en = {
   "mobile.investigation.attributes.title": "Attribute-Based Search",
   "mobile.investigation.attributes.text":
     "Filter enrolled face records using SDK-estimated attributes such as age, perceived gender, facial hair, glasses, hair characteristics, and headwear.",
-  "mobile.tryTitle": "Try Astelytics ID v1.2.0 on Android",
+  "mobile.tryTitle": "Try Astelytics ID on Android",
   "mobile.tryText":
     "Download the Astelytics Mobile Demo application and experience biometric recognition directly on your Android smartphone.",
   "mobile.android": "Android 8.0 or newer",
   "mobile.release": "Direct Release (APK)",
   "mobile.onDevice": "On-device biometric processing",
-  "mobile.download": "Download APK for Android (v1.2.0)",
+  "mobile.download": "Download APK for Android",
   "mobile.webLink": "Or test in your browser → Face Web UI Demo",
 
   "privacy.back": "Back to Astelytics",

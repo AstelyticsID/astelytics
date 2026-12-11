@@ -19,6 +19,6 @@ export function AstelyticsIdMockup() {
         <div className="absolute inset-x-4 bottom-4 h-1 overflow-hidden rounded-full bg-secondary"><div className="h-full w-4/5 rounded-full bg-linear-to-r from-primary to-verification" /></div>
       </div>
     </div>
-    <span className="absolute -right-2 -top-2 rounded-md border border-primary/50 bg-background px-1.5 py-0.5 font-mono text-[8px] text-primary">APK v1.1.0</span>
+    <span className="absolute -right-2 -top-2 rounded-md border border-primary/50 bg-background px-1.5 py-0.5 font-mono text-[8px] text-primary">ANDROID APK</span>
   </div>;
 }
