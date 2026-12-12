@@ -69,7 +69,7 @@ const scenarios = [
 ] as const;
 
 function MobileSdkDemo() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   return (
     <main>
       <section className="mx-auto max-w-7xl px-6 pb-10 pt-12 sm:pt-16">
@@ -155,10 +155,14 @@ function MobileSdkDemo() {
           <ApkDownloadPanel />
           <div className="mt-6 rounded-xl border border-sky-500/30 bg-sky-500/5 p-4 text-center sm:p-5">
             <p className="text-sm font-semibold text-foreground">
-              Нет смартфона на Android? Тестируйте на iPhone, iPad или компьютере
+              {locale === "ru"
+                ? "Нет смартфона на Android? Тестируйте на iPhone, iPad или компьютере"
+                : "No Android device? Test on iPhone, iPad, or desktop"}
             </p>
             <p className="mt-1 text-xs text-muted-foreground">
-              Все биометрические проверки доступны в официальном Telegram-боте без установки APK
+              {locale === "ru"
+                ? "Все биометрические проверки доступны в официальном Telegram-боте без установки APK"
+                : "All biometric checks are available in the official Telegram bot without installing an APK"}
             </p>
             <a
               href={TELEGRAM_BOT_URL}
@@ -167,7 +171,9 @@ function MobileSdkDemo() {
               className="mt-3 inline-flex items-center gap-2 rounded-lg border border-sky-400/50 bg-sky-500/20 px-4 py-2 text-xs font-semibold text-sky-300 transition-colors hover:bg-sky-500/30"
             >
               <Send className="h-3.5 w-3.5" />
-              Запустить @Astelytics_ID_bot в Telegram →
+              {locale === "ru"
+                ? "Запустить @Astelytics_ID_bot в Telegram →"
+                : "Launch @Astelytics_ID_bot in Telegram →"}
             </a>
           </div>
           <Link to="/face-live-demo" className="mt-5 block text-xs leading-relaxed text-primary">
