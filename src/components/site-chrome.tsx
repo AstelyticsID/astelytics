@@ -133,7 +133,7 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [demosOpen, setDemosOpen] = useState(false);
   const location = useLocation();
-  const { t, locale } = useI18n();
+  const { t, language: locale } = useI18n();
 
   function handleSectionClick(event: MouseEvent<HTMLAnchorElement>, hash: string) {
     setOpen(false);
