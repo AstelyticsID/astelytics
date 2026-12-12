@@ -186,6 +186,25 @@ export function SiteHeader() {
             <span>{ANDROID_DEMO_LABEL}</span>
             <span className="text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
           </Link>
+          <DropdownMenuItem asChild>
+            <a
+              href="https://t.me/Astelytics_ID_bot"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setOpen(false)}
+              className="flex flex-col items-start gap-1 py-3"
+            >
+              <span className="flex items-center gap-1.5">
+                <span>Astelytics ID (Telegram Bot)</span>
+                <span className="rounded bg-sky-500/15 px-1 py-0.5 font-mono text-[9px] font-semibold text-sky-400">
+                  iOS · PC
+                </span>
+              </span>
+              <span className="text-[10px] text-muted-foreground">
+                Кроссплатформенный онлайн-тест (@Astelytics_ID_bot)
+              </span>
+            </a>
+          </DropdownMenuItem>
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
