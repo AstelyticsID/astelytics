@@ -182,9 +182,9 @@ export function SiteHeader() {
             <span className="text-[10px] text-muted-foreground">{t("demo.webDescription")}</span>
           </Link>
         </DropdownMenuItem>
-        <DropdownMenuItem asChild>
+                <DropdownMenuItem asChild>
           <Link to="/mobile-sdk-demo" onClick={() => setOpen(false)} className="flex flex-col items-start gap-1 py-3">
-            <span>{ANDROID_DEMO_LABEL}</span>
+            <span className="font-medium text-foreground">Android APK</span>
             <span className="text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
           </Link>
         </DropdownMenuItem>
@@ -196,10 +196,20 @@ export function SiteHeader() {
             onClick={() => setOpen(false)}
             className="flex flex-col items-start gap-1 py-3"
           >
-            <span className="flex items-center gap-1.5">
-              <span>Astelytics ID (Telegram Bot)</span>
+            <span className="flex items-center gap-1.5 font-medium text-foreground">
+              <span>Telegram Bot</span>
               <span className="rounded bg-sky-500/15 px-1 py-0.5 font-mono text-[9px] font-semibold text-sky-400">
                 iOS · PC
+              </span>
+            </span>
+            <span className="text-[10px] text-muted-foreground">
+              {locale === "ru"
+                ? "Кроссплатформенный онлайн-тест (@Astelytics_ID_bot)"
+                : "Cross-platform online test (@Astelytics_ID_bot)"}
+            </span>
+          </a>
+        </DropdownMenuItem>
+
               </span>
             </span>
             <span className="text-[10px] text-muted-foreground">
