@@ -133,7 +133,7 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [demosOpen, setDemosOpen] = useState(false);
   const location = useLocation();
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
 
   function handleSectionClick(event: MouseEvent<HTMLAnchorElement>, hash: string) {
     setOpen(false);
@@ -203,7 +203,9 @@ export function SiteHeader() {
               </span>
             </span>
             <span className="text-[10px] text-muted-foreground">
-              Кроссплатформенный онлайн-тест (@Astelytics_ID_bot)
+              {locale === "ru"
+                ? "Кроссплатформенный онлайн-тест (@Astelytics_ID_bot)"
+                : "Cross-platform online test (@Astelytics_ID_bot)"}
             </span>
           </a>
         </DropdownMenuItem>
@@ -299,7 +301,9 @@ export function SiteHeader() {
                         iOS · PC
                       </span>
                     </span>
-                    <span className="mt-1 block text-[10px] text-muted-foreground">Кроссплатформенный онлайн-тест</span>
+                    <span className="mt-1 block text-[10px] text-muted-foreground">
+                      {locale === "ru" ? "Кроссплатформенный онлайн-тест" : "Cross-platform online test"}
+                    </span>
                   </a>
                 </div>
               </div>
