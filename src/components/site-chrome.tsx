@@ -300,13 +300,13 @@ export function SiteHeader() {
                     {t("demo.web")}
                     <span className="mt-1 block text-[10px] text-muted-foreground">{t("demo.webDescription")}</span>
                   </Link>
-                  <Link to="/mobile-sdk-demo" onClick={() => setOpen(false)}>
-                    {ANDROID_DEMO_LABEL}
+                                  <Link to="/mobile-sdk-demo" onClick={() => setOpen(false)}>
+                    <span className="font-medium text-foreground">Android APK</span>
                     <span className="mt-1 block text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
                   </Link>
                   <a href={TELEGRAM_BOT_URL} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
-                    <span className="flex items-center gap-1.5">
-                      <span>Astelytics ID (Telegram Bot)</span>
+                    <span className="flex items-center gap-1.5 font-medium text-foreground">
+                      <span>Telegram Bot</span>
                       <span className="rounded bg-sky-500/15 px-1 py-0.5 font-mono text-[9px] font-semibold text-sky-400">
                         iOS · PC
                       </span>
@@ -315,6 +315,7 @@ export function SiteHeader() {
                       {locale === "ru" ? "Кроссплатформенный онлайн-тест" : "Cross-platform online test"}
                     </span>
                   </a>
+
                 </div>
               </div>
             </div>
