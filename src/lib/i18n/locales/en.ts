@@ -64,7 +64,7 @@ export const en = {
   "solution.bank.heading": "Banking & eKYC",
   "solution.bank.desc":
     "Secure digital onboarding with biometric liveness, 1:1/1:N face matching, and ID document verification.",
-  "solution.bank.item1": "One-shot & active liveness detection",
+  "solution.bank.item1": "Passive & active liveness detection",
   "solution.bank.item2": "1:1 face verification & 1:N identification",
   "solution.bank.item3": "Deepfake & spoofing defense",
   "solution.bank.item4": "ID document capture & OCR validation",
