@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { useI18n } from "@/lib/i18n";
 import { ANDROID_DEMO_LABEL } from "@/lib/android-demo";
+import { TELEGRAM_BOT_URL } from "@/lib/mobile-release";
 import { LANGUAGES } from "@/lib/i18n/languages";
 import type { MessageKey } from "@/lib/i18n/locales/en";
 
@@ -186,25 +187,25 @@ export function SiteHeader() {
             <span>{ANDROID_DEMO_LABEL}</span>
             <span className="text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
           </Link>
-          <DropdownMenuItem asChild>
-            <a
-              href="https://t.me/Astelytics_ID_bot"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setOpen(false)}
-              className="flex flex-col items-start gap-1 py-3"
-            >
-              <span className="flex items-center gap-1.5">
-                <span>Astelytics ID (Telegram Bot)</span>
-                <span className="rounded bg-sky-500/15 px-1 py-0.5 font-mono text-[9px] font-semibold text-sky-400">
-                  iOS · PC
-                </span>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <a
+            href={TELEGRAM_BOT_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
+            className="flex flex-col items-start gap-1 py-3"
+          >
+            <span className="flex items-center gap-1.5">
+              <span>Astelytics ID (Telegram Bot)</span>
+              <span className="rounded bg-sky-500/15 px-1 py-0.5 font-mono text-[9px] font-semibold text-sky-400">
+                iOS · PC
               </span>
-              <span className="text-[10px] text-muted-foreground">
-                Кроссплатформенный онлайн-тест (@Astelytics_ID_bot)
-              </span>
-            </a>
-          </DropdownMenuItem>
+            </span>
+            <span className="text-[10px] text-muted-foreground">
+              Кроссплатформенный онлайн-тест (@Astelytics_ID_bot)
+            </span>
+          </a>
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
@@ -291,6 +292,15 @@ export function SiteHeader() {
                     {ANDROID_DEMO_LABEL}
                     <span className="mt-1 block text-[10px] text-muted-foreground">{t("demo.mobileDescription")}</span>
                   </Link>
+                  <a href={TELEGRAM_BOT_URL} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
+                    <span className="flex items-center gap-1.5">
+                      <span>Astelytics ID (Telegram Bot)</span>
+                      <span className="rounded bg-sky-500/15 px-1 py-0.5 font-mono text-[9px] font-semibold text-sky-400">
+                        iOS · PC
+                      </span>
+                    </span>
+                    <span className="mt-1 block text-[10px] text-muted-foreground">Кроссплатформенный онлайн-тест</span>
+                  </a>
                 </div>
               </div>
             </div>
