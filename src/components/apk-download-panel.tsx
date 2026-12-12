@@ -29,7 +29,7 @@ const FEATURE_TITLES: Record<string, { ru: string; en: string }> = {
 
 /** QR code, copy link and direct download for the APK hosted on the site's CDN. */
 export function ApkDownloadPanel() {
-  const { t, locale } = useI18n();
+  const { t, language: locale } = useI18n();
   const [copied, setCopied] = useState(false);
 
   async function copy() {
