@@ -69,7 +69,7 @@ const scenarios = [
 ] as const;
 
 function MobileSdkDemo() {
-  const { t, locale } = useI18n();
+  const { t, language: locale } = useI18n();
   return (
     <main>
       <section className="mx-auto max-w-7xl px-6 pb-10 pt-12 sm:pt-16">
