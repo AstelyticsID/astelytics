@@ -68,7 +68,7 @@ export const pt: LocaleMessages = {
   "solution.bank.item3": "Proteção contra falsificações sintéticas e ataques de apresentação",
   "solution.bank.item4": "Captura de documentos de identificação e validação por OCR",
   "solution.bank.item5": "Verificação em menos de um segundo (< 1 s)",
-  "solution.retail.label": "Comércio a retalho e empresas",
+  "solution.retail.label": "Retalho e empresas",
   "solution.retail.heading": "Comércio a retalho e empresas",
   "solution.retail.desc":
     "Análise de vídeo com IA em tempo real para fluxo de visitantes, mapas térmicos, monitorização de filas, dados demográficos e segurança no trabalho.",

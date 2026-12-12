@@ -68,7 +68,7 @@ export const ms: LocaleMessages = {
   "solution.bank.item3": "Perlindungan daripada pemalsuan mendalam dan penyamaran biometrik",
   "solution.bank.item4": "Tangkapan dokumen pengenalan dan pengesahan OCR",
   "solution.bank.item5": "Pengesahan dalam masa kurang daripada 1 saat (< 1s)",
-  "solution.retail.label": "Peruncitan dan Perusahaan",
+  "solution.retail.label": "Runcit dan Perusahaan",
   "solution.retail.heading": "Peruncitan dan Perusahaan",
   "solution.retail.desc":
     "Analitik video AI masa nyata untuk jumlah pengunjung, peta haba terma, pemantauan barisan, demografi dan keselamatan tempat kerja.",

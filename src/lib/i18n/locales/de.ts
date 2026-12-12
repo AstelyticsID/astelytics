@@ -68,7 +68,7 @@ export const de: LocaleMessages = {
   "solution.bank.item3": "Schutz vor KI-Fälschungen und Täuschungsangriffen",
   "solution.bank.item4": "Erfassung von Ausweisdokumenten und Validierung durch optische Zeichenerkennung",
   "solution.bank.item5": "Verifizierung in weniger als einer Sekunde (< 1 s)",
-  "solution.retail.label": "Einzelhandel und Unternehmen",
+  "solution.retail.label": "Handel und Unternehmen",
   "solution.retail.heading": "Einzelhandel und Unternehmen",
   "solution.retail.desc":
     "KI-Videoanalysen in Echtzeit für Besucherfrequenz, Wärmebilder, Warteschlangenüberwachung, demografische Daten und Arbeitssicherheit.",

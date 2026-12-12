@@ -227,7 +227,7 @@ function Index() {
               role="tab"
               aria-selected={tab === i}
               onClick={() => setTab(i)}
-              className={`h-auto min-h-10 w-full justify-center whitespace-normal rounded-md border px-3 py-2 text-center text-sm font-semibold transition lg:whitespace-nowrap ${tab === i ? "border-primary bg-primary/10 text-primary hover:bg-primary/15" : "border-border text-muted-foreground hover:border-primary/40 hover:bg-primary/5 hover:text-foreground"}`}
+              className={`h-auto min-h-10 w-full justify-center whitespace-normal break-words rounded-md border px-2 py-2 text-center text-xs leading-tight font-semibold transition sm:text-sm sm:leading-snug ${tab === i ? "border-primary bg-primary/10 text-primary hover:bg-primary/15" : "border-border text-muted-foreground hover:border-primary/40 hover:bg-primary/5 hover:text-foreground"}`}
             >
               {t(s.title)}
             </Button>

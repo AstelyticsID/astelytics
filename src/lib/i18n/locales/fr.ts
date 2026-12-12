@@ -68,7 +68,7 @@ export const fr: LocaleMessages = {
   "solution.bank.item3": "Protection contre les hypertrucages et l’usurpation",
   "solution.bank.item4": "Capture de pièces d’identité et validation par reconnaissance optique de caractères",
   "solution.bank.item5": "Vérification en moins d’une seconde (< 1 s)",
-  "solution.retail.label": "Commerce de détail et entreprises",
+  "solution.retail.label": "Commerce et entreprises",
   "solution.retail.heading": "Commerce de détail et entreprises",
   "solution.retail.desc":
     "Analyse vidéo par IA en temps réel pour la fréquentation, les cartes thermiques, le suivi des files d’attente, les données démographiques et la sécurité au travail.",

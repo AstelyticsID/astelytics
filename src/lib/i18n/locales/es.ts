@@ -68,7 +68,7 @@ export const es: LocaleMessages = {
   "solution.bank.item3": "Protección frente a falsificaciones mediante IA y suplantaciones",
   "solution.bank.item4": "Captura de documentos de identidad y validación mediante reconocimiento óptico de caracteres",
   "solution.bank.item5": "Verificación en menos de un segundo (< 1 s)",
-  "solution.retail.label": "Comercio minorista y empresas",
+  "solution.retail.label": "Comercio y empresas",
   "solution.retail.heading": "Comercio minorista y empresas",
   "solution.retail.desc":
     "Analítica de vídeo con IA en tiempo real para afluencia, mapas térmicos, supervisión de colas, datos demográficos y seguridad laboral.",

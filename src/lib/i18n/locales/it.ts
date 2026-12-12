@@ -69,7 +69,7 @@ export const it: LocaleMessages = {
   "solution.bank.item4":
     "Acquisizione dei documenti di identità e convalida tramite riconoscimento ottico dei caratteri",
   "solution.bank.item5": "Verifica in meno di un secondo (< 1 s)",
-  "solution.retail.label": "Commercio al dettaglio e imprese",
+  "solution.retail.label": "Retail e imprese",
   "solution.retail.heading": "Commercio al dettaglio e imprese",
   "solution.retail.desc":
     "Analisi video con IA in tempo reale per affluenza, mappe di calore, monitoraggio delle code, dati demografici e sicurezza sul lavoro.",

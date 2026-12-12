@@ -68,7 +68,7 @@ export const tr: LocaleMessages = {
   "solution.bank.item3": "Yapay sahte içerik ve biyometrik aldatma saldırılarına karşı koruma",
   "solution.bank.item4": "Kimlik belgesi görüntüleme ve optik karakter tanıma ile doğrulama",
   "solution.bank.item5": "Bir saniyeden kısa sürede doğrulama (< 1 sn)",
-  "solution.retail.label": "Perakende ve Kurumsal İşletmeler",
+  "solution.retail.label": "Perakende ve Kurumsal",
   "solution.retail.heading": "Perakende ve Kurumsal İşletmeler",
   "solution.retail.desc":
     "Ziyaretçi trafiği, ısı haritaları, kuyruk takibi, demografik veriler ve iş yeri güvenliği için gerçek zamanlı yapay zekâ destekli video analitiği.",
