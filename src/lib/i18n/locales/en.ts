@@ -188,7 +188,7 @@ export const en = {
   "mobile.kicker": "MOBILE BIOMETRICS SDK",
   "mobile.title": "Astelytics Mobile SDK Demo",
   "mobile.subtitle":
-    "Experience enterprise facial recognition, 1:1/1:N matching, and passive liveness detection directly on your Android smartphone.",
+    "Experience enterprise facial recognition, 1:1/1:N matching, active & passive liveness detection directly on your Android smartphone.",
   "mobile.scenariosAria": "Mobile SDK demonstration scenarios",
   "mobile.testLabel": "WHAT YOU CAN TEST",
   "mobile.included":
