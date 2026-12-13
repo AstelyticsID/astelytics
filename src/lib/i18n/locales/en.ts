@@ -187,8 +187,7 @@ export const en = {
 
   "mobile.kicker": "MOBILE BIOMETRICS SDK",
   "mobile.title": "Astelytics Mobile SDK Demo",
-  "mobile.subtitle":
-    "Experience enterprise facial recognition, 1:1/1:N matching, active & passive liveness detection directly on your Android smartphone.",
+  "mobile.subtitle": "Experience enterprise facial recognition, 1:1/1:N matching, and passive & active liveness detection directly on your Android smartphone.",
   "mobile.scenariosAria": "Mobile SDK demonstration scenarios",
   "mobile.testLabel": "WHAT YOU CAN TEST",
   "mobile.included":
@@ -510,6 +509,18 @@ export const en = {
   "uvp.preset.plate": "License plate DXB A-48291",
   "uvp.preset.watchlist": "Watchlist face match in terminal",
   "uvp.preset.crowd": "Crowd density at service bay",
+  "telegram.title": "Telegram Bot",
+  "telegram.description": "Cross-platform online test",
+  "telegram.alternateTitle": "No Android device? Test on iPhone, iPad, or desktop",
+  "telegram.alternateText": "Try biometric features in the official Telegram bot without installing an APK",
+  "telegram.launch": "Launch {handle} in Telegram →",
+  "android.scan": "SCAN · ANDROID APK",
+  "android.onDevice": "ANDROID · ON-DEVICE",
+  "android.f1Title": "Passive & active liveness detection",
+  "android.f2Title": "Deepfake Defense",
+  "android.f3Title": "1:1 & 1:N Face Matching",
+  "android.f4Title": "Document Capture & OCR",
+
 } as const;
 
 export type MessageKey = keyof typeof en;

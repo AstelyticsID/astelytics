@@ -63,7 +63,7 @@ export const ms: LocaleMessages = {
   "solution.bank.heading": "Perbankan dan eKYC",
   "solution.bank.desc":
     "Pendaftaran digital yang selamat dengan pengesanan kehadiran hidup biometrik, pemadanan wajah 1:1/1:N dan pengesahan dokumen pengenalan.",
-  "solution.bank.item1": "Pengesanan kehadiran hidup melalui satu tangkapan imej dan secara aktif",
+  "solution.bank.item1": "Pengesanan kehadiran hidup secara pasif dan aktif",
   "solution.bank.item2": "Pengesahan wajah 1:1 dan pengenalpastian 1:N",
   "solution.bank.item3": "Perlindungan daripada pemalsuan mendalam dan penyamaran biometrik",
   "solution.bank.item4": "Tangkapan dokumen pengenalan dan pengesahan OCR",
@@ -184,8 +184,7 @@ export const ms: LocaleMessages = {
   "face.mobileLink": "Perlu menguji pada peranti? Beralih ke Demo SDK Mudah Alih (Android APK) →",
   "mobile.kicker": "SDK BIOMETRIK MUDAH ALIH",
   "mobile.title": "Demo SDK Mudah Alih Astelytics",
-  "mobile.subtitle":
-    "Alami pengecaman wajah perusahaan, pemadanan 1:1/1:N dan pengesanan kehadiran hidup pasif terus pada telefon pintar Android anda.",
+  "mobile.subtitle": "Cuba pengecaman wajah perusahaan, padanan 1:1/1:N serta pengesanan kehadiran hidup secara pasif dan aktif terus pada telefon pintar Android anda.",
   "mobile.scenariosAria": "Senario demonstrasi SDK mudah alih",
   "mobile.testLabel": "PERKARA YANG BOLEH ANDA UJI",
   "mobile.included":
@@ -509,4 +508,16 @@ export const ms: LocaleMessages = {
   "uvp.preset.plate": "Nombor plat kenderaan DXB A-48291",
   "uvp.preset.watchlist": "Padanan senarai pemerhatian: sasaran dikesan di terminal",
   "uvp.preset.crowd": "Ketumpatan orang ramai di kawasan perkhidmatan",
+  "telegram.title": "Bot Telegram",
+  "telegram.description": "Ujian dalam talian merentas platform",
+  "telegram.alternateTitle": "Tiada peranti Android? Cuba pada iPhone, iPad atau komputer",
+  "telegram.alternateText": "Cuba ciri biometrik dalam bot Telegram rasmi tanpa memasang APK",
+  "telegram.launch": "Buka {handle} dalam Telegram →",
+  "android.scan": "IMBAS · ANDROID APK",
+  "android.onDevice": "ANDROID · PADA PERANTI",
+  "android.f1Title": "Pengesanan kehadiran hidup secara pasif dan aktif",
+  "android.f2Title": "Perlindungan daripada deepfake",
+  "android.f3Title": "Padanan wajah 1:1 dan 1:N",
+  "android.f4Title": "Tangkapan dokumen dan OCR",
+
 };

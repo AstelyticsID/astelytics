@@ -63,7 +63,7 @@ export const pt: LocaleMessages = {
   "solution.bank.heading": "Banca e eKYC",
   "solution.bank.desc":
     "Adesão digital segura com deteção biométrica de prova de vida, comparação facial 1:1/1:N e verificação de documentos de identificação.",
-  "solution.bank.item1": "Deteção de prova de vida com captura única e modo ativo",
+  "solution.bank.item1": "Deteção de prova de vida passiva e ativa",
   "solution.bank.item2": "Verificação facial 1:1 e identificação 1:N",
   "solution.bank.item3": "Proteção contra falsificações sintéticas e ataques de apresentação",
   "solution.bank.item4": "Captura de documentos de identificação e validação por OCR",
@@ -183,8 +183,7 @@ export const pt: LocaleMessages = {
   "face.mobileLink": "Precisa de testar no dispositivo? Aceda à demonstração do SDK móvel (Android APK) →",
   "mobile.kicker": "SDK DE BIOMETRIA MÓVEL",
   "mobile.title": "Demonstração do SDK móvel Astelytics",
-  "mobile.subtitle":
-    "Experimente reconhecimento facial empresarial, comparação 1:1/1:N e deteção passiva de prova de vida diretamente no seu smartphone Android.",
+  "mobile.subtitle": "Experimente o reconhecimento facial empresarial, a comparação 1:1/1:N e a deteção de prova de vida passiva e ativa diretamente no seu smartphone Android.",
   "mobile.scenariosAria": "Cenários de demonstração do SDK móvel",
   "mobile.testLabel": "O QUE PODE TESTAR",
   "mobile.included":
@@ -510,4 +509,16 @@ export const pt: LocaleMessages = {
   "uvp.preset.plate": "Matrícula do veículo DXB A-48291",
   "uvp.preset.watchlist": "Correspondência na lista de vigilância: suspeito detetado no terminal",
   "uvp.preset.crowd": "Densidade de multidão na baía de serviços",
+  "telegram.title": "Bot do Telegram",
+  "telegram.description": "Teste online multiplataforma",
+  "telegram.alternateTitle": "Sem dispositivo Android? Teste no iPhone, iPad ou computador",
+  "telegram.alternateText": "Teste as funcionalidades biométricas no bot oficial do Telegram sem instalar um APK",
+  "telegram.launch": "Abrir {handle} no Telegram →",
+  "android.scan": "LER CÓDIGO · ANDROID APK",
+  "android.onDevice": "ANDROID · NO DISPOSITIVO",
+  "android.f1Title": "Deteção de prova de vida passiva e ativa",
+  "android.f2Title": "Proteção contra deepfakes",
+  "android.f3Title": "Comparação facial 1:1 e 1:N",
+  "android.f4Title": "Captura de documentos e OCR",
+
 };

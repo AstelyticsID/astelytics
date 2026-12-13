@@ -63,7 +63,7 @@ export const hi: LocaleMessages = {
   "solution.bank.heading": "बैंकिंग और eKYC",
   "solution.bank.desc":
     "बायोमेट्रिक जीवंतता जाँच, 1:1/1:N चेहरा मिलान और पहचान दस्तावेज़ सत्यापन के साथ सुरक्षित डिजिटल ग्राहक पंजीकरण।",
-  "solution.bank.item1": "एकल कैप्चर और सक्रिय जीवंतता जाँच",
+  "solution.bank.item1": "निष्क्रिय और सक्रिय जीवंतता जाँच",
   "solution.bank.item2": "1:1 चेहरा सत्यापन और 1:N पहचान निर्धारण",
   "solution.bank.item3": "डीपफ़ेक और पहचान जालसाज़ी से सुरक्षा",
   "solution.bank.item4": "पहचान दस्तावेज़ कैप्चर और ऑप्टिकल अक्षर पहचान से सत्यापन",
@@ -178,8 +178,7 @@ export const hi: LocaleMessages = {
   "face.mobileLink": "डिवाइस पर परीक्षण चाहिए? मोबाइल एसडीके डेमो (Android APK) पर जाएँ →",
   "mobile.kicker": "मोबाइल बायोमेट्रिक्स एसडीके",
   "mobile.title": "Astelytics मोबाइल एसडीके डेमो",
-  "mobile.subtitle":
-    "अपने एंड्रॉइड स्मार्टफ़ोन पर सीधे उद्यम चेहरा पहचान, 1:1/1:N मिलान और निष्क्रिय जीवंतता जाँच का अनुभव लें।",
+  "mobile.subtitle": "अपने Android स्मार्टफ़ोन पर सीधे उद्यम-स्तरीय चेहरा पहचान, 1:1/1:N मिलान तथा निष्क्रिय और सक्रिय जीवंतता जाँच का अनुभव लें।",
   "mobile.scenariosAria": "मोबाइल एसडीके प्रदर्शन परिदृश्य",
   "mobile.testLabel": "आप क्या परीक्षण कर सकते हैं",
   "mobile.included":
@@ -501,4 +500,16 @@ export const hi: LocaleMessages = {
   "uvp.preset.plate": "वाहन नंबर प्लेट DXB A-48291",
   "uvp.preset.watchlist": "वॉचलिस्ट मिलान: टर्मिनल में संदिग्ध व्यक्ति की पहचान",
   "uvp.preset.crowd": "सर्विस बे में भीड़ का घनत्व",
+  "telegram.title": "Telegram बॉट",
+  "telegram.description": "कई प्लेटफ़ॉर्म पर ऑनलाइन परीक्षण",
+  "telegram.alternateTitle": "Android डिवाइस नहीं है? iPhone, iPad या कंप्यूटर पर आज़माएँ",
+  "telegram.alternateText": "APK इंस्टॉल किए बिना आधिकारिक Telegram बॉट में बायोमेट्रिक सुविधाएँ आज़माएँ",
+  "telegram.launch": "Telegram में {handle} खोलें →",
+  "android.scan": "स्कैन करें · ANDROID APK",
+  "android.onDevice": "ANDROID · डिवाइस पर",
+  "android.f1Title": "निष्क्रिय और सक्रिय जीवंतता जाँच",
+  "android.f2Title": "डीपफेक से सुरक्षा",
+  "android.f3Title": "1:1 और 1:N चेहरा मिलान",
+  "android.f4Title": "दस्तावेज़ कैप्चर और OCR",
+
 };

@@ -63,7 +63,7 @@ export const es: LocaleMessages = {
   "solution.bank.heading": "Banca y eKYC",
   "solution.bank.desc":
     "Alta digital segura con detección biométrica de presencia real, cotejo facial 1:1/1:N y verificación de documentos de identidad.",
-  "solution.bank.item1": "Detección de presencia real mediante una sola captura y mediante interacción activa",
+  "solution.bank.item1": "Detección de vida pasiva y activa",
   "solution.bank.item2": "Verificación facial 1:1 e identificación 1:N",
   "solution.bank.item3": "Protección frente a falsificaciones mediante IA y suplantaciones",
   "solution.bank.item4": "Captura de documentos de identidad y validación mediante reconocimiento óptico de caracteres",
@@ -187,8 +187,7 @@ export const es: LocaleMessages = {
   "face.mobileLink": "¿Necesita probarlo en el dispositivo? Acceda a la demostración del kit móvil (Android APK) →",
   "mobile.kicker": "KIT DE DESARROLLO DE BIOMETRÍA MÓVIL",
   "mobile.title": "Demostración del kit de desarrollo móvil de Astelytics",
-  "mobile.subtitle":
-    "Experimente el reconocimiento facial empresarial, el cotejo 1:1/1:N y la detección pasiva de presencia real directamente en su teléfono Android.",
+  "mobile.subtitle": "Experimente el reconocimiento facial empresarial, la comparación 1:1/1:N y la detección de vida pasiva y activa directamente en su teléfono Android.",
   "mobile.scenariosAria": "Escenarios de demostración del kit de desarrollo móvil",
   "mobile.testLabel": "QUÉ PUEDE PROBAR",
   "mobile.included":
@@ -515,4 +514,16 @@ export const es: LocaleMessages = {
   "uvp.preset.plate": "Matrícula DXB A-48291",
   "uvp.preset.watchlist": "Coincidencia con lista de búsqueda: sujeto localizado en la terminal",
   "uvp.preset.crowd": "Densidad de personas en la bahía de servicio",
+  "telegram.title": "Bot de Telegram",
+  "telegram.description": "Prueba en línea multiplataforma",
+  "telegram.alternateTitle": "¿No tiene un dispositivo Android? Pruebe en iPhone, iPad u ordenador",
+  "telegram.alternateText": "Pruebe las funciones biométricas en el bot oficial de Telegram sin instalar un APK",
+  "telegram.launch": "Abrir {handle} en Telegram →",
+  "android.scan": "ESCANEAR · ANDROID APK",
+  "android.onDevice": "ANDROID · EN EL DISPOSITIVO",
+  "android.f1Title": "Detección de vida pasiva y activa",
+  "android.f2Title": "Protección contra deepfakes",
+  "android.f3Title": "Comparación facial 1:1 y 1:N",
+  "android.f4Title": "Captura de documentos y OCR",
+
 };

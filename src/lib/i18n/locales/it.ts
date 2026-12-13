@@ -63,7 +63,7 @@ export const it: LocaleMessages = {
   "solution.bank.heading": "Banche ed eKYC",
   "solution.bank.desc":
     "Acquisizione digitale sicura dei clienti con rilevamento biometrico della presenza reale, confronto facciale 1:1/1:N e verifica dei documenti di identità.",
-  "solution.bank.item1": "Rilevamento della presenza reale con singola acquisizione e modalità attiva",
+  "solution.bank.item1": "Rilevamento della presenza reale passivo e attivo",
   "solution.bank.item2": "Verifica facciale 1:1 e identificazione 1:N",
   "solution.bank.item3": "Protezione da deepfake e tentativi di contraffazione biometrica",
   "solution.bank.item4":
@@ -186,8 +186,7 @@ export const it: LocaleMessages = {
   "face.mobileLink": "Vuoi eseguire test sul dispositivo? Passa alla demo SDK mobile (Android APK) →",
   "mobile.kicker": "SDK BIOMETRICO MOBILE",
   "mobile.title": "Demo SDK mobile Astelytics",
-  "mobile.subtitle":
-    "Prova riconoscimento facciale aziendale, confronto 1:1/1:N e rilevamento passivo della presenza reale direttamente sul tuo smartphone Android.",
+  "mobile.subtitle": "Provi il riconoscimento facciale aziendale, il confronto 1:1/1:N e il rilevamento della presenza reale passivo e attivo direttamente sul suo smartphone Android.",
   "mobile.scenariosAria": "Scenari dimostrativi dell’SDK mobile",
   "mobile.testLabel": "FUNZIONALITÀ DA PROVARE",
   "mobile.included":
@@ -514,4 +513,16 @@ export const it: LocaleMessages = {
   "uvp.preset.plate": "Targa veicolo DXB A-48291",
   "uvp.preset.watchlist": "Corrispondenza watchlist: individuo ricercato rilevato nel terminal",
   "uvp.preset.crowd": "Densità di folla nell'area di servizio",
+  "telegram.title": "Bot Telegram",
+  "telegram.description": "Test online multipiattaforma",
+  "telegram.alternateTitle": "Non ha un dispositivo Android? Provi su iPhone, iPad o computer",
+  "telegram.alternateText": "Provi le funzioni biometriche nel bot ufficiale di Telegram senza installare un APK",
+  "telegram.launch": "Aprire {handle} su Telegram →",
+  "android.scan": "SCANSIONA · ANDROID APK",
+  "android.onDevice": "ANDROID · SUL DISPOSITIVO",
+  "android.f1Title": "Rilevamento della presenza reale passivo e attivo",
+  "android.f2Title": "Protezione dai deepfake",
+  "android.f3Title": "Confronto facciale 1:1 e 1:N",
+  "android.f4Title": "Acquisizione di documenti e OCR",
+
 };

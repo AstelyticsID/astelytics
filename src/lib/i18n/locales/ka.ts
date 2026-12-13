@@ -63,7 +63,7 @@ export const ka: LocaleMessages = {
   "solution.bank.heading": "საბანკო სფერო და eKYC",
   "solution.bank.desc":
     "უსაფრთხო ციფრული რეგისტრაცია ბიომეტრიული სიცოცხლისუნარიანობის შემოწმებით, სახეების 1:1/1:N შედარებითა და პირადობის დამადასტურებელი დოკუმენტების გადამოწმებით.",
-  "solution.bank.item1": "სიცოცხლისუნარიანობის დადგენა ერთი კადრით და აქტიური შემოწმებით",
+  "solution.bank.item1": "სიცოცხლისუნარიანობის პასიური და აქტიური შემოწმება",
   "solution.bank.item2": "სახის 1:1 ვერიფიკაცია და 1:N იდენტიფიკაცია",
   "solution.bank.item3": "დაცვა დიპფეიკებისა და ბიომეტრიული გაყალბებისგან",
   "solution.bank.item4": "პირადობის დოკუმენტის გადაღება და OCR-ით გადამოწმება",
@@ -185,8 +185,7 @@ export const ka: LocaleMessages = {
   "face.mobileLink": "გსურთ ტესტირება უშუალოდ მოწყობილობაზე? გადადით მობილური SDK-ის დემოზე (Android APK) →",
   "mobile.kicker": "მობილური ბიომეტრიის SDK",
   "mobile.title": "Astelytics-ის მობილური SDK-ის დემო",
-  "mobile.subtitle":
-    "გამოსცადეთ კორპორაციული დონის სახის ამოცნობა, 1:1/1:N შედარება და სიცოცხლისუნარიანობის პასიური შემოწმება უშუალოდ თქვენს Android სმარტფონზე.",
+  "mobile.subtitle": "გამოცადეთ სახის ამოცნობა საწარმოებისთვის, 1:1/1:N შედარება და სიცოცხლისუნარიანობის პასიური და აქტიური შემოწმება უშუალოდ თქვენს Android სმარტფონზე.",
   "mobile.scenariosAria": "მობილური SDK-ის დემონსტრაციის სცენარები",
   "mobile.testLabel": "რისი გამოცდა შეგიძლიათ",
   "mobile.included":
@@ -510,4 +509,16 @@ export const ka: LocaleMessages = {
   "uvp.preset.plate": "სანომრე ნიშანი DXB A-48291",
   "uvp.preset.watchlist": "ძებნილთა სიის დამთხვევა: ეჭვმიტანილი დაფიქსირდა ტერმინალში",
   "uvp.preset.crowd": "ხალხის სიმჭიდროვე მომსახურების ზონაში",
+  "telegram.title": "Telegram ბოტი",
+  "telegram.description": "ონლაინ ტესტი სხვადასხვა პლატფორმაზე",
+  "telegram.alternateTitle": "არ გაქვთ Android მოწყობილობა? გამოცადეთ iPhone-ზე, iPad-ზე ან კომპიუტერზე",
+  "telegram.alternateText": "გამოცადეთ ბიომეტრიული ფუნქციები ოფიციალურ Telegram ბოტში APK-ის დაყენების გარეშე",
+  "telegram.launch": "გახსენით {handle} Telegram-ში →",
+  "android.scan": "სკანირება · ANDROID APK",
+  "android.onDevice": "ANDROID · მოწყობილობაზე",
+  "android.f1Title": "სიცოცხლისუნარიანობის პასიური და აქტიური შემოწმება",
+  "android.f2Title": "დიფფეიკისგან დაცვა",
+  "android.f3Title": "სახის შედარება 1:1 და 1:N",
+  "android.f4Title": "დოკუმენტის გადაღება და OCR",
+
 };

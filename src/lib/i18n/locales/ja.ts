@@ -63,7 +63,7 @@ export const ja: LocaleMessages = {
   "solution.bank.heading": "銀行・eKYC",
   "solution.bank.desc":
     "生体ライブネス検知、1:1/1:N 顔照合、本人確認書類の検証により、安全なオンライン顧客登録を実現します。",
-  "solution.bank.item1": "単一画像でのライブネス検知とアクティブ型ライブネス検知",
+  "solution.bank.item1": "パッシブ型・アクティブ型ライブネス検知",
   "solution.bank.item2": "1:1 顔照合と 1:N 個人識別",
   "solution.bank.item3": "ディープフェイクとなりすましへの対策",
   "solution.bank.item4": "本人確認書類の撮影と OCR 検証",
@@ -176,8 +176,7 @@ export const ja: LocaleMessages = {
   "face.mobileLink": "端末上でのテストをご希望ですか？モバイル SDK デモ（Android APK）へ →",
   "mobile.kicker": "モバイル生体認証 SDK",
   "mobile.title": "Astelytics モバイル SDK デモ",
-  "mobile.subtitle":
-    "お使いの Android スマートフォンで、企業向け顔認識、1:1/1:N 照合、パッシブ型ライブネス検知を直接お試しいただけます。",
+  "mobile.subtitle": "企業向け顔認識、1:1/1:N 照合、パッシブ型・アクティブ型ライブネス検知を Android スマートフォンで直接お試しください。",
   "mobile.scenariosAria": "モバイル SDK のデモシナリオ",
   "mobile.testLabel": "お試しいただける機能",
   "mobile.included":
@@ -495,4 +494,16 @@ export const ja: LocaleMessages = {
   "uvp.preset.plate": "ナンバープレート DXB A-48291",
   "uvp.preset.watchlist": "手配者リスト照合：ターミナル内で警戒対象者を検知",
   "uvp.preset.crowd": "サービスベイの人員混雑密度",
+  "telegram.title": "Telegram ボット",
+  "telegram.description": "クロスプラットフォームのオンラインテスト",
+  "telegram.alternateTitle": "Android 端末がなくても、iPhone、iPad、パソコンで試せます",
+  "telegram.alternateText": "APK をインストールせずに、公式 Telegram ボットで生体認証機能をお試しください",
+  "telegram.launch": "Telegram で {handle} を開く →",
+  "android.scan": "スキャン · ANDROID APK",
+  "android.onDevice": "ANDROID · 端末上で実行",
+  "android.f1Title": "パッシブ型・アクティブ型ライブネス検知",
+  "android.f2Title": "ディープフェイク対策",
+  "android.f3Title": "1:1・1:N 顔照合",
+  "android.f4Title": "書類撮影・OCR",
+
 };

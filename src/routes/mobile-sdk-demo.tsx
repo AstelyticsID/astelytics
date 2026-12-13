@@ -3,7 +3,7 @@ import { Check, Cpu, Globe, Send, Smartphone } from "lucide-react";
 import { SdkScenarioVisual } from "@/components/sdk-scenario-visual";
 import { ApkDownloadPanel } from "@/components/apk-download-panel";
 import { ANDROID_DEMO_LABEL } from "@/lib/android-demo";
-import { TELEGRAM_BOT_URL } from "@/lib/mobile-release";
+import { TELEGRAM_BOT_URL, TELEGRAM_BOT_HANDLE } from "@/lib/mobile-release";
 import { PrivacyTrustStrip } from "@/components/privacy-trust-strip";
 import { NistBenchmarkPanel } from "@/components/nist-benchmarks";
 import { useI18n } from "@/lib/i18n";
@@ -16,13 +16,13 @@ export const Route = createFileRoute("/mobile-sdk-demo")({
       {
         name: "description",
         content:
-          "Explore banking, digital government, and investigation demonstration scenarios with face matching and passive liveness detection in the Astelytics ID Android demo app.",
+          "Explore banking, digital government, and investigation demonstration scenarios with face matching and passive & active liveness detection in the Astelytics ID Android demo app.",
       },
       { property: "og:title", content: "Astelytics ID — Android Biometrics Demo" },
       {
         property: "og:description",
         content:
-          "Download the Android demo to experience facial recognition, 1:1/1:N matching, and passive liveness detection on your smartphone.",
+          "Download the Android demo to experience facial recognition, 1:1/1:N matching, and passive & active liveness detection on your smartphone.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://astelytics-demo-beacon.lovable.app/mobile-sdk-demo" },
@@ -69,7 +69,7 @@ const scenarios = [
 ] as const;
 
 function MobileSdkDemo() {
-  const { t, language: locale } = useI18n();
+  const { t } = useI18n();
   return (
     <main>
       <section className="mx-auto max-w-7xl px-6 pb-10 pt-12 sm:pt-16">
@@ -96,9 +96,9 @@ function MobileSdkDemo() {
             className="inline-flex items-center gap-2 rounded-full border border-sky-400/40 bg-sky-500/10 px-4 py-2 text-sm font-semibold text-sky-400 transition-colors hover:bg-sky-500/20"
           >
             <Send className="h-4 w-4" />
-            <span>Telegram Bot (@Astelytics_ID_bot)</span>
+            <span>{t("telegram.title")} ({TELEGRAM_BOT_HANDLE})</span>
             <span className="rounded bg-sky-400/20 px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider text-sky-300">
-              iOS / Desktop
+              iOS · PC
             </span>
           </a>
         </div>
@@ -155,14 +155,10 @@ function MobileSdkDemo() {
           <ApkDownloadPanel />
           <div className="mt-6 rounded-xl border border-sky-500/30 bg-sky-500/5 p-4 text-center sm:p-5">
             <p className="text-sm font-semibold text-foreground">
-              {locale === "ru"
-                ? "Нет смартфона на Android? Тестируйте на iPhone, iPad или компьютере"
-                : "No Android device? Test on iPhone, iPad, or desktop"}
+              {t("telegram.alternateTitle")}
             </p>
             <p className="mt-1 text-xs text-muted-foreground">
-              {locale === "ru"
-                ? "Все биометрические проверки доступны в официальном Telegram-боте без установки APK"
-                : "All biometric checks are available in the official Telegram bot without installing an APK"}
+              {t("telegram.alternateText")}
             </p>
             <a
               href={TELEGRAM_BOT_URL}
@@ -171,9 +167,7 @@ function MobileSdkDemo() {
               className="mt-3 inline-flex items-center gap-2 rounded-lg border border-sky-400/50 bg-sky-500/20 px-4 py-2 text-xs font-semibold text-sky-300 transition-colors hover:bg-sky-500/30"
             >
               <Send className="h-3.5 w-3.5" />
-              {locale === "ru"
-                ? "Запустить @Astelytics_ID_bot в Telegram →"
-                : "Launch @Astelytics_ID_bot in Telegram →"}
+              {t("telegram.launch", { handle: TELEGRAM_BOT_HANDLE })}
             </a>
           </div>
           <Link to="/face-live-demo" className="mt-5 block text-xs leading-relaxed text-primary">

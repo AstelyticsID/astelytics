@@ -8,28 +8,9 @@ import { MOBILE_APK_URL } from "@/lib/mobile-release";
 
 const ICONS = [ScanFace, ShieldAlert, Users, FileScan];
 
-const FEATURE_TITLES: Record<string, { ru: string; en: string }> = {
-  "Active & Passive Liveness": {
-    ru: "Активный и пассивный Liveness",
-    en: "Active & Passive Liveness",
-  },
-  "Deepfake Defense": {
-    ru: "Защита от дипфейков",
-    en: "Deepfake Defense",
-  },
-  "1:1 & 1:N Face Matching": {
-    ru: "Сравнение лиц 1:1 и 1:N",
-    en: "1:1 & 1:N Face Matching",
-  },
-  "Document Capture & OCR": {
-    ru: "Распознавание документов и OCR",
-    en: "Document Capture & OCR",
-  },
-};
-
 /** QR code, copy link and direct download for the APK hosted on the site's CDN. */
 export function ApkDownloadPanel() {
-  const { t, language: locale } = useI18n();
+  const { t } = useI18n();
   const [copied, setCopied] = useState(false);
 
   async function copy() {
@@ -62,12 +43,12 @@ export function ApkDownloadPanel() {
           />
         </div>
         <p className="mt-3 text-center font-mono text-[10px] text-primary">
-          {locale === "ru" ? "СКАНИРОВАТЬ · ANDROID APK" : "SCAN · ANDROID APK"}
+          {t("android.scan")}
         </p>
       </div>
       <div className="min-w-0">
         <p className="font-mono text-[10px] tracking-widest text-primary">
-          {locale === "ru" ? "ANDROID · НА УСТРОЙСТВЕ" : "ANDROID · ON-DEVICE"}
+          {t("android.onDevice")}
         </p>
         <h3 className="mt-2 text-xl font-bold">{ANDROID_DEMO_LABEL}</h3>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t("android.subtitle")}</p>
@@ -75,12 +56,11 @@ export function ApkDownloadPanel() {
         <ul className="mt-3 grid gap-2 sm:grid-cols-2">
           {ANDROID_DEMO_FEATURES.map((f, i) => {
             const I = ICONS[i] ?? ScanFace;
-            const localizedTitle = FEATURE_TITLES[f.title]?.[locale === "ru" ? "ru" : "en"] ?? f.title;
             return (
               <li key={f.title} className="flex min-w-0 gap-2 rounded-lg border border-border bg-secondary/20 p-2.5">
                 <I className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                 <span className="min-w-0">
-                  <span className="block text-xs font-semibold">{localizedTitle}</span>
+                  <span className="block text-xs font-semibold">{t(f.titleKey)}</span>
                   <span className="mt-0.5 block text-[11px] leading-snug text-muted-foreground">{t(f.text)}</span>
                 </span>
               </li>

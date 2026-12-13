@@ -64,7 +64,7 @@ export const ru: LocaleMessages = {
   "solution.bank.heading": "Банки и eKYC",
   "solution.bank.desc":
     "Безопасное дистанционное подключение клиентов с биометрической проверкой живого присутствия, сопоставлением лиц 1:1/1:N и проверкой документов.",
-  "solution.bank.item1": "Однокадровая и активная проверка живого присутствия",
+  "solution.bank.item1": "Пассивная и активная проверка живого присутствия",
   "solution.bank.item2": "Верификация лиц 1:1 и идентификация 1:N",
   "solution.bank.item3": "Защита от дипфейков и подмены биометрии",
   "solution.bank.item4": "Захват документов и проверка с помощью OCR",
@@ -184,8 +184,7 @@ export const ru: LocaleMessages = {
   "face.mobileLink": "Нужно тестирование на устройстве? Перейдите к демонстрации мобильного SDK (Android APK) →",
   "mobile.kicker": "МОБИЛЬНЫЙ БИОМЕТРИЧЕСКИЙ SDK",
   "mobile.title": "Демонстрация мобильного SDK Astelytics",
-  "mobile.subtitle":
-    "Оцените корпоративное распознавание лиц, сопоставление 1:1/1:N, активную и пассивную проверку живого присутствия непосредственно на смартфоне Android.",
+  "mobile.subtitle": "Оцените корпоративное распознавание лиц, сопоставление 1:1/1:N, пассивную и активную проверку живого присутствия непосредственно на смартфоне Android.",
   "mobile.scenariosAria": "Демонстрационные сценарии мобильного SDK",
   "mobile.testLabel": "ЧТО МОЖНО ПРОТЕСТИРОВАТЬ",
   "mobile.included":
@@ -510,4 +509,16 @@ export const ru: LocaleMessages = {
   "uvp.preset.plate": "Номерной знак DXB A-48291",
   "uvp.preset.watchlist": "Поиск подозреваемого по списку наблюдения в терминале",
   "uvp.preset.crowd": "Плотность скопления людей в сервисной зоне",
+  "telegram.title": "Telegram-бот",
+  "telegram.description": "Кроссплатформенный онлайн-тест",
+  "telegram.alternateTitle": "Нет смартфона на Android? Тестируйте на iPhone, iPad или компьютере",
+  "telegram.alternateText": "Попробуйте биометрические функции в официальном Telegram-боте без установки APK",
+  "telegram.launch": "Запустить {handle} в Telegram →",
+  "android.scan": "СКАНИРОВАТЬ · ANDROID APK",
+  "android.onDevice": "ANDROID · НА УСТРОЙСТВЕ",
+  "android.f1Title": "Пассивная и активная проверка живого присутствия",
+  "android.f2Title": "Защита от дипфейков",
+  "android.f3Title": "Сравнение лиц 1:1 и 1:N",
+  "android.f4Title": "Распознавание документов и OCR",
+
 };

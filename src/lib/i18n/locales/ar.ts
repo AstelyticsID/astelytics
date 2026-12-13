@@ -63,7 +63,7 @@ export const ar: LocaleMessages = {
   "solution.bank.heading": "الخدمات المصرفية وeKYC",
   "solution.bank.desc":
     "تسجيل رقمي آمن للعملاء مع التحقّق الحيوي من الحضور الفعلي، ومطابقة الوجوه 1:1/1:N، والتحقّق من وثائق الهوية.",
-  "solution.bank.item1": "كشف الحضور الفعلي بلقطة واحدة وبالتفاعل النشط",
+  "solution.bank.item1": "كشف الحيوية السلبي والنشط",
   "solution.bank.item2": "التحقّق من الوجه 1:1 وتحديد الهوية 1:N",
   "solution.bank.item3": "الحماية من التزييف العميق وانتحال الهوية",
   "solution.bank.item4": "التقاط وثائق الهوية والتحقّق منها بالتعرّف الضوئي على المحارف",
@@ -176,8 +176,7 @@ export const ar: LocaleMessages = {
     "هل تحتاج إلى الاختبار على الجهاز؟ انتقل إلى العرض التوضيحي لحزمة تطوير الأجهزة المحمولة (Android APK) ←",
   "mobile.kicker": "حزمة تطوير القياسات الحيوية للأجهزة المحمولة",
   "mobile.title": "عرض توضيحي لحزمة تطوير الأجهزة المحمولة من Astelytics",
-  "mobile.subtitle":
-    "اختبر التعرّف على الوجوه بمستوى المؤسسات، والمطابقة 1:1/1:N، والكشف السلبي عن الحضور الفعلي مباشرةً على هاتفك الذكي بنظام Android.",
+  "mobile.subtitle": "جرّب التعرّف على الوجوه للمؤسسات ومطابقة 1:1/1:N وكشف الحيوية السلبي والنشط مباشرةً على هاتف Android.",
   "mobile.scenariosAria": "سيناريوهات العرض التوضيحي لحزمة تطوير الأجهزة المحمولة",
   "mobile.testLabel": "ما يمكنك اختباره",
   "mobile.included":
@@ -496,4 +495,16 @@ export const ar: LocaleMessages = {
   "uvp.preset.plate": "لوحة المركبة DXB A-48291",
   "uvp.preset.watchlist": "تطابق مع قائمة المطلوبين: رصد شخص مشبوه في صالة الركاب",
   "uvp.preset.crowd": "كثافة الحشود في منطقة الخدمات",
+  "telegram.title": "بوت Telegram",
+  "telegram.description": "اختبار عبر الإنترنت على مختلف المنصات",
+  "telegram.alternateTitle": "ليس لديك جهاز Android؟ جرّب على iPhone أو iPad أو الكمبيوتر",
+  "telegram.alternateText": "جرّب الميزات البيومترية في بوت Telegram الرسمي دون تثبيت APK",
+  "telegram.launch": "افتح {handle} في Telegram →",
+  "android.scan": "امسح الرمز · ANDROID APK",
+  "android.onDevice": "ANDROID · على الجهاز",
+  "android.f1Title": "كشف الحيوية السلبي والنشط",
+  "android.f2Title": "الحماية من التزييف العميق",
+  "android.f3Title": "مطابقة الوجوه 1:1 و1:N",
+  "android.f4Title": "التقاط المستندات وOCR",
+
 };

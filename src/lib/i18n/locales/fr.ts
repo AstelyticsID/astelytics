@@ -63,7 +63,7 @@ export const fr: LocaleMessages = {
   "solution.bank.heading": "Banque et eKYC",
   "solution.bank.desc":
     "Entrée en relation numérique sécurisée avec détection biométrique du vivant, comparaison faciale 1:1/1:N et vérification des pièces d’identité.",
-  "solution.bank.item1": "Détection du vivant sur une seule capture et détection active",
+  "solution.bank.item1": "Détection du vivant passive et active",
   "solution.bank.item2": "Vérification faciale 1:1 et identification 1:N",
   "solution.bank.item3": "Protection contre les hypertrucages et l’usurpation",
   "solution.bank.item4": "Capture de pièces d’identité et validation par reconnaissance optique de caractères",
@@ -187,8 +187,7 @@ export const fr: LocaleMessages = {
   "face.mobileLink": "Besoin de tester sur l’appareil ? Accédez à la démonstration du kit mobile (Android APK) →",
   "mobile.kicker": "KIT DE DÉVELOPPEMENT DE BIOMÉTRIE MOBILE",
   "mobile.title": "Démonstration du kit de développement mobile Astelytics",
-  "mobile.subtitle":
-    "Découvrez la reconnaissance faciale d’entreprise, la comparaison 1:1/1:N et la détection passive du vivant directement sur votre téléphone Android.",
+  "mobile.subtitle": "Découvrez la reconnaissance faciale d’entreprise, la comparaison 1:1/1:N et la détection du vivant passive et active directement sur votre smartphone Android.",
   "mobile.scenariosAria": "Scénarios de démonstration du kit de développement mobile",
   "mobile.testLabel": "CE QUE VOUS POUVEZ TESTER",
   "mobile.included":
@@ -516,4 +515,16 @@ export const fr: LocaleMessages = {
   "uvp.preset.plate": "Plaque d'immatriculation DXB A-48291",
   "uvp.preset.watchlist": "Correspondance liste de surveillance : personne recherchée dans le terminal",
   "uvp.preset.crowd": "Densité de foule au quai de service",
+  "telegram.title": "Bot Telegram",
+  "telegram.description": "Test en ligne multiplateforme",
+  "telegram.alternateTitle": "Pas d’appareil Android ? Testez sur iPhone, iPad ou ordinateur",
+  "telegram.alternateText": "Testez les fonctions biométriques dans le bot Telegram officiel sans installer d’APK",
+  "telegram.launch": "Ouvrir {handle} dans Telegram →",
+  "android.scan": "SCANNER · ANDROID APK",
+  "android.onDevice": "ANDROID · SUR L’APPAREIL",
+  "android.f1Title": "Détection du vivant passive et active",
+  "android.f2Title": "Protection contre les deepfakes",
+  "android.f3Title": "Comparaison faciale 1:1 et 1:N",
+  "android.f4Title": "Capture de documents et OCR",
+
 };

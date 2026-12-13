@@ -63,7 +63,7 @@ export const de: LocaleMessages = {
   "solution.bank.heading": "Bankwesen und eKYC",
   "solution.bank.desc":
     "Sichere digitale Kundenaufnahme mit biometrischer Lebenderkennung, Gesichtsabgleich 1:1/1:N und Prüfung von Ausweisdokumenten.",
-  "solution.bank.item1": "Lebenderkennung anhand einer Einzelaufnahme und aktive Lebenderkennung",
+  "solution.bank.item1": "Passive und aktive Lebenderkennung",
   "solution.bank.item2": "Gesichtsverifizierung 1:1 und Identifizierung 1:N",
   "solution.bank.item3": "Schutz vor KI-Fälschungen und Täuschungsangriffen",
   "solution.bank.item4": "Erfassung von Ausweisdokumenten und Validierung durch optische Zeichenerkennung",
@@ -186,8 +186,7 @@ export const de: LocaleMessages = {
   "face.mobileLink": "Möchten Sie direkt auf dem Gerät testen? Zur Demo des mobilen Entwicklungskits (Android APK) →",
   "mobile.kicker": "ENTWICKLUNGSKIT FÜR MOBILE BIOMETRIE",
   "mobile.title": "Demo des mobilen Entwicklungskits von Astelytics",
-  "mobile.subtitle":
-    "Erleben Sie Gesichtserkennung für Unternehmen, den Abgleich 1:1/1:N und passive Lebenderkennung direkt auf Ihrem Android-Smartphone.",
+  "mobile.subtitle": "Erleben Sie Gesichtserkennung für Unternehmen, den Abgleich 1:1/1:N sowie passive und aktive Lebenderkennung direkt auf Ihrem Android-Smartphone.",
   "mobile.scenariosAria": "Demoszenarien des mobilen Entwicklungskits",
   "mobile.testLabel": "DAS KÖNNEN SIE TESTEN",
   "mobile.included":
@@ -514,4 +513,16 @@ export const de: LocaleMessages = {
   "uvp.preset.plate": "Kfz-Kennzeichen DXB A-48291",
   "uvp.preset.watchlist": "Watchlist-Treffer: Gesuchte Person im Flughafenterminal erkannt",
   "uvp.preset.crowd": "Menschendichte an der Service- und Ladezone",
+  "telegram.title": "Telegram-Bot",
+  "telegram.description": "Plattformübergreifender Online-Test",
+  "telegram.alternateTitle": "Kein Android-Gerät? Auf iPhone, iPad oder Computer testen",
+  "telegram.alternateText": "Testen Sie biometrische Funktionen im offiziellen Telegram-Bot, ohne eine APK zu installieren",
+  "telegram.launch": "{handle} in Telegram öffnen →",
+  "android.scan": "SCANNEN · ANDROID APK",
+  "android.onDevice": "ANDROID · AUF DEM GERÄT",
+  "android.f1Title": "Passive und aktive Lebenderkennung",
+  "android.f2Title": "Schutz vor Deepfakes",
+  "android.f3Title": "Gesichtsabgleich 1:1 und 1:N",
+  "android.f4Title": "Dokumentenerfassung und OCR",
+
 };

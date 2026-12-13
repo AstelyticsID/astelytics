@@ -63,7 +63,7 @@ export const id: LocaleMessages = {
   "solution.bank.heading": "Perbankan dan eKYC",
   "solution.bank.desc":
     "Pendaftaran digital yang aman dengan deteksi keaslian biometrik, pencocokan wajah 1:1/1:N, dan verifikasi dokumen identitas.",
-  "solution.bank.item1": "Deteksi keaslian subjek dari satu pengambilan gambar dan secara aktif",
+  "solution.bank.item1": "Deteksi keaktifan subjek pasif dan aktif",
   "solution.bank.item2": "Verifikasi wajah 1:1 dan identifikasi 1:N",
   "solution.bank.item3": "Perlindungan terhadap deepfake dan pemalsuan biometrik",
   "solution.bank.item4": "Pengambilan gambar dokumen identitas dan validasi OCR",
@@ -183,8 +183,7 @@ export const id: LocaleMessages = {
   "face.mobileLink": "Perlu pengujian langsung di perangkat? Beralih ke Demo SDK Seluler (Android APK) →",
   "mobile.kicker": "SDK BIOMETRIK SELULER",
   "mobile.title": "Demo SDK Seluler Astelytics",
-  "mobile.subtitle":
-    "Rasakan pengenalan wajah kelas perusahaan, pencocokan 1:1/1:N, dan deteksi keaslian subjek pasif langsung di ponsel Android Anda.",
+  "mobile.subtitle": "Coba pengenalan wajah untuk perusahaan, pencocokan 1:1/1:N, serta deteksi keaktifan subjek pasif dan aktif langsung di ponsel Android Anda.",
   "mobile.scenariosAria": "Skenario demonstrasi SDK seluler",
   "mobile.testLabel": "YANG DAPAT ANDA UJI",
   "mobile.included":
@@ -508,4 +507,16 @@ export const id: LocaleMessages = {
   "uvp.preset.plate": "Plat nomor kendaraan DXB A-48291",
   "uvp.preset.watchlist": "Kecocokan daftar buronan: orang dalam pantauan terdeteksi di terminal",
   "uvp.preset.crowd": "Kepadatan kerumunan di area layanan",
+  "telegram.title": "Bot Telegram",
+  "telegram.description": "Uji online lintas platform",
+  "telegram.alternateTitle": "Tidak punya perangkat Android? Coba di iPhone, iPad, atau komputer",
+  "telegram.alternateText": "Coba fitur biometrik di bot Telegram resmi tanpa memasang APK",
+  "telegram.launch": "Buka {handle} di Telegram →",
+  "android.scan": "PINDAI · ANDROID APK",
+  "android.onDevice": "ANDROID · DI PERANGKAT",
+  "android.f1Title": "Deteksi keaktifan subjek pasif dan aktif",
+  "android.f2Title": "Perlindungan dari deepfake",
+  "android.f3Title": "Pencocokan wajah 1:1 dan 1:N",
+  "android.f4Title": "Pengambilan dokumen dan OCR",
+
 };

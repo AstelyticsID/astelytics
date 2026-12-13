@@ -63,7 +63,7 @@ export const tr: LocaleMessages = {
   "solution.bank.heading": "Bankacılık ve eKYC",
   "solution.bank.desc":
     "Biyometrik canlılık, 1:1/1:N yüz eşleştirme ve kimlik belgesi doğrulama ile güvenli dijital müşteri edinimi.",
-  "solution.bank.item1": "Tek çekimle ve aktif canlılık tespiti",
+  "solution.bank.item1": "Pasif ve aktif canlılık tespiti",
   "solution.bank.item2": "1:1 yüz doğrulama ve 1:N kimlik tespiti",
   "solution.bank.item3": "Yapay sahte içerik ve biyometrik aldatma saldırılarına karşı koruma",
   "solution.bank.item4": "Kimlik belgesi görüntüleme ve optik karakter tanıma ile doğrulama",
@@ -183,8 +183,7 @@ export const tr: LocaleMessages = {
   "face.mobileLink": "Cihaz üzerinde test mi gerekiyor? Mobil SDK Demosuna (Android APK) geçin →",
   "mobile.kicker": "MOBİL BİYOMETRİ SDK’SI",
   "mobile.title": "Astelytics Mobil SDK Demosu",
-  "mobile.subtitle":
-    "Kurumsal yüz tanıma, 1:1/1:N eşleştirme ve pasif canlılık tespitini doğrudan Android akıllı telefonunuzda deneyimleyin.",
+  "mobile.subtitle": "Kurumsal yüz tanıma, 1:1/1:N eşleştirme ve pasif ve aktif canlılık tespitini doğrudan Android akıllı telefonunuzda deneyimleyin.",
   "mobile.scenariosAria": "Mobil SDK demo senaryoları",
   "mobile.testLabel": "TEST EDEBİLECEĞİNİZ ÖZELLİKLER",
   "mobile.included":
@@ -509,4 +508,16 @@ export const tr: LocaleMessages = {
   "uvp.preset.plate": "Araç Plakası DXB A-48291",
   "uvp.preset.watchlist": "İzleme listesi eşleşmesi: Terminalde aranan şahıs tespiti",
   "uvp.preset.crowd": "Servis alanında kalabalık yoğunluğu",
+  "telegram.title": "Telegram Botu",
+  "telegram.description": "Platformlar arası çevrimiçi test",
+  "telegram.alternateTitle": "Android cihazınız yok mu? iPhone, iPad veya bilgisayarda deneyin",
+  "telegram.alternateText": "APK yüklemeden resmî Telegram botunda biyometrik özellikleri deneyin",
+  "telegram.launch": "Telegram’da {handle} aç →",
+  "android.scan": "TARA · ANDROID APK",
+  "android.onDevice": "ANDROID · CİHAZ ÜZERİNDE",
+  "android.f1Title": "Pasif ve aktif canlılık tespiti",
+  "android.f2Title": "Deepfake koruması",
+  "android.f3Title": "1:1 ve 1:N yüz eşleştirme",
+  "android.f4Title": "Belge yakalama ve OCR",
+
 };
