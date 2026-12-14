@@ -24,9 +24,13 @@ export const Route = createFileRoute("/face-live-demo")({
     { name: "description", content: "Explore eight face recognition sandbox modules: detection, verification, identification, search, liveness, attributes, session telemetry, and the Android SDK demo." },
     { property: "og:title", content: "Astelytics Face Recognition Web Demo" },
     { property: "og:description", content: "Test real-time face detection, 1:1/1:N verification, passive liveness, and facial attributes directly in your browser." },
-    { property: "og:url", content: "https://astelytics-demo-beacon.lovable.app/face-live-demo" },
+    { property: "og:url", content: "https://astelytics.com/face-live-demo" },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
-  ], links: [{ rel: "canonical", href: "https://astelytics-demo-beacon.lovable.app/face-live-demo" }] }), component: FaceLiveDemo,
+      { property: "og:image", content: "https://astelytics.com/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: "https://astelytics.com/og-image.jpg" },
+  ], links: [{ rel: "canonical", href: "https://astelytics.com/face-live-demo" }] }), component: FaceLiveDemo,
 });
 
 function FaceLiveDemo() {

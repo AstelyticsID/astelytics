@@ -3,7 +3,7 @@ import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { CONTACT_EMAIL } from "@/lib/contact";
 import { useI18n } from "@/lib/i18n";
 
-const url = "https://astelytics-demo-beacon.lovable.app/privacy";
+const url = "https://astelytics.com/privacy";
 export const Route = createFileRoute("/privacy")({
   staticData: { sitemap: true },
   head: () => ({ meta: [
@@ -13,6 +13,10 @@ export const Route = createFileRoute("/privacy")({
     { property: "og:description", content: "Privacy, biometric demo data handling, inquiry consent and data sovereignty at Astelytics." },
     { property: "og:type", content: "website" }, { property: "og:url", content: url },
     { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: "https://astelytics.com/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: "https://astelytics.com/og-image.jpg" },
   ], links: [{ rel: "canonical", href: url }] }),
   component: PrivacyPage,
 });

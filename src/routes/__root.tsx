@@ -1,3 +1,4 @@
+import { CONTACT_EMAIL, CONTACT_PHONE } from "@/lib/contact";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -294,6 +295,41 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
+const ORGANIZATION_LD = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://astelytics.com/#organization",
+      name: "Astelytics",
+      legalName: "Astelytics LLC",
+      url: "https://astelytics.com/",
+      logo: "https://astelytics.com/favicon.svg",
+      image: "https://astelytics.com/og-image.jpg",
+      email: CONTACT_EMAIL,
+      telephone: CONTACT_PHONE,
+      address: { "@type": "PostalAddress", streetAddress: "Nino and Ilia Nakashidze Street No. 1", addressLocality: "Tbilisi", addressCountry: "GE" },
+      sameAs: ["https://t.me/Astelytics_ID_bot"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://astelytics.com/#website",
+      name: "Astelytics",
+      url: "https://astelytics.com/",
+      publisher: { "@id": "https://astelytics.com/#organization" },
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: "Astelytics Unified Visual Intelligence Platform",
+      applicationCategory: "SecurityApplication",
+      operatingSystem: "Web, Android, On-premise, Cloud",
+      url: "https://astelytics.com/",
+      description: "Real-time video analytics, top NIST-ranked facial recognition, liveness detection, e-KYC, Visual LLM, VMS, PSIM, and Digital Twin.",
+      publisher: { "@id": "https://astelytics.com/#organization" },
+    },
+  ],
+});
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   staticData: { sitemap: false },
   head: () => ({
@@ -302,6 +338,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Astelytics" },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Astelytics" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -322,6 +359,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "/favicon.svg",
       },
     ],
+    scripts: [{ type: "application/ld+json", children: ORGANIZATION_LD }],
   }),
   shellComponent: RootShell,
   component: RootComponent,

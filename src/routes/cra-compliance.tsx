@@ -10,9 +10,13 @@ export const Route = createFileRoute("/cra-compliance")({
   head: () => ({ meta: [
     { title }, { name: "description", content: description },
     { property: "og:title", content: title }, { property: "og:description", content: description },
-    { property: "og:type", content: "website" }, { property: "og:url", content: "/cra-compliance" },
+    { property: "og:type", content: "website" }, { property: "og:url", content: "https://astelytics.com/cra-compliance" },
     { name: "twitter:card", content: "summary_large_image" },
-  ], links: [{ rel: "canonical", href: "/cra-compliance" }] }),
+      { property: "og:image", content: "https://astelytics.com/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: "https://astelytics.com/og-image.jpg" },
+  ], links: [{ rel: "canonical", href: "https://astelytics.com/cra-compliance" }] }),
   component: CraPage,
 });
 

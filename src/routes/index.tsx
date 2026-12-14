@@ -62,6 +62,10 @@ export const Route = createFileRoute("/")({
       { property: "og:url", content: "https://astelytics.com/" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: "https://astelytics.com/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: "https://astelytics.com/og-image.jpg" },
       { name: "twitter:title", content: "Astelytics — Top NIST Biometrics, VMS & AI Analytics" },
       {
         name: "twitter:description",
