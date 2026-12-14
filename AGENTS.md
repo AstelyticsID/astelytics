@@ -67,4 +67,4 @@ use the editor.
 - Industry cards open one shared detail dialog; demo prefill uses a window event to keep the form decoupled.
 
 
-- Canonical and og:url are absolute https://astelytics.com URLs on each leaf route; og:image uses public/og-image.jpg per route, and sitewide Organization/WebSite JSON-LD lives in __root.tsx, so previews and indexing never point at test domains.
+- SEO: absolute astelytics.com canonical/og:url and og-image.jpg per leaf route; sitewide JSON-LD in __root.tsx.
