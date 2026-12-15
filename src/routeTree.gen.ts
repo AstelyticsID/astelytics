@@ -12,9 +12,13 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CraComplianceRouteImport } from './routes/cra-compliance'
 import { Route as FaceLiveDemoRouteImport } from './routes/face-live-demo'
+import { Route as FacialRecognitionSdkRouteImport } from './routes/facial-recognition-sdk'
+import { Route as LivenessDetectionRouteImport } from './routes/liveness-detection'
 import { Route as MobileSdkDemoRouteImport } from './routes/mobile-sdk-demo'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as VideoAnalyticsRouteImport } from './routes/video-analytics'
+import { Route as VmsRouteImport } from './routes/vms'
 import { Route as ApiPublicFaceGalleryEndRouteImport } from './routes/api/public/face-gallery/end'
 import { Route as ApiPublicFaceSessionEndRouteImport } from './routes/api/public/face-session/end'
 
@@ -33,6 +37,16 @@ const FaceLiveDemoRoute = FaceLiveDemoRouteImport.update({
   path: '/face-live-demo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FacialRecognitionSdkRoute = FacialRecognitionSdkRouteImport.update({
+  id: '/facial-recognition-sdk',
+  path: '/facial-recognition-sdk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LivenessDetectionRoute = LivenessDetectionRouteImport.update({
+  id: '/liveness-detection',
+  path: '/liveness-detection',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MobileSdkDemoRoute = MobileSdkDemoRouteImport.update({
   id: '/mobile-sdk-demo',
   path: '/mobile-sdk-demo',
@@ -46,6 +60,16 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VideoAnalyticsRoute = VideoAnalyticsRouteImport.update({
+  id: '/video-analytics',
+  path: '/video-analytics',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VmsRoute = VmsRouteImport.update({
+  id: '/vms',
+  path: '/vms',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicFaceGalleryEndRoute = ApiPublicFaceGalleryEndRouteImport.update({
@@ -63,9 +87,13 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cra-compliance': typeof CraComplianceRoute
   '/face-live-demo': typeof FaceLiveDemoRoute
+  '/facial-recognition-sdk': typeof FacialRecognitionSdkRoute
+  '/liveness-detection': typeof LivenessDetectionRoute
   '/mobile-sdk-demo': typeof MobileSdkDemoRoute
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/video-analytics': typeof VideoAnalyticsRoute
+  '/vms': typeof VmsRoute
   '/api/public/face-gallery/end': typeof ApiPublicFaceGalleryEndRoute
   '/api/public/face-session/end': typeof ApiPublicFaceSessionEndRoute
 }
@@ -73,9 +101,13 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cra-compliance': typeof CraComplianceRoute
   '/face-live-demo': typeof FaceLiveDemoRoute
+  '/facial-recognition-sdk': typeof FacialRecognitionSdkRoute
+  '/liveness-detection': typeof LivenessDetectionRoute
   '/mobile-sdk-demo': typeof MobileSdkDemoRoute
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/video-analytics': typeof VideoAnalyticsRoute
+  '/vms': typeof VmsRoute
   '/api/public/face-gallery/end': typeof ApiPublicFaceGalleryEndRoute
   '/api/public/face-session/end': typeof ApiPublicFaceSessionEndRoute
 }
@@ -84,9 +116,13 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/cra-compliance': typeof CraComplianceRoute
   '/face-live-demo': typeof FaceLiveDemoRoute
+  '/facial-recognition-sdk': typeof FacialRecognitionSdkRoute
+  '/liveness-detection': typeof LivenessDetectionRoute
   '/mobile-sdk-demo': typeof MobileSdkDemoRoute
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/video-analytics': typeof VideoAnalyticsRoute
+  '/vms': typeof VmsRoute
   '/api/public/face-gallery/end': typeof ApiPublicFaceGalleryEndRoute
   '/api/public/face-session/end': typeof ApiPublicFaceSessionEndRoute
 }
@@ -96,9 +132,13 @@ export interface FileRouteTypes {
     | '/'
     | '/cra-compliance'
     | '/face-live-demo'
+    | '/facial-recognition-sdk'
+    | '/liveness-detection'
     | '/mobile-sdk-demo'
     | '/privacy'
     | '/sitemap.xml'
+    | '/video-analytics'
+    | '/vms'
     | '/api/public/face-gallery/end'
     | '/api/public/face-session/end'
   fileRoutesByTo: FileRoutesByTo
@@ -106,9 +146,13 @@ export interface FileRouteTypes {
     | '/'
     | '/cra-compliance'
     | '/face-live-demo'
+    | '/facial-recognition-sdk'
+    | '/liveness-detection'
     | '/mobile-sdk-demo'
     | '/privacy'
     | '/sitemap.xml'
+    | '/video-analytics'
+    | '/vms'
     | '/api/public/face-gallery/end'
     | '/api/public/face-session/end'
   id:
@@ -116,9 +160,13 @@ export interface FileRouteTypes {
     | '/'
     | '/cra-compliance'
     | '/face-live-demo'
+    | '/facial-recognition-sdk'
+    | '/liveness-detection'
     | '/mobile-sdk-demo'
     | '/privacy'
     | '/sitemap.xml'
+    | '/video-analytics'
+    | '/vms'
     | '/api/public/face-gallery/end'
     | '/api/public/face-session/end'
   fileRoutesById: FileRoutesById
@@ -127,9 +175,13 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CraComplianceRoute: typeof CraComplianceRoute
   FaceLiveDemoRoute: typeof FaceLiveDemoRoute
+  FacialRecognitionSdkRoute: typeof FacialRecognitionSdkRoute
+  LivenessDetectionRoute: typeof LivenessDetectionRoute
   MobileSdkDemoRoute: typeof MobileSdkDemoRoute
   PrivacyRoute: typeof PrivacyRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  VideoAnalyticsRoute: typeof VideoAnalyticsRoute
+  VmsRoute: typeof VmsRoute
   ApiPublicFaceGalleryEndRoute: typeof ApiPublicFaceGalleryEndRoute
   ApiPublicFaceSessionEndRoute: typeof ApiPublicFaceSessionEndRoute
 }
@@ -157,6 +209,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FaceLiveDemoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/facial-recognition-sdk': {
+      id: '/facial-recognition-sdk'
+      path: '/facial-recognition-sdk'
+      fullPath: '/facial-recognition-sdk'
+      preLoaderRoute: typeof FacialRecognitionSdkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/liveness-detection': {
+      id: '/liveness-detection'
+      path: '/liveness-detection'
+      fullPath: '/liveness-detection'
+      preLoaderRoute: typeof LivenessDetectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mobile-sdk-demo': {
       id: '/mobile-sdk-demo'
       path: '/mobile-sdk-demo'
@@ -176,6 +242,20 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/video-analytics': {
+      id: '/video-analytics'
+      path: '/video-analytics'
+      fullPath: '/video-analytics'
+      preLoaderRoute: typeof VideoAnalyticsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vms': {
+      id: '/vms'
+      path: '/vms'
+      fullPath: '/vms'
+      preLoaderRoute: typeof VmsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/face-gallery/end': {
@@ -199,9 +279,13 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CraComplianceRoute: CraComplianceRoute,
   FaceLiveDemoRoute: FaceLiveDemoRoute,
+  FacialRecognitionSdkRoute: FacialRecognitionSdkRoute,
+  LivenessDetectionRoute: LivenessDetectionRoute,
   MobileSdkDemoRoute: MobileSdkDemoRoute,
   PrivacyRoute: PrivacyRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  VideoAnalyticsRoute: VideoAnalyticsRoute,
+  VmsRoute: VmsRoute,
   ApiPublicFaceGalleryEndRoute: ApiPublicFaceGalleryEndRoute,
   ApiPublicFaceSessionEndRoute: ApiPublicFaceSessionEndRoute,
 }

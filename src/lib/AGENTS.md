@@ -11,3 +11,5 @@
 - Keep Technologies and industry banner presentation metadata as typed locale keys, resolved with the shared useI18n hook; this makes selector changes update every label without separate language state.
 - Android demo brand label and eKYC badges stay English; feature titles use typed locale keys in android-demo.ts. Telegram and APK presentation use the shared locale catalogs, not ru/en branches, so every selected language updates together. APK and bot links come from mobile-release.ts to keep navigation and download targets consistent.
 - UVP Visual LLM presets and keyword search resolve only against UVP_INDEX in uvp-demo.ts, which mirrors reviewed feed annotations; matches highlight boxes and timeline markers without seeking the shared-epoch feeds.
+
+- Keep the four fixed English product guides and per-leaf metadata in product-pages.ts, rendered by the shared ProductPage; isolate English direction and distinguish simulations from connected checks. This preserves the homepage while avoiding unsupported benchmark, certification or deployment claims.

@@ -320,6 +320,12 @@ export function SiteFooter() {
   const { t } = useI18n();
   return (
     <footer className="border-t border-border">
+      <nav aria-label="Product guides" lang="en" dir="ltr" className="mx-auto flex max-w-7xl flex-wrap justify-center gap-x-6 gap-y-3 border-b border-border px-6 py-5 text-xs text-muted-foreground">
+        <Link to="/vms" className="hover:text-primary">VMS Software</Link>
+        <Link to="/facial-recognition-sdk" className="hover:text-primary">Facial Recognition SDK</Link>
+        <Link to="/liveness-detection" className="hover:text-primary">Liveness Detection</Link>
+        <Link to="/video-analytics" className="hover:text-primary">AI Video Analytics</Link>
+      </nav>
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-8 text-xs text-muted-foreground xl:flex-row">
         <div className="flex items-center gap-2">
           <AstelyticsLogo className="h-6 w-6 shrink-0" />

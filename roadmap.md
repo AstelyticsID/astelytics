@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Create four English product SEO guides with verified copy, per-page metadata and footer links; desktop/mobile navigation checks, build and all 264 tests passed; homepage/header preserved
+
 - [x] Translate Telegram menu/page links, APK labels and passive/active liveness descriptions across all 18 locales; catalog tests and 18-language desktop switching passed, mobile menu/page checked in Russian, Kabardian-Circassian, Arabic and Khmer
 
 - [x] Add Kabardian-Circassian (`kbd`, `Адыгэбзэ`, LTR): complete English-key catalog, selector/provider registration, key/placeholder tests and browser verification
