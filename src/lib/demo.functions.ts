@@ -48,29 +48,7 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
     }
     const record = demoRecord(data, now);
 
-    // 1. Сначала отправляем письмо через Web3Forms (не зависит от Lovable/Supabase)
-    const mailRes = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-        "User-Agent": "AstelyticsWebsite/1.0",
-      },
-      body: JSON.stringify({
-        access_key: "05402c02-7c33-447b-b426-48936191ae10", // <--- ЗАМЕНИ НА НОВЫЙ КЛЮЧ ИЗ WEB3FORMS
-        subject: "New Demo Request — Astelytics",
-        from_name: "Astelytics Website",
-        ...record,
-      }),
-      signal: AbortSignal.timeout(8000),
-    });
-
-    if (!mailRes.ok) {
-      const errText = await mailRes.text().catch(() => "");
-      throw new Error(`Web3Forms error ${mailRes.status}: ${errText || "Could not submit request"}`);
-    }
-
-    // 2. Попытка сохранить копию в Supabase (если не сработает — письмо всё равно уйдёт)
+    // Попытка сохранить копию в Supabase (если не сработает — не мешает отправке из браузера)
     try {
       const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
       await supabaseAdmin.from("demo_requests").insert(record);
