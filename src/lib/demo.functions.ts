@@ -47,27 +47,30 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
       }
     }
     const record = demoRecord(data, now);
-    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const { error } = await supabaseAdmin.from("demo_requests").insert(record);
-    if (error) throw new Error("Could not submit request");
 
+    // 1. Сначала отправляем письмо через Web3Forms (не зависит от Lovable/Supabase)
+    const mailRes = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        access_key: "41a254a7-7a53-4f50-b249-09b2ac72726e",
+        subject: "New Demo Request — Astelytics",
+        from_name: "Astelytics Website",
+        ...record,
+      }),
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!mailRes.ok) throw new Error("Could not submit request");
+
+    // 2. Попытка сохранить копию в Supabase (если не сработает — письмо всё равно уйдёт)
     try {
-      await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          access_key: "41a254a7-7a53-4f50-b249-09b2ac72726e",
-          subject: "New Demo Request — Astelytics",
-          from_name: "Astelytics Website",
-          ...record,
-        }),
-        signal: AbortSignal.timeout(8000),
-      });
+      const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+      await supabaseAdmin.from("demo_requests").insert(record);
     } catch {
-      // Saved in Supabase
+      // Supabase недоступен — игнорируем ошибку
     }
 
     return { ok: true };
