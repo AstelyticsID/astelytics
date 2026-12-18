@@ -36,7 +36,7 @@ function PrivacyPage() {
       <section><h2 className="mb-3 text-xl font-semibold text-foreground">{t("privacy.2.title")}</h2><p>{t("privacy.2.text1")}</p><p className="mt-3">{t("privacy.2.text2")}</p></section>
       <section><h2 className="mb-3 text-xl font-semibold text-foreground">{t("privacy.3.title")}</h2><p>{t("privacy.3.text1")}</p><p className="mt-3"><ContactText text={t("privacy.3.text2")} /></p></section>
       <section><h2 className="mb-3 text-xl font-semibold text-foreground">{t("privacy.4.title")}</h2><p>{t("privacy.4.text1")} <a href="https://www.cloudflare.com/privacypolicy/" className="text-primary underline underline-offset-4" rel="noopener noreferrer" target="_blank">Cloudflare</a>.</p></section>
-      <section><h2 className="mb-3 text-xl font-semibold text-foreground">{t("privacy.5.title")}</h2><p>{t("privacy.5.text1")}</p><p className="mt-3">{t("privacy.5.text2")} <a href="https://lovable.dev/privacy" className="text-primary underline underline-offset-4" target="_blank" rel="noopener noreferrer">Lovable</a>.</p></section>
+      <section><h2 className="mb-3 text-xl font-semibold text-foreground">{t("privacy.5.title")}</h2><p>{t("privacy.5.text1")}</p><p className="mt-3">{t("privacy.5.text2")} <a href="https://www.cloudflare.com/privacypolicy/" className="text-primary underline underline-offset-4" target="_blank" rel="noopener noreferrer">Cloudflare</a>.</p></section>
       <section><h2 className="mb-3 text-xl font-semibold text-foreground">{t("privacy.6.title")}</h2><p>{t("privacy.6.text1")}</p><p className="mt-3"><ContactText text={t("privacy.6.text2")} /></p></section>
     </div>
   </main>;
