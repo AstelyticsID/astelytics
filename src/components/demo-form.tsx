@@ -114,23 +114,23 @@ export function DemoForm() {
         ...fieldsOnly,
       });
 
-      try {
-        await fetch("https://api.web3forms.com/submit", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            access_key: "41a254a7-7a53-4f50-b249-09b2ac72726e",
-            subject: `New Demo Request (${ref}) — Astelytics`,
-            from_name: "Astelytics Website",
-            reference: ref,
-            ...fieldsOnly,
-          }),
-        });
-      } catch {
-        // Заявка уже сохранена в Supabase
+      const mailRes = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "05402c02-7c33-447b-b426-48936191ae10",
+          subject: `New Demo Request (${ref}) — Astelytics`,
+          from_name: "Astelytics Website",
+          reference: ref,
+          ...fieldsOnly,
+        }),
+      });
+
+      if (!mailRes.ok) {
+        throw new Error("Web3Forms rejected submission");
       }
 
       setReference(ref);
