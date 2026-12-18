@@ -54,16 +54,21 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
       headers: {
         "Content-Type": "application/json",
         Accept: "application/json",
+        "User-Agent": "AstelyticsWebsite/1.0",
       },
       body: JSON.stringify({
-        access_key: "41a254a7-7a53-4f50-b249-09b2ac72726e",
+        access_key: "05402c02-7c33-447b-b426-48936191ae10", // <--- ЗАМЕНИ НА НОВЫЙ КЛЮЧ ИЗ WEB3FORMS
         subject: "New Demo Request — Astelytics",
         from_name: "Astelytics Website",
         ...record,
       }),
       signal: AbortSignal.timeout(8000),
     });
-    if (!mailRes.ok) throw new Error("Could not submit request");
+
+    if (!mailRes.ok) {
+      const errText = await mailRes.text().catch(() => "");
+      throw new Error(`Web3Forms error ${mailRes.status}: ${errText || "Could not submit request"}`);
+    }
 
     // 2. Попытка сохранить копию в Supabase (если не сработает — письмо всё равно уйдёт)
     try {
