@@ -1,11 +1,11 @@
-{
-  "asset_id": "a6f701ff-bdd9-4955-b174-a0de1a921106",
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-22T10:28:53Z",
-  "original_filename": "portrait-5.jpg",
-  "project_id": "95117637-19f1-4a18-97a3-8949160c30b4",
-  "r2_key": "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/a6f701ff-bdd9-4955-b174-a0de1a921106/portrait-5.jpg",
-  "size": 205429,
-  "url": "/__l5e/assets-v1/a6f701ff-bdd9-4955-b174-a0de1a921106/portrait-5.jpg",
-  "version": 1
+﻿{
+    "asset_id":  "a6f701ff-bdd9-4955-b174-a0de1a921106",
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-22T10:28:53Z",
+    "original_filename":  "portrait-5.jpg",
+    "project_id":  "95117637-19f1-4a18-97a3-8949160c30b4",
+    "r2_key":  "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/a6f701ff-bdd9-4955-b174-a0de1a921106/portrait-5.jpg",
+    "size":  205429,
+    "url":  "/images/face-search/portrait-5.jpg",
+    "version":  1
 }

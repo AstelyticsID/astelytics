@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "ad8683e8-c439-40a4-bf14-ae4419d34141",
-  "project_id": "95117637-19f1-4a18-97a3-8949160c30b4",
-  "url": "/__l5e/assets-v1/ad8683e8-c439-40a4-bf14-ae4419d34141/industry_manufacturing.jpg",
-  "r2_key": "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/ad8683e8-c439-40a4-bf14-ae4419d34141/industry_manufacturing.jpg",
-  "original_filename": "industry_manufacturing.jpg",
-  "size": 662843,
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-27T09:34:23Z"
+﻿{
+    "version":  1,
+    "asset_id":  "ad8683e8-c439-40a4-bf14-ae4419d34141",
+    "project_id":  "95117637-19f1-4a18-97a3-8949160c30b4",
+    "url":  "/images/industries/manufacturing.jpg",
+    "r2_key":  "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/ad8683e8-c439-40a4-bf14-ae4419d34141/industry_manufacturing.jpg",
+    "original_filename":  "industry_manufacturing.jpg",
+    "size":  662843,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-27T09:34:23Z"
 }

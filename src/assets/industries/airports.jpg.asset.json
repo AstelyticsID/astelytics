@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "7ec830b6-f901-42d4-ad9d-0f54f31efe55",
-  "project_id": "95117637-19f1-4a18-97a3-8949160c30b4",
-  "url": "/__l5e/assets-v1/7ec830b6-f901-42d4-ad9d-0f54f31efe55/industry_airports.jpg",
-  "r2_key": "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/7ec830b6-f901-42d4-ad9d-0f54f31efe55/industry_airports.jpg",
-  "original_filename": "industry_airports.jpg",
-  "size": 534091,
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-27T09:34:20Z"
+﻿{
+    "version":  1,
+    "asset_id":  "7ec830b6-f901-42d4-ad9d-0f54f31efe55",
+    "project_id":  "95117637-19f1-4a18-97a3-8949160c30b4",
+    "url":  "/images/industries/airports.jpg",
+    "r2_key":  "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/7ec830b6-f901-42d4-ad9d-0f54f31efe55/industry_airports.jpg",
+    "original_filename":  "industry_airports.jpg",
+    "size":  534091,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-27T09:34:20Z"
 }

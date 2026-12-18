@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "9bb5dc4a-6af7-4ad0-9df9-1004cc1e0ccb",
-  "project_id": "95117637-19f1-4a18-97a3-8949160c30b4",
-  "url": "/__l5e/assets-v1/9bb5dc4a-6af7-4ad0-9df9-1004cc1e0ccb/industry_retail.jpg",
-  "r2_key": "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/9bb5dc4a-6af7-4ad0-9df9-1004cc1e0ccb/industry_retail.jpg",
-  "original_filename": "industry_retail.jpg",
-  "size": 576176,
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-27T09:34:19Z"
+﻿{
+    "version":  1,
+    "asset_id":  "9bb5dc4a-6af7-4ad0-9df9-1004cc1e0ccb",
+    "project_id":  "95117637-19f1-4a18-97a3-8949160c30b4",
+    "url":  "/images/industries/retail.jpg",
+    "r2_key":  "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/9bb5dc4a-6af7-4ad0-9df9-1004cc1e0ccb/industry_retail.jpg",
+    "original_filename":  "industry_retail.jpg",
+    "size":  576176,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-27T09:34:19Z"
 }

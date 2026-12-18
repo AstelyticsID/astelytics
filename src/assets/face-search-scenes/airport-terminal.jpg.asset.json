@@ -1,11 +1,11 @@
-{
-  "asset_id": "c981f8cf-7ed2-400c-9c04-d2fb702a06d7",
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-22T10:45:57Z",
-  "original_filename": "airport-terminal.jpg",
-  "project_id": "95117637-19f1-4a18-97a3-8949160c30b4",
-  "r2_key": "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/c981f8cf-7ed2-400c-9c04-d2fb702a06d7/airport-terminal.jpg",
-  "size": 239584,
-  "url": "/__l5e/assets-v1/c981f8cf-7ed2-400c-9c04-d2fb702a06d7/airport-terminal.jpg",
-  "version": 1
+﻿{
+    "asset_id":  "c981f8cf-7ed2-400c-9c04-d2fb702a06d7",
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-22T10:45:57Z",
+    "original_filename":  "airport-terminal.jpg",
+    "project_id":  "95117637-19f1-4a18-97a3-8949160c30b4",
+    "r2_key":  "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/c981f8cf-7ed2-400c-9c04-d2fb702a06d7/airport-terminal.jpg",
+    "size":  239584,
+    "url":  "/images/face-search-scenes/airport-terminal.jpg",
+    "version":  1
 }

@@ -1,11 +1,11 @@
-{
-  "asset_id": "5d2cfcfa-f85e-41b1-a443-082324be3dd0",
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-22T09:19:54Z",
-  "original_filename": "ver-cap-sunglasses.jpg",
-  "project_id": "95117637-19f1-4a18-97a3-8949160c30b4",
-  "r2_key": "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/5d2cfcfa-f85e-41b1-a443-082324be3dd0/ver-cap-sunglasses.jpg",
-  "size": 604990,
-  "url": "/__l5e/assets-v1/5d2cfcfa-f85e-41b1-a443-082324be3dd0/ver-cap-sunglasses.jpg",
-  "version": 1
+﻿{
+    "asset_id":  "5d2cfcfa-f85e-41b1-a443-082324be3dd0",
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-22T09:19:54Z",
+    "original_filename":  "ver-cap-sunglasses.jpg",
+    "project_id":  "95117637-19f1-4a18-97a3-8949160c30b4",
+    "r2_key":  "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/5d2cfcfa-f85e-41b1-a443-082324be3dd0/ver-cap-sunglasses.jpg",
+    "size":  604990,
+    "url":  "/images/face-verification/ver-cap-sunglasses.jpg",
+    "version":  1
 }

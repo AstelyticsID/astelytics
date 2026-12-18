@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "8ec61e1a-3868-4988-a7c7-ffa6f5f3bd9d",
-  "project_id": "95117637-19f1-4a18-97a3-8949160c30b4",
-  "url": "/__l5e/assets-v1/8ec61e1a-3868-4988-a7c7-ffa6f5f3bd9d/industry_infrastructure.jpg",
-  "r2_key": "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/8ec61e1a-3868-4988-a7c7-ffa6f5f3bd9d/industry_infrastructure.jpg",
-  "original_filename": "industry_infrastructure.jpg",
-  "size": 640712,
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-27T09:34:25Z"
+﻿{
+    "version":  1,
+    "asset_id":  "8ec61e1a-3868-4988-a7c7-ffa6f5f3bd9d",
+    "project_id":  "95117637-19f1-4a18-97a3-8949160c30b4",
+    "url":  "/images/industries/infrastructure.jpg",
+    "r2_key":  "a/v1/95117637-19f1-4a18-97a3-8949160c30b4/8ec61e1a-3868-4988-a7c7-ffa6f5f3bd9d/industry_infrastructure.jpg",
+    "original_filename":  "industry_infrastructure.jpg",
+    "size":  640712,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-27T09:34:25Z"
 }
