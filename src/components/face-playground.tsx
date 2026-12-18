@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Download, LoaderCircle, Play } from "lucide-react";
+import { QRCodeSVG } from "qrcode.react";
+import { ArrowRight, Download, LoaderCircle, Play, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaceAnalyticsDashboard } from "@/components/face-analytics-dashboard";
 import { FaceSearchWorkspace } from "@/components/face-search-workspace";
@@ -16,7 +17,12 @@ import { faceApiStatus, forwardFaceRequest, checkFaceLiveness } from "@/services
 import { Checkbox } from "@/components/ui/checkbox";
 import { PassiveLivenessPanel } from "@/components/face-liveness-panel";
 import type { FaceResult } from "@/lib/face-sandbox";
-import { MOBILE_APK_PATH } from "@/lib/mobile-release";
+import {
+  MOBILE_APK_PATH,
+  MOBILE_APK_URL,
+  TELEGRAM_BOT_HANDLE,
+  TELEGRAM_BOT_URL,
+} from "@/lib/mobile-release";
 import { AstelyticsIdMockup } from "@/components/astelytics-id-mockup";
 
 const tabSlug = (module: FaceModule) => module.toLowerCase().replace(/\s+/g, "-");
@@ -254,17 +260,21 @@ export function FacePlayground({ onTabChange }: { onTabChange?: (tab: FaceModule
         {tab === "DASHBOARD" ? (
           <FaceAnalyticsDashboard checks={logs.length} latency={average} />
         ) : tab === "MOBILE DEMO" ? (
-          <div className="mx-auto grid max-w-3xl gap-8 p-6 sm:p-10 md:grid-cols-[210px_1fr] md:items-center md:gap-12">
+          <div className="grid gap-8 p-6 sm:p-10 lg:grid-cols-[190px_minmax(0,1fr)_auto] lg:items-center lg:gap-10">
             <AstelyticsIdMockup />
-            <div>
-              <p className="font-mono text-[10px] text-primary">NATIVE ANDROID · ON-DEVICE BIOMETRICS</p>
-              <h2 className="mt-3 text-2xl font-bold">Astelytics ID</h2>
-              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-                Explore face detection, 1:1 verification, 1:N recognition, liveness, and facial attributes in the native
-                Android app.
+
+            <div className="min-w-0">
+              <p className="font-mono text-[10px] tracking-wider text-primary">
+                NATIVE ANDROID · ON-DEVICE BIOMETRICS
               </p>
+              <h2 className="mt-2.5 text-2xl font-bold">Astelytics ID</h2>
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+                Explore face detection, 1:1 verification, 1:N recognition, passive &amp; active liveness, and facial
+                attributes directly in the native Android app.
+              </p>
+
               <div className="mt-6 flex flex-wrap gap-3">
-                <Button asChild className="h-auto max-w-full whitespace-normal py-3 text-xs">
+                <Button asChild className="h-auto max-w-full whitespace-normal py-3 text-xs font-semibold shadow-glow">
                   <a href={MOBILE_APK_PATH} download="Astelytics-ID.apk" target="_blank" rel="noopener noreferrer">
                     <Download className="h-4 w-4" />
                     Download APK for Android
@@ -277,6 +287,40 @@ export function FacePlayground({ onTabChange }: { onTabChange?: (tab: FaceModule
                   </Link>
                 </Button>
               </div>
+
+              <div className="mt-5">
+                <a
+                  href={TELEGRAM_BOT_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/10 px-3.5 py-1.5 text-xs font-medium text-sky-400 transition-colors hover:bg-sky-500/20"
+                >
+                  <Send className="h-3.5 w-3.5" />
+                  <span>No Android? Try {TELEGRAM_BOT_HANDLE} on iOS / PC</span>
+                </a>
+              </div>
+            </div>
+
+            {/* QR code card with animated scan line */}
+            <div className="flex flex-col items-center justify-center rounded-2xl border border-primary/30 bg-secondary/10 p-5">
+              <div className="relative overflow-hidden rounded-xl bg-white p-3">
+                <QRCodeSVG
+                  value={MOBILE_APK_URL}
+                  size={140}
+                  level="M"
+                  bgColor="#ffffff"
+                  fgColor="#000000"
+                  marginSize={1}
+                  title="Astelytics ID APK QR Code"
+                />
+                <span
+                  className="pointer-events-none absolute inset-x-0 top-0 h-0.5 bg-primary shadow-[0_0_12px_var(--primary)] animate-[sdk-qr_2.4s_ease-in-out_infinite]"
+                  aria-hidden="true"
+                />
+              </div>
+              <p className="mt-3 text-center font-mono text-[10px] tracking-wider text-primary">
+                SCAN · ANDROID APK
+              </p>
             </div>
           </div>
         ) : tab === "LIVENESS DETECTION" ? (
