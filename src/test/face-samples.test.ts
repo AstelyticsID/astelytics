@@ -6,7 +6,7 @@ describe("Face sample portraits", () => {
     expect(FACE_SAMPLES).toHaveLength(10);
     expect(new Set(FACE_SAMPLES.map(sample => sample.id)).size).toBe(10);
     for (const sample of FACE_SAMPLES) {
-      expect(sample.url).toMatch(/^\/__l5e\/assets-v1\/.+\.jpg$/);
+      expect(sample.url).toMatch(/^\/images\/.+\.jpg$/);
       expect(sample.url).not.toContain(".svg");
     }
   });
