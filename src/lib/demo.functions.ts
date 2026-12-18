@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { getRequestHeader, setResponseHeader } from "@tanstack/react-start/server";
-import { demoSchema, demoRecord, ignoreDemoSubmission } from "@/lib/demo-schema";
+import { demoSchema, ignoreDemoSubmission } from "@/lib/demo-schema";
 import { clientIp } from "@/lib/request-security";
 import { createContactRateLimiter } from "@/lib/contact-rate-limit";
 export { demoSchema } from "@/lib/demo-schema";
@@ -45,15 +45,6 @@ export const submitDemoRequest = createServerFn({ method: "POST" })
       } catch {
         throw new Error("Anti-spam verification failed. Please retry.");
       }
-    }
-    const record = demoRecord(data, now);
-
-    // Попытка сохранить копию в Supabase (если не сработает — не мешает отправке из браузера)
-    try {
-      const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-      await supabaseAdmin.from("demo_requests").insert(record);
-    } catch {
-      // Supabase недоступен — игнорируем ошибку
     }
 
     return { ok: true };
