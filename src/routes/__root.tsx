@@ -351,18 +351,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       {
         rel: "icon",
-        type: "image/png",
-        sizes: "256x256",
-        href: "/astelytics_logo_256x256.png",
-      },
-      {
-        rel: "shortcut icon",
-        href: "/favicon.ico",
+        type: "image/svg+xml",
+        href: "/favicon.svg",
       },
       {
         rel: "icon",
-        type: "image/svg+xml",
-        href: "/favicon.svg",
+        type: "image/png",
+        sizes: "256x256",
+        href: "/astelytics_logo_256x256.png",
       },
       {
         rel: "apple-touch-icon",
